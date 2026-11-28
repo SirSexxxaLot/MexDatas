@@ -1,0 +1,52 @@
+{
+    "id": "209",
+    "title": "Sharon Piel - Sandra Paola - 22-09-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/ac650287-4a38-4d64-8e8f-9248198348d7.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "54",
+            "name": "Sandra Paola",
+            "actor_image": "",
+            "movie_count": 6
+        },
+        {
+            "id": "78",
+            "name": "Sharon Piel",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ck-b.cdn.cr\/storage\/media\/ac650287-4a38-4d64-8e8f-9248198348d7.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/Xy2Qvs3pyR5g0"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "208",
+        "title": "Kari Cachonda - 23-09-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/ec8b4692-19f3-4b58-a69d-c2659f70ff70.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "210",
+        "title": "Alejandra Palacios - 21-09-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/9a30de30-84ae-444d-8dbd-1aa8bd4eae51.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

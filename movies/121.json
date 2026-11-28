@@ -1,0 +1,46 @@
+{
+    "id": "121",
+    "title": "Nicky Ferrari - 06-04-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/4c5847ef-66a1-4455-8058-1334f339d3e6.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "50",
+            "name": "Nicky Ferrari",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/4c5847ef-66a1-4455-8058-1334f339d3e6.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/cFXnHnh8eQ8vK"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "120",
+        "title": "Kari Cachonda - 07-04-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/12bebd49-53b5-4737-b40d-9b2dbef7b4e3.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "122",
+        "title": "Alexandra Paris - 05-04-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/1a68ecc0-fd1d-4b77-bedf-3625be892e4b.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "207",
+    "title": "Devil Khloee - 24-09-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/4f4216d6-065d-4ce9-ac2a-20d36c337558.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "30",
+            "name": "Devil Khloe",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2rm-b.cdn.cr\/storage\/media\/4f4216d6-065d-4ce9-ac2a-20d36c337558.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/LMJ09WeWT1nv7"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "206",
+        "title": "Sofia Lara - 25-09-25",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/1b1244ad-6c11-4338-b8e9-5ed384dbce63.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "208",
+        "title": "Kari Cachonda - 23-09-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/ec8b4692-19f3-4b58-a69d-c2659f70ff70.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

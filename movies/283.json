@@ -1,0 +1,46 @@
+{
+    "id": "283",
+    "title": "Malena Doll - 07-06-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/e578ceb7-e95d-4ea4-bfd3-e7aab605d4cd.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "72",
+            "name": "Malena Doll",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/e578ceb7-e95d-4ea4-bfd3-e7aab605d4cd.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/7AFcwRJ9K5iLc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "282",
+        "title": "Maria Rojas - 08-06-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/d43e7697-2c33-4055-9abb-a82cd1b75e9a.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "284",
+        "title": "Nicole Zurich - 06-06-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/ef8c5e4f-941d-4506-a778-ae403e99cd8b.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

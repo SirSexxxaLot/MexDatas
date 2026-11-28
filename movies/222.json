@@ -1,0 +1,46 @@
+{
+    "id": "222",
+    "title": "Gatita Veve - 29-08-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/c2310167-4e54-4da0-9356-dffdf6df9819.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "64",
+            "name": "Gatita Veve",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/c2310167-4e54-4da0-9356-dffdf6df9819.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/4G07QGYi8m27p"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "221",
+        "title": "Andrea Castro - 30-08-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/838c355e-9bc2-46f8-bbc1-9bc66490f301.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "223",
+        "title": "Paola Rubiel - 27-08-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/0f0d7182-bb89-4630-9073-d3da4e8e4b05.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "223",
+    "title": "Paola Rubiel - 27-08-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/0f0d7182-bb89-4630-9073-d3da4e8e4b05.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "2",
+            "name": "Paola Rubiel",
+            "actor_image": "",
+            "movie_count": 13
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ru-b.cdn.cr\/storage\/media\/0f0d7182-bb89-4630-9073-d3da4e8e4b05.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/GNd5h7gPZUAKg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "222",
+        "title": "Gatita Veve - 29-08-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/c2310167-4e54-4da0-9356-dffdf6df9819.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "224",
+        "title": "Sharon Piel - 26-08-25",
+        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/e2d011a5-ee43-401f-901e-af23d74f3903.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

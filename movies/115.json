@@ -1,0 +1,46 @@
+{
+    "id": "115",
+    "title": "Camila Henao - 12-04-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/f831c8f7-4b2b-4c06-aa7a-19310ff1d3db.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "19",
+            "name": "Camila Henao",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pc9.scdn.st\/storage\/media\/f831c8f7-4b2b-4c06-aa7a-19310ff1d3db.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/MxsWDJufU1c1e"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "114",
+        "title": "Carolina Guerrero - 13-04-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/c353e1d9-3685-49a7-ac93-dd9ad472ccb9.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "116",
+        "title": "Vanessa Teen - 11-04-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/0cc6e61f-347c-4619-9cbe-51286719ccdd.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

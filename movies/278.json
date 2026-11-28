@@ -1,0 +1,46 @@
+{
+    "id": "278",
+    "title": "Sol Raven - 13-06-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/5a6a0e93-4a2b-4e50-991d-8bf8393363cf.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/5a6a0e93-4a2b-4e50-991d-8bf8393363cf.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/jdB5MgSUiLP3r"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "277",
+        "title": "Daniela Andrea - 14-06-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/cd7c3650-3b79-4001-94d4-f3f12f64a841.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "279",
+        "title": "Elizabeth Marquez - 12-06-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/c3c3f986-615e-48a6-a6db-428930639ffa.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "234",
+    "title": "Kim Marin - 05-08-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/c3c10181-786c-427f-9a8f-87d7ee03c677.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "65",
+            "name": "Kim Marin",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/c3c10181-786c-427f-9a8f-87d7ee03c677.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/ra2XYvqSTyEfh"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "233",
+        "title": "Malena Doll - 06-08-25",
+        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/e1f1736d-d154-4037-9c4c-2794f3c89362.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "235",
+        "title": "Alejandra Palacios - 03-08-25",
+        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/a7adca76-3d18-4c0c-8cfb-57d448034d03.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

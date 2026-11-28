@@ -1,0 +1,46 @@
+{
+    "id": "216",
+    "title": "Sandra Paola - 05-09-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/612a976f-0d9e-4058-8169-fff2d95ef387.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "54",
+            "name": "Sandra Paola",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/612a976f-0d9e-4058-8169-fff2d95ef387.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/27HcM6rPbAuFz"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "215",
+        "title": "Bequii Alvarado - 06-09-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/d21d1b87-f8eb-495f-b1a1-460d67841bbc.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "217",
+        "title": "Danna Vallejo - 04-09-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/d33b3986-7100-40b0-9081-b766ac8ebf96.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

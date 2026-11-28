@@ -1,6 +1,6 @@
 {
     "id": "60",
-    "title": "Estela Osorio - 24-06-26",
+    "title": "Estella Osorio - 24-06-26",
     "year": 2026,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği",
@@ -13,10 +13,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "12",
-            "name": "Estela Osorio",
+            "id": "81",
+            "name": "Estella Osorio",
             "actor_image": "",
-            "movie_count": 6
+            "movie_count": 9
         }
     ],
     "sources": [
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/cb1fa95a-b326-4d18-aad9-ce541325f9e0.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-27T13:09:50+03:00"
+    "last_updated": "2026-11-28T15:28:42+03:00"
 }

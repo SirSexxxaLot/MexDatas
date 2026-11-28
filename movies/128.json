@@ -1,0 +1,46 @@
+{
+    "id": "128",
+    "title": "Estella Osorio - 25-03-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/92e1e1ce-5092-49df-abc3-91c9a7aca510.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "81",
+            "name": "Estella Osorio",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c4s5-b.cdn.cr\/storage\/media\/92e1e1ce-5092-49df-abc3-91c9a7aca510.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/WbPEfGExwr9ik"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "127",
+        "title": "Danna Vallejo - 29-03-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/833aa4e2-fa82-45bd-b2da-a46a1bbb6db0.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "129",
+        "title": "Kari Cachonda - Gali Diva - 20-03-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/9aea7aba-3329-43c0-b562-c969900aedf3.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

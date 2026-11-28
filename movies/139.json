@@ -1,0 +1,46 @@
+{
+    "id": "139",
+    "title": "Vanessa Teen - 27-02-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/0b7efde4-c4c8-486b-bea0-e485760b4e6d.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "47",
+            "name": "Vanessa Teen",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/0b7efde4-c4c8-486b-bea0-e485760b4e6d.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/4REqHY2VIk1Sg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "138",
+        "title": "Alexandra Paris - 28-02-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/6fe399ad-d5a0-4137-b1c0-ea5f57641381.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "140",
+        "title": "Salome Gil - 26-02-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/71f366f3-898f-4f5b-a6a7-add498e5f2eb.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "179",
+    "title": "Lina Henao - 30-10-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/e2f8a4c6-3d7b-4e19-9a5c-8b1d6f0e3a7c\/thumbs\/e0fa9168-de39-4a40-83b3-59fa6bfc828c.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "61",
+            "name": "Lina Henao",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/mlk-b.cdn.cr\/storage\/media\/e0fa9168-de39-4a40-83b3-59fa6bfc828c.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/HOLhxAHzi34CN"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "178",
+        "title": "Emily Thorne - 31-10-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/c395bfb4-5441-42d3-83b3-834adcaa4262.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "180",
+        "title": "Sofi Lara - 25-10-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/0ee9c1a6-8802-4292-be0b-7baec3a4bf05.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "247",
+    "title": "Anai Loves - 19-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/1a832a18-4aec-4bac-9735-83447d391d10.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "40",
+            "name": "Anai Loves",
+            "actor_image": "",
+            "movie_count": 12
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/1a832a18-4aec-4bac-9735-83447d391d10.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/GVpyiwULx5Fn0"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "246",
+        "title": "Lil Milk - 20-07-25",
+        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/f0fecc76-facf-4183-82ef-2cc051af1bd3.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "248",
+        "title": "Sol Raven - 18-07-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/af88a6db-ff22-40fc-af5d-b3ab1223cdf7.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

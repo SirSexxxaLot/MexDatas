@@ -1,0 +1,46 @@
+{
+    "id": "125",
+    "title": "Alejandra Palacios - 01-04-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/7bb78432-2a34-44e9-8bd8-1c4a22884a52.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "25",
+            "name": "Alejandra Palacios",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/7bb78432-2a34-44e9-8bd8-1c4a22884a52.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/k9e6xz7NOmrjV"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "124",
+        "title": "Anai Loves - 02-04-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/2ef5e19c-ecbd-4196-92c9-ecf8469a8ff2.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "126",
+        "title": "Carolina Guerrero - 31-03-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/ad5267ae-b154-49ed-8c30-c288f909d024.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

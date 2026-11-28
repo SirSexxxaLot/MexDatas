@@ -1,0 +1,46 @@
+{
+    "id": "153",
+    "title": "Sarah Black - 29-11-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/03198364-ddee-4a6a-b614-82166216be57.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "75",
+            "name": "Sarah Black",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ru-b.cdn.cr\/storage\/media\/03198364-ddee-4a6a-b614-82166216be57.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/2h6TI64fPWrFs"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "152",
+        "title": "Adry Blaze - 03-12-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/7617b30f-fcb1-4a7f-a833-3146283788b2.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "154",
+        "title": "Lia Tovar - Mica Spengler - 28-11-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/cf56fbfb-a967-43fb-9eba-d81c3368f90d.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "214",
+    "title": "Sara Blonde - 08-09-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/1e7d2148-55d9-47c1-944c-ca058601ef64.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "69",
+            "name": "Sara Blonde",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/1e7d2148-55d9-47c1-944c-ca058601ef64.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/yyRF8XaUU7eZL"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "213",
+        "title": "Lia Tover - 12-09-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/ad995102-a715-48b1-aa29-f2a1c1689ca1.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "215",
+        "title": "Bequii Alvarado - 06-09-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/d21d1b87-f8eb-495f-b1a1-460d67841bbc.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

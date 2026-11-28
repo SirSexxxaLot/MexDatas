@@ -1,0 +1,46 @@
+{
+    "id": "243",
+    "title": "Gatita Veve - 24-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/cd9d74fd-3434-45d4-8810-eba1b5a312aa.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "64",
+            "name": "Gatita Veve",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/cd9d74fd-3434-45d4-8810-eba1b5a312aa.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/1MX1thIzB2s1s"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "242",
+        "title": "Malena Doll - 25-07-25",
+        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/35c19aaf-fd18-402f-8a1d-cebb9559be42.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "244",
+        "title": "Carolina Guerrero - 23-07-25",
+        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/b5b5cc55-82b7-448f-a021-3f3f3ed87149.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

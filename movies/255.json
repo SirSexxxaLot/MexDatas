@@ -1,0 +1,46 @@
+{
+    "id": "255",
+    "title": "Elizabeth Marquez - 10-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/c9fd9960-db2f-4fed-9198-3a3148a4bad0.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "44",
+            "name": "Elizabeth Marquez",
+            "actor_image": "",
+            "movie_count": 13
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/c9fd9960-db2f-4fed-9198-3a3148a4bad0.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/nfpHtGbHGggiN"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "254",
+        "title": "Lina Henao - 11-07-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/6f74d48c-0777-4856-8cb2-a7f7c5074a50.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "256",
+        "title": "Emily Thorne - 09-07-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/52fe3e69-237a-4ce0-8db4-cc5aacb6d91b.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

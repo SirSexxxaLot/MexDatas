@@ -1,0 +1,46 @@
+{
+    "id": "189",
+    "title": "Lina Henao - 16-10-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/f3c25656-2470-4c12-8786-4b2ea471cd91.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "61",
+            "name": "Lina Henao",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ru-b.cdn.cr\/storage\/media\/f3c25656-2470-4c12-8786-4b2ea471cd91.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/c0drGnjOFWhlf"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "188",
+        "title": "Elizabeth Lara - 19-10-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/e1ebe0e3-4ef5-46d8-981c-c8611db0db89.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "190",
+        "title": "Malena Doll - 15-10-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/9671cc5d-8028-4f0c-babd-0d01aeb7fc77.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "275",
+    "title": "Carolina Guerrero - 17-06-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/5ee73cfc-7a30-4d82-97f4-6823d3bda997.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "48",
+            "name": "Carolina Guerrero",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/5ee73cfc-7a30-4d82-97f4-6823d3bda997.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/cuHGymfbMwsR0"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "274",
+        "title": "Sandra Paola - 18-06-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/ddaabe3f-6d90-4755-aa8f-5d17ff1feab2.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "276",
+        "title": "Silvia Santez - 15-06-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/29b83067-9cb8-4b83-ab9c-b909021e73b6.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

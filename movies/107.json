@@ -1,0 +1,46 @@
+{
+    "id": "107",
+    "title": "Carolinne Cossey - 19-11-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/3f1473a0-51ad-4829-a8ef-3212054b50b8.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "85",
+            "name": "Carolinne Cossey",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c6no3-b.cdn.cr\/storage\/media\/3f1473a0-51ad-4829-a8ef-3212054b50b8.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/29Oo2nC5b8D6b"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "106",
+        "title": "Andrea Castro - 20-11-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/2223ffc8-0f35-466b-a686-c1408a2c265e.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "108",
+        "title": "Luna Solari - 17-11-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/0a217f82-2894-4b2e-ae1e-c7cd66034806.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

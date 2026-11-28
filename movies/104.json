@@ -1,0 +1,46 @@
+{
+    "id": "104",
+    "title": "Angela Spades - 23-11-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/291d6fa5-197a-47c3-a9fd-1f75e9377a1b.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "14",
+            "name": "Angela Spades",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c6no3-b.cdn.cr\/storage\/media\/291d6fa5-197a-47c3-a9fd-1f75e9377a1b.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/VoWIcmQIQgI47"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "103",
+        "title": "Barbara Play - 24-11-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/6dc657ac-56a8-42c5-bad5-7c73ab3334ae.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "105",
+        "title": "Kitzia Suarez - 21-11-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/08f1c291-1433-4167-9b33-a37f388d2a58.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

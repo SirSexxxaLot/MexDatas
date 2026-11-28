@@ -1,6 +1,6 @@
 {
     "id": "73",
-    "title": "Amanda - 02-06-26",
+    "title": "Amanda Mayahuel - 02-06-26",
     "year": 2026,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği",
@@ -13,10 +13,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "41",
-            "name": "Amanda",
+            "id": "20",
+            "name": "Amanda Mayahuel",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 6
         }
     ],
     "sources": [
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/e5c40fb4-aefb-4e9d-8615-892773ff8ad7.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-27T13:09:50+03:00"
+    "last_updated": "2026-11-28T15:28:42+03:00"
 }

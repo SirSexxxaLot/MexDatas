@@ -1,0 +1,46 @@
+{
+    "id": "138",
+    "title": "Alexandra Paris - 28-02-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/6fe399ad-d5a0-4137-b1c0-ea5f57641381.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "49",
+            "name": "Alexandra Paris",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/6fe399ad-d5a0-4137-b1c0-ea5f57641381.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/8FHgy8wQLq5sQ"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "137",
+        "title": "Anai Love - 02-03-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/fe46c5e3-b09f-48dd-aa3e-346cbfe30978.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "139",
+        "title": "Vanessa Teen - 27-02-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/0b7efde4-c4c8-486b-bea0-e485760b4e6d.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

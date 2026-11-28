@@ -1,6 +1,6 @@
 {
     "id": "30",
-    "title": "Silvia - 13-08-26",
+    "title": "Silvia Santez - 13-08-26",
     "year": 2026,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği",
@@ -13,10 +13,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "23",
-            "name": "Silvia",
+            "id": "28",
+            "name": "Silvia Santez",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 6
         }
     ],
     "sources": [
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/20efd070-715b-45bd-88fd-54933a492d23.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-27T13:09:49+03:00"
+    "last_updated": "2026-11-28T15:28:42+03:00"
 }

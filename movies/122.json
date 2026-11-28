@@ -1,0 +1,46 @@
+{
+    "id": "122",
+    "title": "Alexandra Paris - 05-04-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/1a68ecc0-fd1d-4b77-bedf-3625be892e4b.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "49",
+            "name": "Alexandra Paris",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c4s5-b.cdn.cr\/storage\/media\/1a68ecc0-fd1d-4b77-bedf-3625be892e4b.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/DDNAeESYCMwZA"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "121",
+        "title": "Nicky Ferrari - 06-04-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/4c5847ef-66a1-4455-8058-1334f339d3e6.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "123",
+        "title": "Malena Doll - 04-04-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/48d11d82-d69e-4885-b2bf-e398fa4372e9.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

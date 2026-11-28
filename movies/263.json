@@ -1,0 +1,46 @@
+{
+    "id": "263",
+    "title": "Nicole Zurich - 01-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/dcceafe6-4efa-48ce-bea1-632ea1a1b175.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "7",
+            "name": "Nicole Zurich",
+            "actor_image": "",
+            "movie_count": 17
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/dcceafe6-4efa-48ce-bea1-632ea1a1b175.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/FNbSN6L8sDbL3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "262",
+        "title": "Lina Henao - 02-07-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/6cc23f20-e4ee-429f-97a9-2f71717673b9.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "264",
+        "title": "Maria Rojas - 29-06-25",
+        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/2123c791-5ead-4ec5-9354-15bf407d61cf.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "182",
+    "title": "Emily Thorne - 26-10-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/d6d7eee5-8850-4db1-86a4-4f52ecffb885.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 10
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ck-b.cdn.cr\/storage\/media\/d6d7eee5-8850-4db1-86a4-4f52ecffb885.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/RF2GbptzJqcmF"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "181",
+        "title": "Mica Spengler - 27-10-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/32d8f52f-0cb7-481a-a9b6-df033d7a2dff.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "183",
+        "title": "Sandra Paola - 25-10-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/ed8273ac-eed9-4999-a450-abf5dd8dc497.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

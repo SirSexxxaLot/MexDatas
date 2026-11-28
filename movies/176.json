@@ -1,0 +1,46 @@
+{
+    "id": "176",
+    "title": "Anai Loves - 02-11-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/e2f8a4c6-3d7b-4e19-9a5c-8b1d6f0e3a7c\/thumbs\/6e1a65e6-d7b9-4d52-bacc-77356e1cee0c.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "40",
+            "name": "Anai Loves",
+            "actor_image": "",
+            "movie_count": 12
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/mlk-b.cdn.cr\/storage\/media\/6e1a65e6-d7b9-4d52-bacc-77356e1cee0c.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/cPpPP7q6ePD1B"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "175",
+        "title": "Elizabeth Marqueze - 03-11-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/3da92d72-b19a-484b-80d2-d389ed39ca4f.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "177",
+        "title": "Malena Doll - 01-11-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/092d371b-c1fe-4d65-b236-2608b8d4ebab.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

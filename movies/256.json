@@ -1,0 +1,46 @@
+{
+    "id": "256",
+    "title": "Emily Thorne - 09-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/52fe3e69-237a-4ce0-8db4-cc5aacb6d91b.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 10
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/52fe3e69-237a-4ce0-8db4-cc5aacb6d91b.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/F2uCkpo2MBe7g"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "255",
+        "title": "Elizabeth Marquez - 10-07-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/c9fd9960-db2f-4fed-9198-3a3148a4bad0.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "257",
+        "title": "Daniela Andrea - 08-07-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/1cca89eb-fe0f-4b76-977f-5c7cc33bca10.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

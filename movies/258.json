@@ -1,0 +1,46 @@
+{
+    "id": "258",
+    "title": "Bequii Alvarado - 06-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/67a26d66-cc57-4672-8744-72eefc565378.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "22",
+            "name": "Bequii Alvarado",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/67a26d66-cc57-4672-8744-72eefc565378.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/TZHdggZSPexZU"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "257",
+        "title": "Daniela Andrea - 08-07-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/1cca89eb-fe0f-4b76-977f-5c7cc33bca10.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "259",
+        "title": "Carolina Guerrero - 05-07-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/a74e3a9b-d97c-40b4-8345-f7f433cd4a10.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

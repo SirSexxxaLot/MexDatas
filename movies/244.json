@@ -1,0 +1,46 @@
+{
+    "id": "244",
+    "title": "Carolina Guerrero - 23-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/b5b5cc55-82b7-448f-a021-3f3f3ed87149.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "48",
+            "name": "Carolina Guerrero",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/b5b5cc55-82b7-448f-a021-3f3f3ed87149.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/9sbtqjWukTqOM"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "243",
+        "title": "Gatita Veve - 24-07-25",
+        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/cd9d74fd-3434-45d4-8810-eba1b5a312aa.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "245",
+        "title": "Gali Diva - 22-07-25",
+        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/ddffd677-7402-4e23-9c94-4bf0e6a9d093.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

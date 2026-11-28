@@ -1,0 +1,46 @@
+{
+    "id": "195",
+    "title": "Sandra Paola - 09-10-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/4a64d3cf-b781-4480-a444-f6042b8b12b8.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "54",
+            "name": "Sandra Paola",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ru-b.cdn.cr\/storage\/media\/4a64d3cf-b781-4480-a444-f6042b8b12b8.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/oh3HGkgQkyWJr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "194",
+        "title": "Mica Spengler - 13-10-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/03742252-685e-45a1-8805-487baceaf2e7.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "196",
+        "title": "Mica Spengler - 10-10-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/ccd735ca-5a73-47e7-bfa1-a133026b9348.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

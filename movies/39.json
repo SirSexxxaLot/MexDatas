@@ -16,7 +16,7 @@
             "id": "11",
             "name": "Michelle Dom",
             "actor_image": "",
-            "movie_count": 5
+            "movie_count": 6
         }
     ],
     "sources": [
@@ -33,7 +33,7 @@
     ],
     "previous_movie_data": {
         "id": "38",
-        "title": "Estela Osorio - 31-07-26",
+        "title": "Estella Osorio - 31-07-26",
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/7c77cb0a-41fb-4049-9351-021ffb1bbdb7.mp4_grid.png"
     },
     "next_movie_data": {
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/e577d694-5a84-4fa6-8fb4-97bac63aacfe.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-27T13:09:49+03:00"
+    "last_updated": "2026-11-28T15:28:42+03:00"
 }

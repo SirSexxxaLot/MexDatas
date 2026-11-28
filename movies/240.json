@@ -1,0 +1,46 @@
+{
+    "id": "240",
+    "title": "Daniela Andrea - 29-07-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/65cc7af3-63e3-47ac-a8d0-c1e45a5c4d0c.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "59",
+            "name": "Daniela Andrea",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/65cc7af3-63e3-47ac-a8d0-c1e45a5c4d0c.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/LCGQmrMCgx0lK"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "239",
+        "title": "Gatita Veve - 30-07-25",
+        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/6449f06b-123c-4600-8891-495586f26794.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "241",
+        "title": "Lil Milk - 27-07-25",
+        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/708795a7-2ee4-4487-ae54-933a24fbd22f.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

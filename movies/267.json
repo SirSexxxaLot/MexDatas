@@ -1,0 +1,46 @@
+{
+    "id": "267",
+    "title": "Daniela Andrea - 26-06-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/71c4d78e-2f4b-4277-9a6c-9d2149c5b1a8.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "59",
+            "name": "Daniela Andrea",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/71c4d78e-2f4b-4277-9a6c-9d2149c5b1a8.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/wLJzt9I29IVVa"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "266",
+        "title": "Elizabeth Marquez - 27-06-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/8ad09c69-7be0-45e3-aac3-c2ed81c5fbea.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "268",
+        "title": "Anai Loves - Gali Diva - 25-06-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/fc85164b-6d78-4fed-89d8-6e198d159eff.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "173",
+    "title": "Lia Tovar - 06-11-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/ce845698-3ced-4322-9362-9bd356c20337.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "45",
+            "name": "Lia Tovar",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/ce845698-3ced-4322-9362-9bd356c20337.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/fxcBYUVSyuhnW"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "172",
+        "title": "Sol Raven - 07-11-25",
+        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/47590704-dd25-49c5-9584-3ad67debcd4c.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "174",
+        "title": "Analia Lipha - 05-11-25",
+        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/7b24c08a-12cc-430b-ae5e-5dd38934149e.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

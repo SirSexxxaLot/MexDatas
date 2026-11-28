@@ -16,7 +16,7 @@
             "id": "19",
             "name": "Camila Henao",
             "actor_image": "",
-            "movie_count": 5
+            "movie_count": 8
         }
     ],
     "sources": [
@@ -33,7 +33,7 @@
     ],
     "previous_movie_data": {
         "id": "34",
-        "title": "Gabriela Veracruz - 08-08-26",
+        "title": "Gaby Veracruz - 08-08-26",
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/2776d3c6-5653-4dcc-924f-442e0710955b.mp4_grid.png"
     },
     "next_movie_data": {
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/b1cb6e71-98b0-4026-a466-90a2ae959d3e.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-27T13:09:49+03:00"
+    "last_updated": "2026-11-28T15:28:42+03:00"
 }

@@ -1,0 +1,46 @@
+{
+    "id": "291",
+    "title": "Daniela Andrea - 29-05-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/18a09534-1f49-44d6-9f93-ce0434f61e83.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "59",
+            "name": "Daniela Andrea",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/18a09534-1f49-44d6-9f93-ce0434f61e83.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/MyaQgBAhw9CeR"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "290",
+        "title": "Elizabeth Marquez - 30-05-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/a556f09d-5017-4ffe-8bcb-7824b23d3363.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "292",
+        "title": "Sol Raven - 28-05-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/680a871e-84f8-4ddd-a162-cec6564b369b.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

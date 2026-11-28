@@ -1,0 +1,46 @@
+{
+    "id": "298",
+    "title": "Melanie Caceres - 21-05-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/7328c3a0-e440-4753-8b86-3a5a5ec2082c.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "53",
+            "name": "Melanie Caceres",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/7328c3a0-e440-4753-8b86-3a5a5ec2082c.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/2p8EyHogfzoEV"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "297",
+        "title": "Sandra Paola - 22-05-25",
+        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/836cfaa5-d319-4660-ac19-7b4b62669d35.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "299",
+        "title": "Danna Vallejo - 20-05-25",
+        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/193f3356-4c08-47da-934b-70c20696d95d.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "187",
+    "title": "Sarah Black - 20-10-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/d793a143-9be6-431f-96b3-215d4bd4d1d6.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "75",
+            "name": "Sarah Black",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ck-b.cdn.cr\/storage\/media\/d793a143-9be6-431f-96b3-215d4bd4d1d6.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/2XhY2jZhRxOQ1"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "186",
+        "title": "Sofi Lara - 21-10-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/205f6793-70a0-462d-bbfa-138a2ab21103.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "188",
+        "title": "Elizabeth Lara - 19-10-25",
+        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/e1ebe0e3-4ef5-46d8-981c-c8611db0db89.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

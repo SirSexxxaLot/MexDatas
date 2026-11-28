@@ -1,0 +1,46 @@
+{
+    "id": "130",
+    "title": "Kari Cachonda - 15-03-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/ef15a17c-9325-4350-bc5c-33cc1db610da.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "27",
+            "name": "Kari Cachonda",
+            "actor_image": "",
+            "movie_count": 13
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/ef15a17c-9325-4350-bc5c-33cc1db610da.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/9lrORE8PW6AMS"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "129",
+        "title": "Kari Cachonda - Gali Diva - 20-03-26",
+        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/9aea7aba-3329-43c0-b562-c969900aedf3.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "131",
+        "title": "Emily Thorne - 13-03-26",
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/90bbe1e1-e2c9-4918-8c93-ba350e384475.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}

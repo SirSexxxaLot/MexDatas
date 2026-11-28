@@ -1,0 +1,46 @@
+{
+    "id": "150",
+    "title": "Adry Blaze - 16-12-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/36583970-002f-4062-9c1f-6f9d1247a4a0.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "46",
+            "name": "Adry Blaze",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/36583970-002f-4062-9c1f-6f9d1247a4a0.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/tDMsWYPVR8mHX"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "149",
+        "title": "Sarah Black - 17-12-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/683148c6-dbb5-4e7a-aa2e-97a9f9f42bba.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "151",
+        "title": "Elizabeth Marquez - 10-12-25",
+        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/32d0d602-ce29-400f-beab-925e3f08d263.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-28T15:28:42+03:00"
+}
