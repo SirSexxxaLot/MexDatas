@@ -1,0 +1,46 @@
+{
+    "id": "407",
+    "title": "Nicole Zurich - 25-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/399e0d07-4839-4eb3-b623-01671bf2e09a.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "7",
+            "name": "Nicole Zurich",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1sp-b.cdn.cr\/storage\/media\/399e0d07-4839-4eb3-b623-01671bf2e09a.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/T2mmPbkaFNpMN"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "406",
+        "title": "Elizabeth Marquez - 27-01-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/fbff839f-f33e-469a-968b-79fbae1b9024.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "408",
+        "title": "Karol Jaramillo - 24-01-25",
+        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/45a71257-0b51-439d-a65f-ed72d9b9b817.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "317",
+    "title": "Carolina Guerrero - 27-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/da1b29ea-d9f8-4df3-b9d5-15053f766aca.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "48",
+            "name": "Carolina Guerrero",
+            "actor_image": "",
+            "movie_count": 12
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/da1b29ea-d9f8-4df3-b9d5-15053f766aca.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/yuOdZ5unSFoE1"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "316",
+        "title": "Lina Henao - 29-04-25",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/9c658ca4-2389-4e7b-b988-0077ed3d595d.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "318",
+        "title": "Kari Cachonda - 25-04-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/0481f453-2f8e-485d-8b40-f67c9c38025c.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

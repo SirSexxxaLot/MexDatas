@@ -1,0 +1,46 @@
+{
+    "id": "362",
+    "title": "Emily Thorne - 10-03-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/29c138c4-8e70-41ca-833f-23029b63f141.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 22
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/29c138c4-8e70-41ca-833f-23029b63f141.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/VqrqV53wY1hQ3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "361",
+        "title": "Anai Loves - 11-03-25",
+        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/d6c1769b-9a1f-40c9-979e-52c10af57cb7.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "363",
+        "title": "Alejandra Palacios - 09-03-25",
+        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/679bc350-2141-46b6-a9cb-e5f467c13b1f.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

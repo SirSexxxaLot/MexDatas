@@ -1,0 +1,46 @@
+{
+    "id": "330",
+    "title": "Gaby Veracruz - 12-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/8738ff9e-f7ec-4cbb-872b-29a432b66c33.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "31",
+            "name": "Gaby Veracruz",
+            "actor_image": "",
+            "movie_count": 14
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/8738ff9e-f7ec-4cbb-872b-29a432b66c33.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/eF398mTGuICoE"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "329",
+        "title": "Aisha Ferrari - 13-04-25",
+        "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/80cdeb1c-5e9b-4c91-844d-52177a2bf66e.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "331",
+        "title": "Kari Cachonda - 10-04-25",
+        "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/3d67ab45-c406-4270-a5a7-fb2295f35323.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

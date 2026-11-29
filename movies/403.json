@@ -1,0 +1,46 @@
+{
+    "id": "403",
+    "title": "Gali Diva - 28-01-25 4k",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/f97ba05b-dba5-4796-a5a2-d20692bcc9c0.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 23
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2rm-b.cdn.cr\/storage\/media\/f97ba05b-dba5-4796-a5a2-d20692bcc9c0.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/90Wy0dFiQbwNY"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "402",
+        "title": "Sol Raven - 29-01-25",
+        "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/8ccc0915-d4e7-4e4c-bbf9-c2c52a13c905.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "404",
+        "title": "Gali Diva - 28-01-25",
+        "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/96af7bdb-125b-43aa-9752-6298c2bc6c18.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

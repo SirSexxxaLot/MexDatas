@@ -1,0 +1,46 @@
+{
+    "id": "312",
+    "title": "Nicole Love - 03-05-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/cdd5f2f0-db1d-4dd9-9fb3-ad3c79643a53.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "127",
+            "name": "Nicole Love",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/cdd5f2f0-db1d-4dd9-9fb3-ad3c79643a53.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/JLgIL7rqoBFNo"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "311",
+        "title": "Ambar Prada - 04-05-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/4d6577fd-251d-4c14-a934-3eba1ead5db4.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "313",
+        "title": "Malena Doll - 02-05-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/3310e790-da58-4c9f-b435-dabd79d45968.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

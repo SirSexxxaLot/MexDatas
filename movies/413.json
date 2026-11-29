@@ -1,0 +1,46 @@
+{
+    "id": "413",
+    "title": "Camila Costa - 18-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/82522886-b844-4941-ad8d-b943cfaf809b.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "90",
+            "name": "Camila Costa",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/82522886-b844-4941-ad8d-b943cfaf809b.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/7UpO6vjQPry86"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "412",
+        "title": "Daniela Andrea - 20-01-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/cec2163a-995e-4aa5-a6ea-88c6465e0129.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "414",
+        "title": "Nicole Zurich - Gatita Veve - 17-01-25",
+        "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/2adbe2f1-5cda-48fd-aed2-74db9df0805e.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

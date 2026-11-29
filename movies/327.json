@@ -1,0 +1,46 @@
+{
+    "id": "327",
+    "title": "Claudia De La Vega - 15-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/bef054a3-57f5-4fd7-b1d3-52bafd25a11c.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "125",
+            "name": "Claudia De La Vega",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/bef054a3-57f5-4fd7-b1d3-52bafd25a11c.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/KTkvhFgd0wyYR"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "326",
+        "title": "Celeste Alba - 16-04-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/0ec1ed13-cb85-4624-ba4c-9ff0f6d2ab77.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "328",
+        "title": "Sandra Paola - 14-04-25",
+        "poster": "https:\/\/static.scdn.st\/b3d7e1a2-4f8c-4b2a-9e6d-1a2b3c4d5e6f\/thumbs\/7b7ba4d2-5f33-4aef-8025-30b5e39c6b9d.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

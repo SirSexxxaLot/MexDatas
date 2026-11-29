@@ -1,0 +1,46 @@
+{
+    "id": "463",
+    "title": "Sarah Black - 30-11-24",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/76971a57-548e-463d-be97-de7f870aca40.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "75",
+            "name": "Sarah Black",
+            "actor_image": "",
+            "movie_count": 16
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/76971a57-548e-463d-be97-de7f870aca40.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/XWHNHzlC1ym8Q"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "462",
+        "title": "Dasha - 01-12-24",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/ce6618df-22d1-41b4-a377-3d463f7ea19e.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "464",
+        "title": "Anai Loves - 29-11-24",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/11cfa629-0879-47b6-929d-7768cc049c92.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

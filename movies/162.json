@@ -16,7 +16,7 @@
             "id": "7",
             "name": "Nicole Zurich",
             "actor_image": "",
-            "movie_count": 17
+            "movie_count": 30
         },
         {
             "id": "71",
@@ -48,5 +48,5 @@
         "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/3941109b-f029-4ae1-b479-dad9e2086fb6.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-28T15:28:42+03:00"
+    "last_updated": "2026-11-29T12:12:21+03:00"
 }

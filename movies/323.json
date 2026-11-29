@@ -1,0 +1,46 @@
+{
+    "id": "323",
+    "title": "Carolina Guerrero - 19-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/2202c070-a657-454b-8301-6a06a20ef458.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "48",
+            "name": "Carolina Guerrero",
+            "actor_image": "",
+            "movie_count": 12
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/2202c070-a657-454b-8301-6a06a20ef458.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/H11eToG2hAZyt"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "322",
+        "title": "Silvia Santez - 22-04-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/4c906326-01f2-48ef-ab9c-5a5be41efe16.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "324",
+        "title": "Haide Unique - 20-04-25",
+        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/70e106c7-75ab-4285-a741-d8c065cca7c6.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

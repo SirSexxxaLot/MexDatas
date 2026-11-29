@@ -1,0 +1,46 @@
+{
+    "id": "301",
+    "title": "Sol Raven - 17-05-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/a0d9b439-893f-415e-8af0-b70a36ab05a0.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 10
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/a0d9b439-893f-415e-8af0-b70a36ab05a0.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/CozUPBUunU5c3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "300",
+        "title": "Maria Rojas - 18-05-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/fbe1a053-834f-4156-b8e2-794d73249d27.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "302",
+        "title": "Ashley Sanz - 16-05-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/af8045d3-ac1c-4f1a-96b1-095200ec3461.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

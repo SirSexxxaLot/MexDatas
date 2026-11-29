@@ -1,0 +1,46 @@
+{
+    "id": "345",
+    "title": "Sol Raven - 28-03-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/4249ecba-13f5-4a00-a792-d703f7645797.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 10
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/4249ecba-13f5-4a00-a792-d703f7645797.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/5XhCX5u2fjo23"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "344",
+        "title": "Alejandra Palacios - 29-03-25",
+        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/f0760b89-2f6b-4ba6-bfcd-fc77dafb9f85.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "346",
+        "title": "Kari Cachonda - 27-03-25",
+        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/cba58d2c-257c-476e-9d45-fc3f28413b89.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

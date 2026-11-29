@@ -1,0 +1,46 @@
+{
+    "id": "456",
+    "title": "Anai Loves - 06-12-24",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/221a6a05-584a-40ff-9218-06722ead49dc.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "40",
+            "name": "Anai Loves",
+            "actor_image": "",
+            "movie_count": 21
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1sp-b.cdn.cr\/storage\/media\/221a6a05-584a-40ff-9218-06722ead49dc.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/pFKKRUuLi7kHY"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "455",
+        "title": "Salome Gil - 07-12-24",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/16648b4d-262f-4b0e-b302-907d9242047e.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "457",
+        "title": "Elizabeth Marquez - 05-12-24",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/d2122404-d9c5-4bf2-8044-7c431f55dda1.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

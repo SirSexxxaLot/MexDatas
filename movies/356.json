@@ -1,0 +1,46 @@
+{
+    "id": "356",
+    "title": "Harley Rosembush - 16-03-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/08c0cd4e-291e-488a-89e8-19c83bf20fef.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "34",
+            "name": "Harley Rosembush",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/08c0cd4e-291e-488a-89e8-19c83bf20fef.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/yxfoPRwR4RP2k"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "355",
+        "title": "Elizabeth Marquez - 17-03-25",
+        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/4e667fa7-a08c-4c65-af6b-dc5b1b07b85f.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "357",
+        "title": "Daniela Gomez - 15-03-25",
+        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/07562bb2-e1da-4a2f-8cf9-9a3bd6c323b3.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

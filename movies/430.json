@@ -1,0 +1,46 @@
+{
+    "id": "430",
+    "title": "Silvia Santez - 31-12-24",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/37e51230-552c-4d12-8b13-56864d7ed656.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "28",
+            "name": "Silvia Santez",
+            "actor_image": "",
+            "movie_count": 15
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/37e51230-552c-4d12-8b13-56864d7ed656.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/tAaMYOygt7Rr2"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "429",
+        "title": "Malena Doll - 02-01-25",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/28c8c087-96e5-4d20-bce7-c3c7ccabe2b3.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "431",
+        "title": "Gali Diva - Marcieli Koltermann - 01-01-25",
+        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/b950cf65-3683-4a8c-b670-32ad9197d226.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

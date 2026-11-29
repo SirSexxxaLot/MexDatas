@@ -1,0 +1,46 @@
+{
+    "id": "459",
+    "title": "Yorgelis Carrillo - 03-12-24",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/6e16f83d-9755-4247-9854-833a6cb98e48.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "111",
+            "name": "Yorgelis Carrillo",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1sp-b.cdn.cr\/storage\/media\/6e16f83d-9755-4247-9854-833a6cb98e48.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/oyLgZ1IBIeczv"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "458",
+        "title": "Emily Thorne - 04-12-24",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/8fc7a47e-3cc3-4be6-a765-5661fc358116.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "460",
+        "title": "Nicole Zurich - Haide Unique - 02-12-24",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/6bc33fa1-fdc7-4c97-ae25-5a53559c9c2b.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

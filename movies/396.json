@@ -1,0 +1,46 @@
+{
+    "id": "396",
+    "title": "Marcieli Koltermann - 04-02-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/bf13e7b1-e54d-4ffa-88b1-bb7179925700.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "87",
+            "name": "Marcieli Koltermann",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/bf13e7b1-e54d-4ffa-88b1-bb7179925700.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/H9uxBZS5IOxsD"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "395",
+        "title": "Daniela Andrea - 05-02-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/e1ade48c-2484-4af1-82a9-2b81ba29387d.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "397",
+        "title": "Haide Unique - 03-02-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/89a230da-6707-41a9-8abd-d1c0cd52b110.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:21+03:00"
+}

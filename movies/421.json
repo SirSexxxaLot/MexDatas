@@ -1,0 +1,46 @@
+{
+    "id": "421",
+    "title": "Yorgelis Carrillo - 10-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/1eb0bab2-2574-40f6-b70d-765dda07ba57.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "111",
+            "name": "Yorgelis Carrillo",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c4ta-b.cdn.cr\/storage\/media\/1eb0bab2-2574-40f6-b70d-765dda07ba57.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/wBo6sIhJZ9drj"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "420",
+        "title": "Gali Diva - 11-01-25",
+        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/0653d756-809b-4e1c-9d77-3def64504454.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "422",
+        "title": "Anai Loves - Daniela Andrea - Devil Khloe - 09-01-25",
+        "poster": "https:\/\/static.scdn.st\/b3d7e1a2-4f8c-4b2a-9e6d-1a2b3c4d5e6f\/thumbs\/a29ba1a9-6146-498f-a7df-85551c4b608c.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

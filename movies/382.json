@@ -1,0 +1,46 @@
+{
+    "id": "382",
+    "title": "Mia Sanz - 18-02-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/6ca3a894-f898-43f9-83a2-80148634874c.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "116",
+            "name": "Mia Sanz",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/6ca3a894-f898-43f9-83a2-80148634874c.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/429xTLLRil7nZ"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "381",
+        "title": "Gali Diva - 19-02-25",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/885126c0-7484-432a-8fab-d5ed3cb7ad3b.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "383",
+        "title": "Diann Ornelas - 17-02-25",
+        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/af6e0b02-51fc-4df2-a834-c0dd3fc0d7fb.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:21+03:00"
+}

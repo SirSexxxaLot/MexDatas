@@ -1,0 +1,46 @@
+{
+    "id": "404",
+    "title": "Gali Diva - 28-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/96af7bdb-125b-43aa-9752-6298c2bc6c18.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 23
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2rm-b.cdn.cr\/storage\/media\/96af7bdb-125b-43aa-9752-6298c2bc6c18.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/OEIYgL6CofUXX"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "403",
+        "title": "Gali Diva - 28-01-25 4k",
+        "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/f97ba05b-dba5-4796-a5a2-d20692bcc9c0.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "405",
+        "title": "Ashley Sanz - 26-01-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/837fa661-37e2-4f9d-9a38-18dd8ea36670.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

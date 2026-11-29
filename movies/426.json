@@ -1,0 +1,46 @@
+{
+    "id": "426",
+    "title": "Isadora - 05-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/08b04e98-d2bf-4306-b95a-e07fb498050a.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "114",
+            "name": "Isadora",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/08b04e98-d2bf-4306-b95a-e07fb498050a.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/GzNNTqX9cVaC6"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "425",
+        "title": "Lina Henao - 06-01-25",
+        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/e42b0090-0627-4ef5-8f0e-139a0e23a4d5.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "427",
+        "title": "Salome Gil - 05-01-25",
+        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/96585457-54b7-4d5f-a5cf-f3147bcbd1f4.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

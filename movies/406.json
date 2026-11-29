@@ -1,0 +1,46 @@
+{
+    "id": "406",
+    "title": "Elizabeth Marquez - 27-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/fbff839f-f33e-469a-968b-79fbae1b9024.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "44",
+            "name": "Elizabeth Marquez",
+            "actor_image": "",
+            "movie_count": 25
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/fbff839f-f33e-469a-968b-79fbae1b9024.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/TxCj9h4zWJpsc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "405",
+        "title": "Ashley Sanz - 26-01-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/837fa661-37e2-4f9d-9a38-18dd8ea36670.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "407",
+        "title": "Nicole Zurich - 25-01-25",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/399e0d07-4839-4eb3-b623-01671bf2e09a.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

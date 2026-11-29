@@ -1,0 +1,46 @@
+{
+    "id": "303",
+    "title": "Carolina Guerrero - 14-05-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/9fc8b764-08ba-4326-b745-b2e86c8388f2.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "48",
+            "name": "Carolina Guerrero",
+            "actor_image": "",
+            "movie_count": 12
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/9fc8b764-08ba-4326-b745-b2e86c8388f2.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/h2P5YSbwVWxp8"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "302",
+        "title": "Ashley Sanz - 16-05-25",
+        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/af8045d3-ac1c-4f1a-96b1-095200ec3461.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "304",
+        "title": "Daniela Andrea - 13-05-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/54af5be2-1d43-40f4-95ca-3effef090825.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

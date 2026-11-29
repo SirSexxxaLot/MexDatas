@@ -1,0 +1,46 @@
+{
+    "id": "339",
+    "title": "Nicole Zurich - 02-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/976f056a-2fba-44de-884d-726d07542933.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "7",
+            "name": "Nicole Zurich",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/976f056a-2fba-44de-884d-726d07542933.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/hTnlgKpZNoIAV"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "338",
+        "title": "Diann Ornelas - 03-04-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/17dfa113-dd9f-49a7-aeaf-cc9f76556bc9.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "340",
+        "title": "Emily Thorne - 24-03-25",
+        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/a30f882d-6640-4b77-ba57-0289b370211c.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

@@ -1,0 +1,46 @@
+{
+    "id": "409",
+    "title": "Lina Henao - 23-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/a1fea51d-7101-4d5a-95b9-5022685af976.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "61",
+            "name": "Lina Henao",
+            "actor_image": "",
+            "movie_count": 16
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2rm-b.cdn.cr\/storage\/media\/a1fea51d-7101-4d5a-95b9-5022685af976.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/XYvjeBEi3Vamh"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "408",
+        "title": "Karol Jaramillo - 24-01-25",
+        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/45a71257-0b51-439d-a65f-ed72d9b9b817.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "410",
+        "title": "Kim Marin - 21-01-25",
+        "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/a0f5d736-3684-44fe-9a55-5951832e2bf6.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

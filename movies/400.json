@@ -1,0 +1,46 @@
+{
+    "id": "400",
+    "title": "Gaby Veracruz - 31-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/4fbb568b-151c-47b3-9a16-42e849ce9489.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "31",
+            "name": "Gaby Veracruz",
+            "actor_image": "",
+            "movie_count": 14
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/4fbb568b-151c-47b3-9a16-42e849ce9489.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/HqS1ZlNUoNQye"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "399",
+        "title": "Malena Doll - 01-02-25",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/cd189b5a-5dac-420c-bc0a-09ecc052e4dc.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "401",
+        "title": "Devil Khloe - 30-01-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/596d962f-00fd-411a-94b9-fb591153e889.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:21+03:00"
+}

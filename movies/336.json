@@ -1,0 +1,46 @@
+{
+    "id": "336",
+    "title": "Silvia Santez - 05-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/95df6660-b1ec-40db-8acc-f83d45b9f574.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "28",
+            "name": "Silvia Santez",
+            "actor_image": "",
+            "movie_count": 15
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c4ta-b.cdn.cr\/storage\/media\/95df6660-b1ec-40db-8acc-f83d45b9f574.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/PwT2GsV5gyvMS"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "335",
+        "title": "Valeria Lopez - 06-04-25",
+        "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/86fef140-e69b-4465-9a7c-3e7d565c663f.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "337",
+        "title": "Anai Loves - 04-04-25",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/e2f6f108-6fac-4c78-819e-4240a249f127.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

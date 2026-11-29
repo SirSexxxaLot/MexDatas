@@ -1,0 +1,52 @@
+{
+    "id": "416",
+    "title": "Elizabeth Marquez - Sarah Black - 15-01-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/6dee9efa-46ba-4c8f-beb3-5cf4ac4de2c1.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "44",
+            "name": "Elizabeth Marquez",
+            "actor_image": "",
+            "movie_count": 25
+        },
+        {
+            "id": "75",
+            "name": "Sarah Black",
+            "actor_image": "",
+            "movie_count": 16
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2rm-b.cdn.cr\/storage\/media\/6dee9efa-46ba-4c8f-beb3-5cf4ac4de2c1.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/06GPkETFcrAsH"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "415",
+        "title": "Marcieli Koltermann - 16-01-25",
+        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/63c0bfde-ddcc-4988-90fc-efba11b96390.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "417",
+        "title": "Malena Doll - 14-01-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/8599a744-6011-4175-bf79-e4965f64d36d.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

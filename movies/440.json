@@ -1,0 +1,46 @@
+{
+    "id": "440",
+    "title": "Daniela Andrea - 21-12-24",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/ef0a1d31-fa22-4717-9dc8-8f5ed616c458.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "59",
+            "name": "Daniela Andrea",
+            "actor_image": "",
+            "movie_count": 16
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/ef0a1d31-fa22-4717-9dc8-8f5ed616c458.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/mcqfZSLjKKRKS"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "439",
+        "title": "Silvia Santez - 23-12-24",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/80056129-4377-44ae-a3cc-a2ab73bdf3d7.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "441",
+        "title": "Karol Jaramillo - 22-12-24",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/31e104e2-80a8-46fa-a799-208d6f5bc21a.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

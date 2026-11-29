@@ -1,0 +1,52 @@
+{
+    "id": "342",
+    "title": "Carolina Guerrero - Sarah Black - 31-03-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/b7ec5d22-c20c-47a4-bd0b-97bef379a884.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "48",
+            "name": "Carolina Guerrero",
+            "actor_image": "",
+            "movie_count": 12
+        },
+        {
+            "id": "75",
+            "name": "Sarah Black",
+            "actor_image": "",
+            "movie_count": 16
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/b7ec5d22-c20c-47a4-bd0b-97bef379a884.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/bZ3mRVKA5oL8X"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "341",
+        "title": "Karen Sleen - 01-04-25",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/47e9f6b3-5f6c-4d31-953b-7efe5ea89d3f.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "343",
+        "title": "Elizabeth Lara - 30-03-25",
+        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/bec75f12-a1be-4880-a0c8-8a64e01f66fc.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

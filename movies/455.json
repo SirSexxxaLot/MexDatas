@@ -1,0 +1,46 @@
+{
+    "id": "455",
+    "title": "Salome Gil - 07-12-24",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/16648b4d-262f-4b0e-b302-907d9242047e.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "82",
+            "name": "Salome Gil",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1sp-b.cdn.cr\/storage\/media\/16648b4d-262f-4b0e-b302-907d9242047e.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/wQaEkq7HHhgNR"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "454",
+        "title": "Naty Delgado - 08-12-24",
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/45d0b6bf-e795-4c2b-a445-4a5bea8e24b3.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "456",
+        "title": "Anai Loves - 06-12-24",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/221a6a05-584a-40ff-9218-06722ead49dc.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

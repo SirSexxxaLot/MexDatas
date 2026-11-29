@@ -1,0 +1,46 @@
+{
+    "id": "320",
+    "title": "Ashley Sanz - 24-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/20385ccc-dfe8-46ee-ac18-d09490f44e50.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "36",
+            "name": "Ashley Sanz",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/20385ccc-dfe8-46ee-ac18-d09490f44e50.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/FaiUNKJaCfUUO"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "319",
+        "title": "Daniela Andrea - 26-04-25",
+        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/2b26da47-c041-4868-b4d0-7e62fe14caa1.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "321",
+        "title": "Diann Ornelas - 23-04-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/5b81998f-faeb-45ba-a8ea-ff4ad7c9ffd6.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

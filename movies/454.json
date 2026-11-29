@@ -1,0 +1,46 @@
+{
+    "id": "454",
+    "title": "Naty Delgado - 08-12-24",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/45d0b6bf-e795-4c2b-a445-4a5bea8e24b3.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "94",
+            "name": "Naty Delgado",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/45d0b6bf-e795-4c2b-a445-4a5bea8e24b3.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/Yn0d9o9yudcAw"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "453",
+        "title": "Devil Khloe - 09-12-24",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/68de04cc-7ff4-450d-a842-12d2f357b3ed.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "455",
+        "title": "Salome Gil - 07-12-24",
+        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/16648b4d-262f-4b0e-b302-907d9242047e.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}

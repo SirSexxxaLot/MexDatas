@@ -1,0 +1,46 @@
+{
+    "id": "375",
+    "title": "Yorgelis Carrillo - 25-02-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/bf892bfd-04af-4e13-b49b-07c56f8c99a4.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "111",
+            "name": "Yorgelis Carrillo",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1sp-b.cdn.cr\/storage\/media\/bf892bfd-04af-4e13-b49b-07c56f8c99a4.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/9VghJFS7t2T8r"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "374",
+        "title": "Nicole Zurich - 26-02-25",
+        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/81fa376b-6fd3-4108-814a-12404bac81a6.mp4_grid.png"
+    },
+    "next_movie_data": {
+        "id": "376",
+        "title": "Sol Raven - 24-02-25",
+        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/1a5a0f90-614c-4459-91e5-5e6e3bd10778.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-11-29T12:12:20+03:00"
+}
