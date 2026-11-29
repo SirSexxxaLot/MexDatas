@@ -16,7 +16,7 @@
             "id": "99",
             "name": "Carla Morelli",
             "actor_image": "",
-            "movie_count": 6
+            "movie_count": 14
         }
     ],
     "sources": [
@@ -34,7 +34,7 @@
     "previous_movie_data": {
         "id": "467",
         "title": "Analia Lipha - 26-11-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/2ce048e5-7ed4-4426-ab8f-030a80bf82fd.mp4_grid.png"
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/2ce048e5-7ed4-4426-ab8f-030a80bf82fd.png"
     },
     "next_movie_data": {
         "id": "469",
@@ -42,5 +42,5 @@
         "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/f14a7449-5842-4bc5-9faa-42fc6c98d2c3.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-29T12:12:20+03:00"
+    "last_updated": "2026-11-29T22:33:04+03:00"
 }

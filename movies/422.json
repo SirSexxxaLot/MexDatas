@@ -16,19 +16,19 @@
             "id": "30",
             "name": "Devil Khloe",
             "actor_image": "",
-            "movie_count": 15
+            "movie_count": 16
         },
         {
             "id": "40",
             "name": "Anai Loves",
             "actor_image": "",
-            "movie_count": 21
+            "movie_count": 22
         },
         {
             "id": "59",
             "name": "Daniela Andrea",
             "actor_image": "",
-            "movie_count": 16
+            "movie_count": 17
         }
     ],
     "sources": [
@@ -54,5 +54,5 @@
         "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/cbe20947-efd3-4030-82c3-7f085524df82.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-29T12:12:20+03:00"
+    "last_updated": "2026-11-29T22:33:04+03:00"
 }

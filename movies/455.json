@@ -16,7 +16,7 @@
             "id": "82",
             "name": "Salome Gil",
             "actor_image": "",
-            "movie_count": 9
+            "movie_count": 14
         }
     ],
     "sources": [
@@ -34,7 +34,7 @@
     "previous_movie_data": {
         "id": "454",
         "title": "Naty Delgado - 08-12-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/45d0b6bf-e795-4c2b-a445-4a5bea8e24b3.mp4_grid.png"
+        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/45d0b6bf-e795-4c2b-a445-4a5bea8e24b3.png"
     },
     "next_movie_data": {
         "id": "456",
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/221a6a05-584a-40ff-9218-06722ead49dc.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-29T12:12:20+03:00"
+    "last_updated": "2026-11-29T22:33:04+03:00"
 }

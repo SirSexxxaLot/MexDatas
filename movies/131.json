@@ -16,7 +16,7 @@
             "id": "32",
             "name": "Emily Thorne",
             "actor_image": "",
-            "movie_count": 22
+            "movie_count": 32
         }
     ],
     "sources": [
@@ -34,7 +34,7 @@
     "previous_movie_data": {
         "id": "130",
         "title": "Kari Cachonda - 15-03-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/ef15a17c-9325-4350-bc5c-33cc1db610da.mp4_grid.png"
+        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/ef15a17c-9325-4350-bc5c-33cc1db610da.png"
     },
     "next_movie_data": {
         "id": "132",
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/19e7edf6-123a-4212-8821-f0f3f3d04631.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-29T12:12:21+03:00"
+    "last_updated": "2026-11-29T22:33:04+03:00"
 }

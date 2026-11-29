@@ -5,7 +5,7 @@
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/8738ff9e-f7ec-4cbb-872b-29a432b66c33.mp4_grid.png",
+    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/8738ff9e-f7ec-4cbb-872b-29a432b66c33.png",
     "badges": {
         "featured": false,
         "recommended": false
@@ -16,7 +16,7 @@
             "id": "31",
             "name": "Gaby Veracruz",
             "actor_image": "",
-            "movie_count": 14
+            "movie_count": 18
         }
     ],
     "sources": [
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/3d67ab45-c406-4270-a5a7-fb2295f35323.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-11-29T12:12:20+03:00"
+    "last_updated": "2026-11-29T22:33:04+03:00"
 }
