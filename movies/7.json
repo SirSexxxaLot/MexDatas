@@ -3,9 +3,12 @@
     "title": "Luna Solari - 31-10-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/9d335345-6676-4108-a713-ec5b04974fb0.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/f87akwbs02ly.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/f87akwbs02ly_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2oxlxbur40epk25q.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2oxlxbur40epk25q.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +24,36 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/9d335345-6676-4108-a713-ec5b04974fb0.mp4"
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d40ch45kcuuz"
+        },
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/f87akwbs02ly"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/swLBBKagf789q"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/9d335345-6676-4108-a713-ec5b04974fb0.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "6",
         "title": "Keila Bassi - 01-11-26",
-        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/24709a6b-29a1-418f-adfe-de9d079b9f16.mp4_grid.png"
+        "poster": "https:\/\/imgds.net\/snaps\/y2det4vobju3q1lq.jpg"
     },
     "next_movie_data": {
         "id": "8",
         "title": "Michelle Dom - 30-10-26",
-        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/5ae8c82c-f7c8-40ed-981b-762984f0c918.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/z9lba6yeimpl.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T06:22:39+03:00"
+    "last_updated": "2026-12-04T13:11:57+03:00"
 }

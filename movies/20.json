@@ -34,7 +34,7 @@
     "previous_movie_data": {
         "id": "19",
         "title": "Keila Bassi - 17-09-26 - 4k",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/9e225804-0b86-4ffc-8add-2f711c9c7979.mp4_grid.png"
+        "poster": null
     },
     "next_movie_data": {
         "id": "21",
@@ -42,5 +42,5 @@
         "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/e379e36e-bfee-4e61-8f27-53a5afd4b338.mp4_grid.png"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T06:22:39+03:00"
+    "last_updated": "2026-12-04T13:11:57+03:00"
 }

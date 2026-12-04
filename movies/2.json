@@ -3,10 +3,12 @@
     "title": "Fernanda Sw - Dione Jill - 08-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/imgds.net\/snaps\/39xxov9dro7s2szx.jpg",
-    "backdrop": "https:\/\/imgds.net\/splash\/39xxov9dro7s2szx.jpg",
+    "poster": "https:\/\/img.lulustream.co\/jk01e3u0d4hm.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/jk01e3u0d4hm_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/39xxov9dro7s2szx.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/39xxov9dro7s2szx.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/dood.li\/e\/1lessi9cb0e4"
         },
         {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/jk01e3u0d4hm"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/DTnRLyAODrGXD"
@@ -51,8 +58,8 @@
     "next_movie_data": {
         "id": "3",
         "title": "Paola Rubiel - 07-11-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/be3ce45c-5c8a-4ac2-b99b-7a01b511cc0a.mp4_grid.png"
+        "poster": "https:\/\/imgds.net\/snaps\/dmv45aevl00lxqi1.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T06:22:39+03:00"
+    "last_updated": "2026-12-04T13:11:57+03:00"
 }
