@@ -3,9 +3,10 @@
     "title": "Nicole Zurich - 10-02-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/c16cc9a3-8af3-4c8e-8803-8ecd26ea0f09.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/8y1vgsvxnfj5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8y1vgsvxnfj5_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/c16cc9a3-8af3-4c8e-8803-8ecd26ea0f09.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8y1vgsvxnfj5"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/sVvc3pvzjzijy"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/c16cc9a3-8af3-4c8e-8803-8ecd26ea0f09.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "389",
         "title": "Sol Raven - 11-02-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/069136ab-b4a6-43d3-99b9-463ce6c45926.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/vy5acmdnzgvy.jpg"
     },
     "next_movie_data": {
         "id": "391",
         "title": "Emily Thorne - 09-02-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/0534d114-a40f-4b58-8898-cafe5ed019c9.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/zuv0d0w453o8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

@@ -3,9 +3,10 @@
     "title": "Elizabeth Marquez - 15-04-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ino1.scdn.st\/thumbs\/7bffc18f-c888-4129-9844-107b4e741ec9.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/r3xltjvxtmgj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/r3xltjvxtmgj_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/7bffc18f-c888-4129-9844-107b4e741ec9.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/r3xltjvxtmgj"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/pIdklGbip1qnP"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/7bffc18f-c888-4129-9844-107b4e741ec9.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "98",
         "title": "Nicole Zurich - 17-04-26",
-        "poster": "https:\/\/ino1.scdn.st\/thumbs\/9d2d7835-9ca5-4bd4-8bd3-907b921e99b6.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/texpw9yy4jpt.jpg"
     },
     "next_movie_data": {
         "id": "100",
         "title": "Ashley Sanz - 14-04-26",
-        "poster": "https:\/\/ino1.scdn.st\/thumbs\/a566934c-205e-4a58-a93a-125aefb3572e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/pqdwp4bqhasc.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

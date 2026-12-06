@@ -3,9 +3,10 @@
     "title": "Daniela Andrea - 08-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/1cca89eb-fe0f-4b76-977f-5c7cc33bca10.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ve0eqjbpaj5p.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ve0eqjbpaj5p_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/1cca89eb-fe0f-4b76-977f-5c7cc33bca10.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ve0eqjbpaj5p"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/bbi5rjiFYilR4"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/1cca89eb-fe0f-4b76-977f-5c7cc33bca10.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "256",
         "title": "Emily Thorne - 09-07-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/52fe3e69-237a-4ce0-8db4-cc5aacb6d91b.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/zbwvnyc8ntjs.jpg"
     },
     "next_movie_data": {
         "id": "258",
         "title": "Bequii Alvarado - 06-07-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/67a26d66-cc57-4672-8744-72eefc565378.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ddnclex19bht.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

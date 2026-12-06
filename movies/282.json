@@ -3,9 +3,10 @@
     "title": "Maria Rojas - 08-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/d43e7697-2c33-4055-9abb-a82cd1b75e9a.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/puzozpf3ic54.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/puzozpf3ic54_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/d43e7697-2c33-4055-9abb-a82cd1b75e9a.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/puzozpf3ic54"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/mAsI9ZAUoAmKv"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/d43e7697-2c33-4055-9abb-a82cd1b75e9a.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "281",
         "title": "Devil Khloe - 10-06-25",
-        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/42131a82-30f2-4655-9813-770d1fa754b0.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6wqnhmnhmr8r.jpg"
     },
     "next_movie_data": {
         "id": "283",
         "title": "Malena Doll - 07-06-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/e578ceb7-e95d-4ea4-bfd3-e7aab605d4cd.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/t12lnvqu4e7p.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

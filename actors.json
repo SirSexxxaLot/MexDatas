@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-04T13:11:57+03:00",
+    "last_updated": "2026-12-06T12:12:41+03:00",
     "actors": [
         {
             "id": "46",
@@ -118,15 +118,15 @@
             "name": "Ashley Sanz",
             "actor_image": "",
             "movie_count": 7,
-            "actor_movies": ["61","100","302","320","405","419","511"],
+            "actor_movies": ["61","100","302","405","419","511","847"],
             "gallery": null
         },
         {
             "id": "1",
             "name": "Azul Morales",
             "actor_image": "",
-            "movie_count": 1,
-            "actor_movies": ["1"],
+            "movie_count": 2,
+            "actor_movies": ["1","846"],
             "gallery": null
         },
         {
@@ -149,8 +149,8 @@
             "id": "22",
             "name": "Bequii Alvarado",
             "actor_image": "",
-            "movie_count": 7,
-            "actor_movies": ["28","48","204","215","228","258","280"],
+            "movie_count": 8,
+            "actor_movies": ["28","48","204","215","228","258","280","844"],
             "gallery": null
         },
         {
@@ -861,8 +861,8 @@
             "id": "84",
             "name": "Ross",
             "actor_image": "",
-            "movie_count": 1,
-            "actor_movies": ["110"],
+            "movie_count": 2,
+            "actor_movies": ["110","845"],
             "gallery": null
         },
         {

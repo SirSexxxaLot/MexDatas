@@ -3,9 +3,10 @@
     "title": "Diann Ornelas - 03-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/17dfa113-dd9f-49a7-aeaf-cc9f76556bc9.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/s1av098yw7na.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/s1av098yw7na_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/17dfa113-dd9f-49a7-aeaf-cc9f76556bc9.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/s1av098yw7na"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/SJ4DOztPu68T4"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/17dfa113-dd9f-49a7-aeaf-cc9f76556bc9.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "337",
         "title": "Anai Loves - 04-04-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/e2f6f108-6fac-4c78-819e-4240a249f127.png"
+        "poster": "https:\/\/img.lulustream.co\/z1h90t1ynfuf.jpg"
     },
     "next_movie_data": {
         "id": "339",
         "title": "Nicole Zurich - 02-04-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/976f056a-2fba-44de-884d-726d07542933.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/31ji4l8q8grc.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

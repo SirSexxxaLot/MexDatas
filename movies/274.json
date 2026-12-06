@@ -3,9 +3,10 @@
     "title": "Sandra Paola - 18-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/ddaabe3f-6d90-4755-aa8f-5d17ff1feab2.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/k3l99fw6zs8q.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/k3l99fw6zs8q_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/psu.scdn.st\/storage\/media\/ddaabe3f-6d90-4755-aa8f-5d17ff1feab2.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/k3l99fw6zs8q"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/TfJEhdquL1c8r"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/ddaabe3f-6d90-4755-aa8f-5d17ff1feab2.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "273",
         "title": "Danna Vallejo - 19-06-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/f752bff6-222b-48cd-92ed-538a8ce7e8a7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/pz0emv1ss8z2.jpg"
     },
     "next_movie_data": {
         "id": "275",
         "title": "Carolina Guerrero - 17-06-25",
-        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/5ee73cfc-7a30-4d82-97f4-6823d3bda997.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/n0989jgltzsa.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

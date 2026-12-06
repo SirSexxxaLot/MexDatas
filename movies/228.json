@@ -3,9 +3,10 @@
     "title": "Bequii Alvarado - 12-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/e2f8a4c6-3d7b-4e19-9a5c-8b1d6f0e3a7c\/thumbs\/8884b86c-92fe-4f2a-b2df-29a56184f374.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/q49lxvtp492i.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/q49lxvtp492i_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -16,31 +17,36 @@
             "id": "22",
             "name": "Bequii Alvarado",
             "actor_image": "",
-            "movie_count": 7
+            "movie_count": 8
         }
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/mlk-b.cdn.cr\/storage\/media\/8884b86c-92fe-4f2a-b2df-29a56184f374.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/q49lxvtp492i"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/WkFdnAA1mqaSR"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/mlk-b.cdn.cr\/storage\/media\/8884b86c-92fe-4f2a-b2df-29a56184f374.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "227",
         "title": "Layla Horny - 13-08-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/b722f029-44d4-44fe-84c5-3e0a3bd86418.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/mqxsq8gptkaw.jpg"
     },
     "next_movie_data": {
         "id": "229",
         "title": "Jessica Osorio - 10-08-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/0c617933-022d-4443-8d6a-28b10fe23813.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/xfydtocadg1r.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

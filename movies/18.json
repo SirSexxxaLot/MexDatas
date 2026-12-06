@@ -3,10 +3,12 @@
     "title": "Andrea Castro - 25-09-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/imgds.net\/snaps\/fofffs2qb99vd1uv.jpg",
     "backdrop": "https:\/\/imgds.net\/splash\/fofffs2qb99vd1uv.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/0f4bsjjdxf6q.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/0f4bsjjdxf6q_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/dood.li\/e\/tna5pig49b9r"
         },
         {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/0f4bsjjdxf6q"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/gcsryUXZyGZRv"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "17",
         "title": "Camila Henao - 01-10-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/5ffc0613-355c-4c68-8e65-3b542987de78.mp4_grid.png"
+        "poster": "https:\/\/imgds.net\/snaps\/zofmzv56nbbfurjy.jpg"
     },
     "next_movie_data": {
         "id": "19",
         "title": "Keila Bassi - 17-09-26 - 4k",
-        "poster": null
+        "poster": "https:\/\/img.lulustream.co\/3ct50q0navc7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

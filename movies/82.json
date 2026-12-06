@@ -3,9 +3,10 @@
     "title": "Anai Loves - 09-05-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ino1.scdn.st\/thumbs\/e3c5d62b-63f3-41da-9210-a629e3a3ce85.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/b8ol0j5l6dcu.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/b8ol0j5l6dcu_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/e3c5d62b-63f3-41da-9210-a629e3a3ce85.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/b8ol0j5l6dcu"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/S8bGoRJ542BUq"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/e3c5d62b-63f3-41da-9210-a629e3a3ce85.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "81",
         "title": "Lia Tovar - 15-05-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/04cb4afc-7a8a-4134-901c-590c3041c0fb.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/nm29u2pp98dd.jpg"
     },
     "next_movie_data": {
         "id": "83",
         "title": "Melissa Gomez - 07-05-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/203ac297-5bc6-4714-b6b5-4f19a84b4801.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/8amoukkj3suk.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

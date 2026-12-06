@@ -3,9 +3,10 @@
     "title": "Gaby Veracruz - 31-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/4fbb568b-151c-47b3-9a16-42e849ce9489.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ff6q3gjspylw.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ff6q3gjspylw_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/4fbb568b-151c-47b3-9a16-42e849ce9489.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ff6q3gjspylw"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/HqS1ZlNUoNQye"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/4fbb568b-151c-47b3-9a16-42e849ce9489.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "399",
         "title": "Malena Doll - 01-02-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/cd189b5a-5dac-420c-bc0a-09ecc052e4dc.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ujx11w5vgvab.jpg"
     },
     "next_movie_data": {
         "id": "401",
         "title": "Devil Khloe - 30-01-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/596d962f-00fd-411a-94b9-fb591153e889.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/fjh28qt1fce9.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

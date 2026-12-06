@@ -3,9 +3,10 @@
     "title": "Sarah Black - 17-12-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/683148c6-dbb5-4e7a-aa2e-97a9f9f42bba.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/y4ag3b322di7.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/y4ag3b322di7_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/683148c6-dbb5-4e7a-aa2e-97a9f9f42bba.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/y4ag3b322di7"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/LSxPn6dcBZViA"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/683148c6-dbb5-4e7a-aa2e-97a9f9f42bba.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "146",
         "title": "Anai Loves - Silvia Santez - 01-01-26",
-        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/c4d2f404-93a0-41ab-be60-9f9278a9e6ff.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/bwtdwj62f1p1.jpg"
     },
     "next_movie_data": {
         "id": "150",
         "title": "Adry Blaze - 16-12-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/36583970-002f-4062-9c1f-6f9d1247a4a0.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/tfdw50ng89gf.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

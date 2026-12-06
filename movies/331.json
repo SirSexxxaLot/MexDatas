@@ -3,9 +3,10 @@
     "title": "Kari Cachonda - 10-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/3d67ab45-c406-4270-a5a7-fb2295f35323.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/0r5x4pk8o4vz.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/0r5x4pk8o4vz_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2rm-b.cdn.cr\/storage\/media\/3d67ab45-c406-4270-a5a7-fb2295f35323.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/0r5x4pk8o4vz"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/61WDGYFBK3Hks"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2rm-b.cdn.cr\/storage\/media\/3d67ab45-c406-4270-a5a7-fb2295f35323.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "330",
         "title": "Gaby Veracruz - 12-04-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/8738ff9e-f7ec-4cbb-872b-29a432b66c33.png"
+        "poster": "https:\/\/img.lulustream.co\/38uuw9k1dvfk.jpg"
     },
     "next_movie_data": {
         "id": "332",
         "title": "Roxsana Gutierrez - 09-04-25",
-        "poster": "https:\/\/static.scdn.st\/b3d7e1a2-4f8c-4b2a-9e6d-1a2b3c4d5e6f\/thumbs\/451e048e-9a9e-4c58-9554-14e7c026dab7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/1avrfkj3aper.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

@@ -3,9 +3,10 @@
     "title": "Sarah Black - 30-11-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/76971a57-548e-463d-be97-de7f870aca40.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/13nu2s4axong.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/13nu2s4axong_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/76971a57-548e-463d-be97-de7f870aca40.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/13nu2s4axong"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/XWHNHzlC1ym8Q"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/76971a57-548e-463d-be97-de7f870aca40.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "462",
         "title": "Dasha - 01-12-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/ce6618df-22d1-41b4-a377-3d463f7ea19e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ivz7eabwg2sj.jpg"
     },
     "next_movie_data": {
         "id": "464",
         "title": "Anai Loves - 29-11-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/11cfa629-0879-47b6-929d-7768cc049c92.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/vaor8qpf05a3.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

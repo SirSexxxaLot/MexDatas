@@ -3,9 +3,10 @@
     "title": "Devil Khloe - 22-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/3574c096-240c-4c40-aa23-2196a05e03af.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ylf8l20v8nhf.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ylf8l20v8nhf_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/psu.scdn.st\/storage\/media\/3574c096-240c-4c40-aa23-2196a05e03af.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ylf8l20v8nhf"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/ZA9liXKmoKbzT"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/3574c096-240c-4c40-aa23-2196a05e03af.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "269",
         "title": "Emily Thorne - 24-06-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/8a27657a-4e6b-4e23-8df8-c16e217296f7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/fgvs4g34phd0.jpg"
     },
     "next_movie_data": {
         "id": "271",
         "title": "Kari Cachonda - 21-06-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/6177fe90-1c80-4abe-8d3e-3eb3d6016ed7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/x1tlqmi1ht5d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

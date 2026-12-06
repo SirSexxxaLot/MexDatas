@@ -3,9 +3,10 @@
     "title": "Anai Loves - 03-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/5d61a508-4e46-45c2-9743-cd2dfc864276.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ytcsvo97ns6n.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ytcsvo97ns6n_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/5d61a508-4e46-45c2-9743-cd2dfc864276.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ytcsvo97ns6n"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/yuuhZ92Z9Sddw"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/5d61a508-4e46-45c2-9743-cd2dfc864276.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "260",
         "title": "Devil Khloe - 04-07-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/03630fab-70c2-4bac-992a-2041328aa079.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/j2prxrep29wz.jpg"
     },
     "next_movie_data": {
         "id": "262",
         "title": "Lina Henao - 02-07-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/6cc23f20-e4ee-429f-97a9-2f71717673b9.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/cy6fx4m04hr2.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

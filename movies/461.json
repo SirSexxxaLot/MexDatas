@@ -3,9 +3,10 @@
     "title": "Dasha - 01-12-24 4k",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/0f939a8b-a0f4-4193-bdfc-d8f33cba6223.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1sp-b.cdn.cr\/storage\/media\/0f939a8b-a0f4-4193-bdfc-d8f33cba6223.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/w3mg8zu0g5hu"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/dMm2fOYq8Q8BP"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1sp-b.cdn.cr\/storage\/media\/0f939a8b-a0f4-4193-bdfc-d8f33cba6223.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "460",
         "title": "Nicole Zurich - Haide Unique - 02-12-24",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/6bc33fa1-fdc7-4c97-ae25-5a53559c9c2b.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/b2ubhc91jtfb.jpg"
     },
     "next_movie_data": {
         "id": "462",
         "title": "Dasha - 01-12-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/ce6618df-22d1-41b4-a377-3d463f7ea19e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ivz7eabwg2sj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

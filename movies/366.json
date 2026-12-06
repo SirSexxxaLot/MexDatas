@@ -3,9 +3,10 @@
     "title": "Diann Ornelas - 06-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/4a7197ed-2bbb-47f4-80ba-2371c984fe75.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/foxev7a9jnwf.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/foxev7a9jnwf_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/4a7197ed-2bbb-47f4-80ba-2371c984fe75.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/foxev7a9jnwf"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/gLNbEAhbRGRHG"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/4a7197ed-2bbb-47f4-80ba-2371c984fe75.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "365",
         "title": "Daniela Andrea - 07-03-25",
-        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/85ea2eef-27b8-41e1-82af-0d91925d4f94.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/8r62jt4elcty.jpg"
     },
     "next_movie_data": {
         "id": "367",
         "title": "Gali Diva - 05-03-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/d14432b6-8671-4c92-bc36-1422c0f86389.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/7e71pqgxqb9g.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

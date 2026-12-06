@@ -3,9 +3,10 @@
     "title": "Paola Rubiel - 07-03-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/6ae7ddc7-1d94-46f6-b882-28d732f34fc4.png",
+    "poster": "https:\/\/img.lulustream.co\/2djs5hv6vhnl.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/2djs5hv6vhnl_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2no2-b.cdn.cr\/storage\/media\/6ae7ddc7-1d94-46f6-b882-28d732f34fc4.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/2djs5hv6vhnl"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/fEwIGqv5DuYKg"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2no2-b.cdn.cr\/storage\/media\/6ae7ddc7-1d94-46f6-b882-28d732f34fc4.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "132",
         "title": "Salome Gil - 12-03-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/19e7edf6-123a-4212-8821-f0f3f3d04631.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6uvsk6mlk1dj.jpg"
     },
     "next_movie_data": {
         "id": "134",
         "title": "Estella Osorio - 06-03-26",
-        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/4bde3477-1cbe-4ddf-b774-e16c0f8f5b5b.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/xtsdkuhrdajw.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

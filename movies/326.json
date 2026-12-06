@@ -3,9 +3,10 @@
     "title": "Celeste Alba - 16-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/0ec1ed13-cb85-4624-ba4c-9ff0f6d2ab77.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/zt1j9olwjya4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/zt1j9olwjya4_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/0ec1ed13-cb85-4624-ba4c-9ff0f6d2ab77.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/zt1j9olwjya4"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/jv4aZmeUSkoS2"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/0ec1ed13-cb85-4624-ba4c-9ff0f6d2ab77.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "325",
         "title": "Danna Vallejo - 17-04-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/ece9cd88-65cc-4e65-a760-e9fc9198a97c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/3v50iltlydqr.jpg"
     },
     "next_movie_data": {
         "id": "327",
         "title": "Claudia De La Vega - 15-04-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/bef054a3-57f5-4fd7-b1d3-52bafd25a11c.png"
+        "poster": "https:\/\/img.lulustream.co\/xkuq88d3yoxy.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

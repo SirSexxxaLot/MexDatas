@@ -3,9 +3,10 @@
     "title": "Alexandra Paris - 28-02-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/6fe399ad-d5a0-4137-b1c0-ea5f57641381.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/pw15etgj9x1a.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/pw15etgj9x1a_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/6fe399ad-d5a0-4137-b1c0-ea5f57641381.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/pw15etgj9x1a"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/8FHgy8wQLq5sQ"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/6fe399ad-d5a0-4137-b1c0-ea5f57641381.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "137",
         "title": "Anai Love - 02-03-26",
-        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/fe46c5e3-b09f-48dd-aa3e-346cbfe30978.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/m924cbw0jwaa.jpg"
     },
     "next_movie_data": {
         "id": "139",
         "title": "Vanessa Teen - 27-02-26",
-        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/0b7efde4-c4c8-486b-bea0-e485760b4e6d.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/h4270qi2f87k.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

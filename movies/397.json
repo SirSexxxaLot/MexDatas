@@ -3,9 +3,10 @@
     "title": "Haide Unique - 03-02-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/89a230da-6707-41a9-8abd-d1c0cd52b110.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/kcsxpxahhgwm.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/kcsxpxahhgwm_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/89a230da-6707-41a9-8abd-d1c0cd52b110.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/kcsxpxahhgwm"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/SPDst0ARsVkYe"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/89a230da-6707-41a9-8abd-d1c0cd52b110.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "396",
         "title": "Marcieli Koltermann - 04-02-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/bf13e7b1-e54d-4ffa-88b1-bb7179925700.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/oncuc4om6jja.jpg"
     },
     "next_movie_data": {
         "id": "398",
         "title": "Vika Borja - 02-02-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/294bf6b1-e160-4a60-b7f9-bbb98746fceb.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/80smr38decrj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

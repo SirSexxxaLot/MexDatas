@@ -3,9 +3,10 @@
     "title": "Carolina Guerrero - 31-03-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/ad5267ae-b154-49ed-8c30-c288f909d024.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ml9oftjfxawc.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ml9oftjfxawc_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/ad5267ae-b154-49ed-8c30-c288f909d024.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ml9oftjfxawc"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/kAv6XwOvVOJNJ"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/ad5267ae-b154-49ed-8c30-c288f909d024.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "125",
         "title": "Alejandra Palacios - 01-04-26",
-        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/7bb78432-2a34-44e9-8bd8-1c4a22884a52.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/c5xncpaj9w00.jpg"
     },
     "next_movie_data": {
         "id": "127",
         "title": "Danna Vallejo - 29-03-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/833aa4e2-fa82-45bd-b2da-a46a1bbb6db0.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/z726bz5873ns.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

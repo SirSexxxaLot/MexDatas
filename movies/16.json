@@ -3,10 +3,12 @@
     "title": "Dafne - 06-10-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/imgds.net\/snaps\/b94n7ufxbbz6m623.jpg",
-    "backdrop": "https:\/\/imgds.net\/splash\/b94n7ufxbbz6m623.jpg",
+    "poster": "https:\/\/img.lulustream.co\/tnnm6hbpv5g2.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/tnnm6hbpv5g2_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/b94n7ufxbbz6m623.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/b94n7ufxbbz6m623.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/dood.li\/e\/5m1fccs46wxw"
         },
         {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/tnnm6hbpv5g2"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/pbBBk27pdpzVr"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "15",
         "title": "Nicole Zurich - 12-10-26",
-        "poster": "https:\/\/img.lulustream.co\/gm0nmnltjmo3.jpg"
+        "poster": "https:\/\/img.lulustream.co\/xzkjogvp5mb9.jpg"
     },
     "next_movie_data": {
         "id": "17",
         "title": "Camila Henao - 01-10-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/5ffc0613-355c-4c68-8e65-3b542987de78.mp4_grid.png"
+        "poster": "https:\/\/imgds.net\/snaps\/zofmzv56nbbfurjy.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

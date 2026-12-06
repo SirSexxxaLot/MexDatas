@@ -3,9 +3,10 @@
     "title": "Emily Thorne - 24-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/a30f882d-6640-4b77-ba57-0289b370211c.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/6chrr6hb0iq8.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/6chrr6hb0iq8_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/a30f882d-6640-4b77-ba57-0289b370211c.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/6chrr6hb0iq8"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/5wREhy3vz4EhZ"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/a30f882d-6640-4b77-ba57-0289b370211c.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "339",
         "title": "Nicole Zurich - 02-04-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/976f056a-2fba-44de-884d-726d07542933.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/31ji4l8q8grc.jpg"
     },
     "next_movie_data": {
         "id": "341",
         "title": "Karen Sleen - 01-04-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/47e9f6b3-5f6c-4d31-953b-7efe5ea89d3f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ni0kslvhxucv.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

@@ -3,9 +3,10 @@
     "title": "Yorgelis Carrillo - 26-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/7b12ff5b-ab4a-4ada-b87b-7c811a76f3d3.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/68demc8dx3zh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/68demc8dx3zh_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3mb-b.cdn.cr\/storage\/media\/7b12ff5b-ab4a-4ada-b87b-7c811a76f3d3.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/68demc8dx3zh"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/AZ1r4skT7flYt"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3mb-b.cdn.cr\/storage\/media\/7b12ff5b-ab4a-4ada-b87b-7c811a76f3d3.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "435",
         "title": "Gali Diva - 27-12-24",
-        "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/4ee70469-0316-43d9-baeb-265c67287326.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/udhhjs1qw550.jpg"
     },
     "next_movie_data": {
         "id": "437",
         "title": "Marcieli Koltermann - 24-12-24",
-        "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/36c00073-5dd1-43fb-ac31-bcf1f8dc33bd.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/tif7a1r87c2d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

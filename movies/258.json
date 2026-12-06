@@ -3,9 +3,10 @@
     "title": "Bequii Alvarado - 06-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/67a26d66-cc57-4672-8744-72eefc565378.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ddnclex19bht.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ddnclex19bht_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -16,31 +17,36 @@
             "id": "22",
             "name": "Bequii Alvarado",
             "actor_image": "",
-            "movie_count": 7
+            "movie_count": 8
         }
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/67a26d66-cc57-4672-8744-72eefc565378.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ddnclex19bht"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/TZHdggZSPexZU"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/67a26d66-cc57-4672-8744-72eefc565378.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "257",
         "title": "Daniela Andrea - 08-07-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/1cca89eb-fe0f-4b76-977f-5c7cc33bca10.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ve0eqjbpaj5p.jpg"
     },
     "next_movie_data": {
         "id": "259",
         "title": "Carolina Guerrero - 05-07-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/a74e3a9b-d97c-40b4-8345-f7f433cd4a10.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/m5o9im1b4iqu.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

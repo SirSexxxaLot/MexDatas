@@ -3,9 +3,10 @@
     "title": "Silvia Santez - 23-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/80056129-4377-44ae-a3cc-a2ab73bdf3d7.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/i5k29ly89cdb.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/i5k29ly89cdb_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/80056129-4377-44ae-a3cc-a2ab73bdf3d7.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/i5k29ly89cdb"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/NLqel1TnBWc8O"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/80056129-4377-44ae-a3cc-a2ab73bdf3d7.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "438",
         "title": "Devil Khloe - 25-12-24",
-        "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/7d04f74f-3785-4c19-8fc9-f9646c2e775c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/8j959tabuh2q.jpg"
     },
     "next_movie_data": {
         "id": "440",
         "title": "Daniela Andrea - 21-12-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/ef0a1d31-fa22-4717-9dc8-8f5ed616c458.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/qnehkp42v93w.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

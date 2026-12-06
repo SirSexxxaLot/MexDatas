@@ -3,9 +3,10 @@
     "title": "Alejandra Palacios - 29-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/f0760b89-2f6b-4ba6-bfcd-fc77dafb9f85.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/3b2pvvtccwc1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/3b2pvvtccwc1_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/f0760b89-2f6b-4ba6-bfcd-fc77dafb9f85.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/3b2pvvtccwc1"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/VdX6ZaTpLtrOq"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/f0760b89-2f6b-4ba6-bfcd-fc77dafb9f85.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "343",
         "title": "Elizabeth Lara - 30-03-25",
-        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/bec75f12-a1be-4880-a0c8-8a64e01f66fc.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6wtengxkujei.jpg"
     },
     "next_movie_data": {
         "id": "345",
         "title": "Sol Raven - 28-03-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/4249ecba-13f5-4a00-a792-d703f7645797.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/7jgakf8tv2cx.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

@@ -1,0 +1,52 @@
+{
+    "id": "845",
+    "title": "Ross - 03-12-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/zj6uyh6y6l93.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/zj6uyh6y6l93_x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "84",
+            "name": "Ross",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/zj6uyh6y6l93"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/dEK7CxuTAvrTq"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3c7-b.cdn.cr\/storage\/media\/ddb16070-ee81-40ba-b593-fda6ae65c47b.mp4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "844",
+        "title": "Bequii Alvarado - 04-12-26",
+        "poster": "https:\/\/img.lulustream.co\/vet8hmimwc9a.jpg"
+    },
+    "next_movie_data": {
+        "id": "846",
+        "title": "Azul Morales - 28-11-26",
+        "poster": "https:\/\/img.lulustream.co\/jgwfa05s8mvv.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-06T12:12:40+03:00"
+}

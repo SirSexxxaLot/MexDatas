@@ -3,9 +3,10 @@
     "title": "Angela Spades - 12-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/9a24a48e-b05c-474e-a17f-89a4d437a5d5.png",
+    "poster": "https:\/\/img.lulustream.co\/j7cp2tzb1nxp.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/j7cp2tzb1nxp_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c6no3-b.cdn.cr\/storage\/media\/9a24a48e-b05c-474e-a17f-89a4d437a5d5.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/j7cp2tzb1nxp"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/6VtoeV7vwlGHj"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c6no3-b.cdn.cr\/storage\/media\/9a24a48e-b05c-474e-a17f-89a4d437a5d5.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "112",
         "title": "Michelle Dom - 13-11-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/c611eadb-8e04-43d6-9587-144ceba5bfea.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/do5ftjw0k5pm.jpg"
     },
     "next_movie_data": {
         "id": "114",
         "title": "Carolina Guerrero - 13-04-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/c353e1d9-3685-49a7-ac93-dd9ad472ccb9.png"
+        "poster": "https:\/\/img.lulustream.co\/jnhbewyxoxrg.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

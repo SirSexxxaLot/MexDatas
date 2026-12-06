@@ -3,9 +3,10 @@
     "title": "Paola Rubiel - 16-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/9f767df4-4b58-4b7e-9ba8-63fae6393ce2.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/2c7bekd2uyvh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/2c7bekd2uyvh_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/9f767df4-4b58-4b7e-9ba8-63fae6393ce2.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/2c7bekd2uyvh"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/z5IvIIUEHnzk8"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/9f767df4-4b58-4b7e-9ba8-63fae6393ce2.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "249",
         "title": "Devil Khloe - 17-07-25",
-        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/f177a6d8-e0dd-4d8b-9d25-173687a118a4.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/4vlmjxh6xk0p.jpg"
     },
     "next_movie_data": {
         "id": "251",
         "title": "Danna Vallejo - 15-07-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/70a0b9e8-f2b5-4a71-ae34-642be9f2941c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6l02ikbou8jf.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

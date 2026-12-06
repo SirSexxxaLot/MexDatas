@@ -3,9 +3,10 @@
     "title": "Emily Thorne - 27-02-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/1cae8b4c-1756-4788-b51c-aeaa04fd48a4.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/kfwup8ex6cnr.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/kfwup8ex6cnr_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/pbc.scdn.st\/storage\/media\/1cae8b4c-1756-4788-b51c-aeaa04fd48a4.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/kfwup8ex6cnr"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/X4uNOhEfTXHu8"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/1cae8b4c-1756-4788-b51c-aeaa04fd48a4.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "372",
         "title": "Harley Rosembush - 28-02-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/1c017b8f-9ed8-455c-ac0e-06cfb618544c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/h77sohlij6r1.jpg"
     },
     "next_movie_data": {
         "id": "374",
         "title": "Nicole Zurich - 26-02-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/81fa376b-6fd3-4108-814a-12404bac81a6.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/57nxmuqckxtj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

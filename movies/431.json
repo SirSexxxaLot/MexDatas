@@ -3,9 +3,10 @@
     "title": "Gali Diva - Marcieli Koltermann - 01-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/b950cf65-3683-4a8c-b670-32ad9197d226.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/onnvis0208r5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/onnvis0208r5_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,26 +28,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/b950cf65-3683-4a8c-b670-32ad9197d226.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/onnvis0208r5"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/rfRWkUnPoz9Is"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/b950cf65-3683-4a8c-b670-32ad9197d226.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "430",
         "title": "Silvia Santez - 31-12-24",
-        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/37e51230-552c-4d12-8b13-56864d7ed656.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/w8zaqprjsuio.jpg"
     },
     "next_movie_data": {
         "id": "432",
         "title": "Anai Loves - Salome Gil - 30-12-24",
-        "poster": "https:\/\/static.scdn.st\/b3d7e1a2-4f8c-4b2a-9e6d-1a2b3c4d5e6f\/thumbs\/66ff97da-1946-403a-9c51-4e1791ecd4d2.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/wuz6rpwewsch.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

@@ -3,9 +3,10 @@
     "title": "Carolina Guerrero - 04-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/809d3915-557e-4735-9726-14138647f531.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/nfiz4v0pl4zn.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/nfiz4v0pl4zn_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/809d3915-557e-4735-9726-14138647f531.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/nfiz4v0pl4zn"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/mfOFWUccIr3sU"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/809d3915-557e-4735-9726-14138647f531.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "285",
         "title": "Gali Diva - 05-06-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/71bba658-74b6-4a85-887c-a92070a0bd9e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/n06mbmwvwdw7.jpg"
     },
     "next_movie_data": {
         "id": "287",
         "title": "Danna Vallejo - 03-06-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/cf2b6d7d-1493-46cd-9bd2-c463ed6dde54.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/p5t2zwa0w655.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

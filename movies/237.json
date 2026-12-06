@@ -3,9 +3,10 @@
     "title": "Kari Cachonda - 01-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/007ddc7b-58c7-4e94-bc2d-6eaa4ddc8ee7.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/hs22wt8rju90.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/hs22wt8rju90_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/007ddc7b-58c7-4e94-bc2d-6eaa4ddc8ee7.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/hs22wt8rju90"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/8NjAxGbWvQyrn"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/007ddc7b-58c7-4e94-bc2d-6eaa4ddc8ee7.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "236",
         "title": "Anai Loves - 02-08-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/56801f7a-8578-4c1e-99bf-55db72ec119b.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/r6z541z2ud1h.jpg"
     },
     "next_movie_data": {
         "id": "238",
         "title": "Paola Rubiel - 31-07-25",
-        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/a094e048-06f7-4135-a3b1-3f14d134565b.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/rqayszoapc2t.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

@@ -3,9 +3,10 @@
     "title": "Jessica Osorio - 10-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/0c617933-022d-4443-8d6a-28b10fe23813.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/xfydtocadg1r.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/xfydtocadg1r_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/0c617933-022d-4443-8d6a-28b10fe23813.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/xfydtocadg1r"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/TsGn4XaaMt0N9"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2wi-b.cdn.cr\/storage\/media\/0c617933-022d-4443-8d6a-28b10fe23813.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "228",
         "title": "Bequii Alvarado - 12-08-25",
-        "poster": "https:\/\/static.scdn.st\/e2f8a4c6-3d7b-4e19-9a5c-8b1d6f0e3a7c\/thumbs\/8884b86c-92fe-4f2a-b2df-29a56184f374.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/q49lxvtp492i.jpg"
     },
     "next_movie_data": {
         "id": "230",
         "title": "Lina Henao - 09-08-25",
-        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/d0297575-73fc-4c23-a3be-d7c58ffebeb2.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/d35ik9323zfj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

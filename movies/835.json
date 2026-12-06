@@ -3,9 +3,10 @@
     "title": "Unnamed - 05-09-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/e2f8a4c6-3d7b-4e19-9a5c-8b1d6f0e3a7c\/thumbs\/KLTTWNHIYFL1080-9k1aaTst.png",
+    "poster": "https:\/\/img.lulustream.co\/ov84n53ko57i.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ov84n53ko57i_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/mlk-b.cdn.cr\/storage\/media\/KLTTWNHIYFL1080-9k1aaTst.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ov84n53ko57i"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/sfFpTiqAAVmCR"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/mlk-b.cdn.cr\/storage\/media\/KLTTWNHIYFL1080-9k1aaTst.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "834",
         "title": "Unnamed - 25-09-23",
-        "poster": "https:\/\/static.scdn.st\/e2f8a4c6-3d7b-4e19-9a5c-8b1d6f0e3a7c\/thumbs\/klsbtp1080-NTmqT3hs.png"
+        "poster": "https:\/\/img.lulustream.co\/3js9wljuelqq.jpg"
     },
     "next_movie_data": {
         "id": "836",
         "title": "Unnamed - 25-08-23",
-        "poster": "https:\/\/static.scdn.st\/e2f8a4c6-3d7b-4e19-9a5c-8b1d6f0e3a7c\/thumbs\/klkhj1080-RxvrM9wZ.png"
+        "poster": "https:\/\/img.lulustream.co\/h9kkp7vb6dgy.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

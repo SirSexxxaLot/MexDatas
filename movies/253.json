@@ -3,9 +3,10 @@
     "title": "Elizabeth Lara - 12-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/9923ff80-4c09-4b06-83b2-cd29aa6adcda.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/p6djpjii5vmi.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/p6djpjii5vmi_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/9923ff80-4c09-4b06-83b2-cd29aa6adcda.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/p6djpjii5vmi"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/qZsDCVU5Mm59j"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/9923ff80-4c09-4b06-83b2-cd29aa6adcda.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "252",
         "title": "Nicole Zurich - 12-07-25",
-        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/b660f684-f33e-4384-8a53-4a3c6a40438a.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/tta3z7ghfjzt.jpg"
     },
     "next_movie_data": {
         "id": "254",
         "title": "Lina Henao - 11-07-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/6f74d48c-0777-4856-8cb2-a7f7c5074a50.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ojnlmn4f17bk.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

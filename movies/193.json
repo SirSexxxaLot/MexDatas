@@ -3,9 +3,10 @@
     "title": "Gali Diva - 14-10-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/28fd2614-06dc-4691-9069-fd7726d42f94.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/6p4h2amiw06e.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/6p4h2amiw06e_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ck-b.cdn.cr\/storage\/media\/28fd2614-06dc-4691-9069-fd7726d42f94.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/6p4h2amiw06e"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/RvNHePzEFjflz"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ck-b.cdn.cr\/storage\/media\/28fd2614-06dc-4691-9069-fd7726d42f94.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "190",
         "title": "Malena Doll - 15-10-25",
-        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/9671cc5d-8028-4f0c-babd-0d01aeb7fc77.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ew0pi5wr0jg8.jpg"
     },
     "next_movie_data": {
         "id": "194",
         "title": "Mica Spengler - 13-10-25",
-        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/03742252-685e-45a1-8805-487baceaf2e7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/m7r4kud8hp0p.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

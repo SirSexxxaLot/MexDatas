@@ -3,9 +3,10 @@
     "title": "Anai Loves - 11-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/d6c1769b-9a1f-40c9-979e-52c10af57cb7.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/phhtjx3wif8g.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/phhtjx3wif8g_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/pbc.scdn.st\/storage\/media\/d6c1769b-9a1f-40c9-979e-52c10af57cb7.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/phhtjx3wif8g"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/stKYc7skSKwbc"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/d6c1769b-9a1f-40c9-979e-52c10af57cb7.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "360",
         "title": "Gaby Veracruz- 12-03-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/1012632d-13e4-4117-b7a7-2d41614dda43.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/dy0bxbnf10zt.jpg"
     },
     "next_movie_data": {
         "id": "362",
         "title": "Emily Thorne - 10-03-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/29c138c4-8e70-41ca-833f-23029b63f141.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/wwqgnswjdv8m.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

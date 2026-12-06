@@ -3,9 +3,10 @@
     "title": "Paola Rubiel - 18-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/f7b380cc-6ebe-4838-ab6c-960a142cbd07.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ve9vg130dltz.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ve9vg130dltz_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ck-b.cdn.cr\/storage\/media\/f7b380cc-6ebe-4838-ab6c-960a142cbd07.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ve9vg130dltz"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/5by3V4ic6SsX6"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ck-b.cdn.cr\/storage\/media\/f7b380cc-6ebe-4838-ab6c-960a142cbd07.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "210",
         "title": "Alejandra Palacios - 21-09-25",
-        "poster": "https:\/\/static.scdn.st\/8c2d6f4a-1b9e-4a53-a7c3-5e0b8d2f6a9c\/thumbs\/9a30de30-84ae-444d-8dbd-1aa8bd4eae51.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/1y7oghkulsft.jpg"
     },
     "next_movie_data": {
         "id": "212",
         "title": "Lina Henao - 16-09-25",
-        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/72da02d6-f3e8-4265-a3be-aa31a2c1bb24.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ysco17s1t4ba.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

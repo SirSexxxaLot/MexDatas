@@ -3,9 +3,10 @@
     "title": "Ambar Prada - 25-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/02721fd6-4eb3-48b5-b353-bf61efc90516.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/hmxy88z6mdbq.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/hmxy88z6mdbq_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/02721fd6-4eb3-48b5-b353-bf61efc90516.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/hmxy88z6mdbq"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/72EpMSTHJ3T8a"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/02721fd6-4eb3-48b5-b353-bf61efc90516.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "293",
         "title": "Silvia Santez - 27-05-25",
-        "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/d1467c68-61a0-43fa-b7a6-9daea0ebe137.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ibb6sc66hm2z.jpg"
     },
     "next_movie_data": {
         "id": "295",
         "title": "Roxsana Gutierrez - 24-05-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/bf679577-8001-4393-b516-0e28bb629c3f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/i5945xet993i.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

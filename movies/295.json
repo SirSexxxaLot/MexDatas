@@ -3,9 +3,10 @@
     "title": "Roxsana Gutierrez - 24-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/bf679577-8001-4393-b516-0e28bb629c3f.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/i5945xet993i.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/i5945xet993i_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/bf679577-8001-4393-b516-0e28bb629c3f.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/i5945xet993i"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/tfkX1SHnCDZe5"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/bf679577-8001-4393-b516-0e28bb629c3f.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "294",
         "title": "Ambar Prada - 25-05-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/02721fd6-4eb3-48b5-b353-bf61efc90516.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/hmxy88z6mdbq.jpg"
     },
     "next_movie_data": {
         "id": "296",
         "title": "Gali Diva - 23-05-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/6716c58d-e2da-463b-8405-d55b70abe7cb.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/tqzgubf2h85w.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

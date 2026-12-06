@@ -3,9 +3,10 @@
     "title": "Sol Raven - 13-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/5a6a0e93-4a2b-4e50-991d-8bf8393363cf.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/sbyddjvohmh5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/sbyddjvohmh5_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/psu.scdn.st\/storage\/media\/5a6a0e93-4a2b-4e50-991d-8bf8393363cf.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/sbyddjvohmh5"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/jdB5MgSUiLP3r"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/5a6a0e93-4a2b-4e50-991d-8bf8393363cf.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "277",
         "title": "Daniela Andrea - 14-06-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/cd7c3650-3b79-4001-94d4-f3f12f64a841.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/kpwldwtyh204.jpg"
     },
     "next_movie_data": {
         "id": "279",
         "title": "Elizabeth Marquez - 12-06-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/c3c3f986-615e-48a6-a6db-428930639ffa.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6j7dasa925cq.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

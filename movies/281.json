@@ -3,9 +3,10 @@
     "title": "Devil Khloe - 10-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/42131a82-30f2-4655-9813-770d1fa754b0.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/6wqnhmnhmr8r.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/6wqnhmnhmr8r_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/42131a82-30f2-4655-9813-770d1fa754b0.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/6wqnhmnhmr8r"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/PUiNRppbhOFdR"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/42131a82-30f2-4655-9813-770d1fa754b0.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "280",
         "title": "Bequii Alvarado - 11-06-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/76f9e1a3-5087-458e-9138-bd0ebf36a91d.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/39yuz670u9q5.jpg"
     },
     "next_movie_data": {
         "id": "282",
         "title": "Maria Rojas - 08-06-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/d43e7697-2c33-4055-9abb-a82cd1b75e9a.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/puzozpf3ic54.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

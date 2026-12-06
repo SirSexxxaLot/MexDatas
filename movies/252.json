@@ -3,9 +3,10 @@
     "title": "Nicole Zurich - 12-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/b660f684-f33e-4384-8a53-4a3c6a40438a.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/tta3z7ghfjzt.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/tta3z7ghfjzt_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/b660f684-f33e-4384-8a53-4a3c6a40438a.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/tta3z7ghfjzt"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/38XPzm3QT68Yd"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/b660f684-f33e-4384-8a53-4a3c6a40438a.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "251",
         "title": "Danna Vallejo - 15-07-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/70a0b9e8-f2b5-4a71-ae34-642be9f2941c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6l02ikbou8jf.jpg"
     },
     "next_movie_data": {
         "id": "253",
         "title": "Elizabeth Lara - 12-07-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/9923ff80-4c09-4b06-83b2-cd29aa6adcda.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/p6djpjii5vmi.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

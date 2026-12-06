@@ -3,9 +3,10 @@
     "title": "Haide Unique - 07-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/4deac836-d91b-4003-87de-24f7e46d10e7.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/p8f0gvfzyham.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/p8f0gvfzyham_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/4deac836-d91b-4003-87de-24f7e46d10e7.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/p8f0gvfzyham"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/BhOKCnnRcOL19"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/4deac836-d91b-4003-87de-24f7e46d10e7.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "333",
         "title": "Elizabeth Marquez - 08-04-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/7d2f44d3-3a1d-4dee-94ad-36081bc63c4a.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/drplqd9ditst.jpg"
     },
     "next_movie_data": {
         "id": "335",
         "title": "Valeria Lopez - 06-04-25",
-        "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/86fef140-e69b-4465-9a7c-3e7d565c663f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/a008lidnvtpx.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

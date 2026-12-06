@@ -3,9 +3,10 @@
     "title": "Gatita Veve - 14-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/59edd0b5-4e9e-465d-8078-dcbb99ca8425.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/5gvxugtcqqzf.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/5gvxugtcqqzf_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/59edd0b5-4e9e-465d-8078-dcbb99ca8425.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/5gvxugtcqqzf"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/J82aGdaDxFuLs"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/59edd0b5-4e9e-465d-8078-dcbb99ca8425.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "448",
         "title": "Karol Jaramillo - 13-12-24",
-        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/b1c07478-a5f0-49b4-a183-8bf3aa979a8f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/s4e8h4t4t48r.jpg"
     },
     "next_movie_data": {
         "id": "450",
         "title": "Gali Diva - 12-12-24",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/24880ef3-dfc9-4016-84b1-472950b90c3f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ub6ly7r48jv2.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

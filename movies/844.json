@@ -1,0 +1,52 @@
+{
+    "id": "844",
+    "title": "Bequii Alvarado - 04-12-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/vet8hmimwc9a.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/vet8hmimwc9a_x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "22",
+            "name": "Bequii Alvarado",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/vet8hmimwc9a"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/KcI4cEDq5tscz"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/d08b3feb-1d8d-4553-856f-92d498e11b8d.mp4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "843",
+        "title": "La Bomba Fit - 29-11-26",
+        "poster": "https:\/\/img.lulustream.co\/17k2a3pad62o.jpg"
+    },
+    "next_movie_data": {
+        "id": "845",
+        "title": "Ross - 03-12-26",
+        "poster": "https:\/\/img.lulustream.co\/zj6uyh6y6l93.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-06T12:12:40+03:00"
+}

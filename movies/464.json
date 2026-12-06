@@ -3,9 +3,10 @@
     "title": "Anai Loves - 29-11-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/11cfa629-0879-47b6-929d-7768cc049c92.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/vaor8qpf05a3.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/vaor8qpf05a3_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/11cfa629-0879-47b6-929d-7768cc049c92.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/vaor8qpf05a3"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/AV72YXWTmr9gq"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/11cfa629-0879-47b6-929d-7768cc049c92.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "463",
         "title": "Sarah Black - 30-11-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/76971a57-548e-463d-be97-de7f870aca40.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/13nu2s4axong.jpg"
     },
     "next_movie_data": {
         "id": "465",
         "title": "Lina Henao - 28-11-24",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/0184a51d-0625-4583-891f-ce1428a8712d.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ki381i5fyed5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

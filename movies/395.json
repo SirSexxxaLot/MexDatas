@@ -3,9 +3,10 @@
     "title": "Daniela Andrea - 05-02-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/e1ade48c-2484-4af1-82a9-2b81ba29387d.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/cg0lo1zam3ke.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/cg0lo1zam3ke_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/e1ade48c-2484-4af1-82a9-2b81ba29387d.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/cg0lo1zam3ke"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/UpOhS11qdz8Ql"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/e1ade48c-2484-4af1-82a9-2b81ba29387d.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "394",
         "title": "Yorgelis Carrillo - Sarah Black - 06-02-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/630c7093-1187-4230-b15e-c3d6f6965135.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/b75mm5fh5r95.jpg"
     },
     "next_movie_data": {
         "id": "396",
         "title": "Marcieli Koltermann - 04-02-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/bf13e7b1-e54d-4ffa-88b1-bb7179925700.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/oncuc4om6jja.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

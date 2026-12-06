@@ -3,9 +3,10 @@
     "title": "Carolina Guerrero - Sarah Black - 31-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/b7ec5d22-c20c-47a4-bd0b-97bef379a884.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/35oigiwidnyh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/35oigiwidnyh_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,26 +28,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/b7ec5d22-c20c-47a4-bd0b-97bef379a884.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/35oigiwidnyh"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/bZ3mRVKA5oL8X"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/b7ec5d22-c20c-47a4-bd0b-97bef379a884.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "341",
         "title": "Karen Sleen - 01-04-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/47e9f6b3-5f6c-4d31-953b-7efe5ea89d3f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ni0kslvhxucv.jpg"
     },
     "next_movie_data": {
         "id": "343",
         "title": "Elizabeth Lara - 30-03-25",
-        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/bec75f12-a1be-4880-a0c8-8a64e01f66fc.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6wtengxkujei.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

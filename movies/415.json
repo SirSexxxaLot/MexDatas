@@ -3,9 +3,10 @@
     "title": "Marcieli Koltermann - 16-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/63c0bfde-ddcc-4988-90fc-efba11b96390.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/fqffivop2jws.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/fqffivop2jws_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/63c0bfde-ddcc-4988-90fc-efba11b96390.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/fqffivop2jws"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/PTXwsQ2FIk8iY"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/63c0bfde-ddcc-4988-90fc-efba11b96390.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "414",
         "title": "Nicole Zurich - Gatita Veve - 17-01-25",
-        "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/2adbe2f1-5cda-48fd-aed2-74db9df0805e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/7u6d409sh7q0.jpg"
     },
     "next_movie_data": {
         "id": "416",
         "title": "Elizabeth Marquez - Sarah Black - 15-01-25",
-        "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/6dee9efa-46ba-4c8f-beb3-5cf4ac4de2c1.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/n7j4t9i0kndp.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

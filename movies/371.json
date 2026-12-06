@@ -3,9 +3,10 @@
     "title": "Haide Unique - 01-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/b3d7e1a2-4f8c-4b2a-9e6d-1a2b3c4d5e6f\/thumbs\/f04e8bc6-6add-4f80-8d6d-7907617eff44.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/flf64jm87c7b.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/flf64jm87c7b_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3pz-b.cdn.cr\/storage\/media\/f04e8bc6-6add-4f80-8d6d-7907617eff44.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/flf64jm87c7b"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/SXFY1OmdFA5mk"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3pz-b.cdn.cr\/storage\/media\/f04e8bc6-6add-4f80-8d6d-7907617eff44.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "370",
         "title": "Lele Mantilla - 02-03-25",
-        "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/43a87d7c-387d-499b-b7a1-9408c119614f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/26h2iwpoiv23.jpg"
     },
     "next_movie_data": {
         "id": "372",
         "title": "Harley Rosembush - 28-02-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/1c017b8f-9ed8-455c-ac0e-06cfb618544c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/h77sohlij6r1.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

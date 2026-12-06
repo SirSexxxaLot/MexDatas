@@ -3,9 +3,10 @@
     "title": "Michelle Dom - 21-04-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ino1.scdn.st\/thumbs\/44002c2a-6e0a-49e1-80f3-bad931d46260.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/oqgcya2ldbpr.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/oqgcya2ldbpr_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/44002c2a-6e0a-49e1-80f3-bad931d46260.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/oqgcya2ldbpr"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/OaMy0SptayS7d"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1no1-b.cdn.cr\/storage\/media\/44002c2a-6e0a-49e1-80f3-bad931d46260.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "95",
         "title": "Nicky Ferrari - 23-04-26",
-        "poster": "https:\/\/ino1.scdn.st\/thumbs\/e26f992a-ad37-4331-b89d-96d1d39ace8c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ca3isd8tbkdr.jpg"
     },
     "next_movie_data": {
         "id": "97",
         "title": "Anai Loves - 19-04-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/19920930-1559-45f7-91ca-6b31515a1263.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/0ny4in9ctid7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

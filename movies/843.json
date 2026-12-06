@@ -3,9 +3,10 @@
     "title": "La Bomba Fit - 29-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/259eae0b-0d4b-42e1-997e-cdc7b1ae934f.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/17k2a3pad62o.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/17k2a3pad62o_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,21 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3c7-b.cdn.cr\/storage\/media\/259eae0b-0d4b-42e1-997e-cdc7b1ae934f.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/17k2a3pad62o"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/UpxqX3JxXiOUB"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3c7-b.cdn.cr\/storage\/media\/259eae0b-0d4b-42e1-997e-cdc7b1ae934f.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "841",
         "title": "Paola Rubiel - 01-12-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/d0889946-b234-4395-9a53-d07e3bf8f62e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/v7vm8mh0zfsf.jpg"
+    },
+    "next_movie_data": {
+        "id": "844",
+        "title": "Bequii Alvarado - 04-12-26",
+        "poster": "https:\/\/img.lulustream.co\/vet8hmimwc9a.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:55+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

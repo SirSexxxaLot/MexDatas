@@ -3,9 +3,10 @@
     "title": "Amanda Mayahuel - 01-07-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ino2.scdn.st\/thumbs\/0b417eb9-2584-421e-a84f-e59a0e884951.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/csnf1dwtmbme.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/csnf1dwtmbme_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2no2-b.cdn.cr\/storage\/media\/0b417eb9-2584-421e-a84f-e59a0e884951.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/csnf1dwtmbme"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/gDnK8y7WFhZpV"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2no2-b.cdn.cr\/storage\/media\/0b417eb9-2584-421e-a84f-e59a0e884951.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "52",
         "title": "Emily Thorne - 06-07-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/5a695a2c-8251-40c0-a162-908455825f44.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/9u8oce75q81o.jpg"
     },
     "next_movie_data": {
         "id": "54",
         "title": "Michelle Aldrete - 30-06-26",
-        "poster": "https:\/\/ino2.scdn.st\/thumbs\/3915855a-7a9c-42ae-b330-4874f3fb80fb.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/9kbgl2bk8fhk.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

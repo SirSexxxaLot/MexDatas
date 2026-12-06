@@ -3,9 +3,10 @@
     "title": "Carla Morelli - 24-11-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/640d7ce6-922c-4220-845e-92b8a80fa628.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/vuaqzzvskli1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/vuaqzzvskli1_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/640d7ce6-922c-4220-845e-92b8a80fa628.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/vuaqzzvskli1"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/sqtCFL4dWYYOI"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/640d7ce6-922c-4220-845e-92b8a80fa628.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "467",
         "title": "Analia Lipha - 26-11-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/2ce048e5-7ed4-4426-ab8f-030a80bf82fd.png"
+        "poster": "https:\/\/img.lulustream.co\/020uv8i9vfy4.jpg"
     },
     "next_movie_data": {
         "id": "469",
         "title": "Daniela Andrea - Salome Gil - 25-11-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/f14a7449-5842-4bc5-9faa-42fc6c98d2c3.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/w0o9q12kwpa0.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

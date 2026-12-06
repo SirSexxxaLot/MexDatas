@@ -3,9 +3,10 @@
     "title": "Nicole Zurich - Gatita Veve - 17-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/2adbe2f1-5cda-48fd-aed2-74db9df0805e.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/7u6d409sh7q0.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/7u6d409sh7q0_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,26 +28,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c4ta-b.cdn.cr\/storage\/media\/2adbe2f1-5cda-48fd-aed2-74db9df0805e.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/7u6d409sh7q0"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/WQzpjMBdxts8b"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c4ta-b.cdn.cr\/storage\/media\/2adbe2f1-5cda-48fd-aed2-74db9df0805e.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "413",
         "title": "Camila Costa - 18-01-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/82522886-b844-4941-ad8d-b943cfaf809b.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ody7du9di1v9.jpg"
     },
     "next_movie_data": {
         "id": "415",
         "title": "Marcieli Koltermann - 16-01-25",
-        "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/63c0bfde-ddcc-4988-90fc-efba11b96390.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/fqffivop2jws.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

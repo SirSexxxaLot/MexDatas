@@ -3,9 +3,10 @@
     "title": "Haide Unique - Mia Sanz - 22-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/bce6b721-19e4-486a-b1db-d6c74dc91dea.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/4fwi9qpx9pgj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/4fwi9qpx9pgj_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,26 +28,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/pbc.scdn.st\/storage\/media\/bce6b721-19e4-486a-b1db-d6c74dc91dea.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/4fwi9qpx9pgj"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/sxCiLgfQypRwF"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/bce6b721-19e4-486a-b1db-d6c74dc91dea.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "349",
         "title": "Melany Latina - 23-03-25",
-        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/382fc17d-e7c0-4488-98dd-cb987f34eaea.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/zt9y2qfm5917.jpg"
     },
     "next_movie_data": {
         "id": "351",
         "title": "Lorena Doll - 21-03-25",
-        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/59709eb8-6db5-4eec-9a83-8675af257e0e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/cdn531rpbw0x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

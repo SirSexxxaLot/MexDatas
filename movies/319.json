@@ -3,9 +3,10 @@
     "title": "Daniela Andrea - 26-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/2b26da47-c041-4868-b4d0-7e62fe14caa1.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/wq1g99qsip5u.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/wq1g99qsip5u_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/2b26da47-c041-4868-b4d0-7e62fe14caa1.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/wq1g99qsip5u"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/s7oPUf1ZyyGhq"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1be-b.cdn.cr\/storage\/media\/2b26da47-c041-4868-b4d0-7e62fe14caa1.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "318",
         "title": "Kari Cachonda - 25-04-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/0481f453-2f8e-485d-8b40-f67c9c38025c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/0xlic2lc0aqj.jpg"
     },
     "next_movie_data": {
-        "id": "320",
-        "title": "Ashley Sanz - 24-04-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/20385ccc-dfe8-46ee-ac18-d09490f44e50.mp4_grid.png"
+        "id": "321",
+        "title": "Diann Ornelas - 23-04-25",
+        "poster": "https:\/\/img.lulustream.co\/3tzer3zyb11d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

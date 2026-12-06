@@ -3,9 +3,10 @@
     "title": "Carolina Guerrero - 05-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/a74e3a9b-d97c-40b4-8345-f7f433cd4a10.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/m5o9im1b4iqu.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/m5o9im1b4iqu_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/a74e3a9b-d97c-40b4-8345-f7f433cd4a10.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/m5o9im1b4iqu"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/jjNzZ4NgO2dcm"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/a74e3a9b-d97c-40b4-8345-f7f433cd4a10.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "258",
         "title": "Bequii Alvarado - 06-07-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/67a26d66-cc57-4672-8744-72eefc565378.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ddnclex19bht.jpg"
     },
     "next_movie_data": {
         "id": "260",
         "title": "Devil Khloe - 04-07-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/03630fab-70c2-4bac-992a-2041328aa079.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/j2prxrep29wz.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

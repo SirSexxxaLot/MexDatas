@@ -3,10 +3,10 @@
     "title": "Keila Bassi - 17-09-26 - 4k",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "",
-    "backdrop": "",
+    "poster": "https:\/\/img.lulustream.co\/3ct50q0navc7.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/3ct50q0navc7_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -22,6 +22,11 @@
     ],
     "sources": [
         {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/3ct50q0navc7"
+        },
+        {
             "name": "Bunkr Direct MP4",
             "type": "mp4",
             "url": "https:\/\/c6no4-b.cdn.cr\/storage\/media\/9e225804-0b86-4ffc-8add-2f711c9c7979.mp4"
@@ -35,13 +40,13 @@
     "previous_movie_data": {
         "id": "18",
         "title": "Andrea Castro - 25-09-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/39a5f8e4-2145-477c-9973-441755a7209f.mp4_grid.png"
+        "poster": "https:\/\/imgds.net\/snaps\/fofffs2qb99vd1uv.jpg"
     },
     "next_movie_data": {
         "id": "20",
         "title": "Keila Bassi - 17-09-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/3b08f106-2bee-4503-b1f1-b5c14d44d0c8.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/39kvdkbibmia.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

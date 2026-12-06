@@ -1,0 +1,52 @@
+{
+    "id": "846",
+    "title": "Azul Morales - 28-11-26",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/jgwfa05s8mvv.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/jgwfa05s8mvv_x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "1",
+            "name": "Azul Morales",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/jgwfa05s8mvv"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/MUautDGv5NknH"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3c7-b.cdn.cr\/storage\/media\/3cf4f8e7-7ff3-4cef-8122-8e2134493d0e.mp4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "845",
+        "title": "Ross - 03-12-26",
+        "poster": "https:\/\/img.lulustream.co\/zj6uyh6y6l93.jpg"
+    },
+    "next_movie_data": {
+        "id": "847",
+        "title": "Ashley Sanz - 24-04-25",
+        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/20385ccc-dfe8-46ee-ac18-d09490f44e50.mp4_grid.png"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-06T12:12:40+03:00"
+}

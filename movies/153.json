@@ -3,9 +3,10 @@
     "title": "Sarah Black - 29-11-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/03198364-ddee-4a6a-b614-82166216be57.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/b1j7z9ubnawc.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/b1j7z9ubnawc_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ru-b.cdn.cr\/storage\/media\/03198364-ddee-4a6a-b614-82166216be57.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/b1j7z9ubnawc"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/2h6TI64fPWrFs"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ru-b.cdn.cr\/storage\/media\/03198364-ddee-4a6a-b614-82166216be57.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "152",
         "title": "Adry Blaze - 03-12-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/7617b30f-fcb1-4a7f-a833-3146283788b2.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/b86ovom1ef1o.jpg"
     },
     "next_movie_data": {
         "id": "154",
         "title": "Lia Tovar - Mica Spengler - 28-11-25",
-        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/cf56fbfb-a967-43fb-9eba-d81c3368f90d.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/3h5giazodi17.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

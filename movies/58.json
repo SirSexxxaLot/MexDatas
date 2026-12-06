@@ -3,9 +3,10 @@
     "title": "Harley Rosembush - 26-06-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/9733585a-6cc1-43a1-a96a-261d2d3a619c.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/8myaikpw3n02.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8myaikpw3n02_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c4s5-b.cdn.cr\/storage\/media\/9733585a-6cc1-43a1-a96a-261d2d3a619c.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8myaikpw3n02"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/o0ytMAoLNGygb"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c4s5-b.cdn.cr\/storage\/media\/9733585a-6cc1-43a1-a96a-261d2d3a619c.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "57",
         "title": "Melany Latina - 27-06-26",
-        "poster": "https:\/\/ino2.scdn.st\/thumbs\/a5df67c4-046f-4213-8fb3-104bc4087bd8.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/nv3n4sqbgb10.jpg"
     },
     "next_movie_data": {
         "id": "59",
         "title": "Annie Marin - 25-06-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/1c9297c9-8a73-44f7-8b67-8fdc06cfead5.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/79ga8i5md677.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

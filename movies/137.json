@@ -3,9 +3,10 @@
     "title": "Anai Love - 02-03-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ivi1.scdn.st\/thumbs\/fe46c5e3-b09f-48dd-aa3e-346cbfe30978.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/m924cbw0jwaa.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/m924cbw0jwaa_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/fe46c5e3-b09f-48dd-aa3e-346cbfe30978.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/m924cbw0jwaa"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/6Lj8cLKxoMVCH"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3vi1-b.cdn.cr\/storage\/media\/fe46c5e3-b09f-48dd-aa3e-346cbfe30978.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "136",
         "title": "Sara Black - 04-03-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/0049ec16-574f-40ab-bc09-323ab5e79a5e.png"
+        "poster": "https:\/\/img.lulustream.co\/kn7q589r1tqc.jpg"
     },
     "next_movie_data": {
         "id": "138",
         "title": "Alexandra Paris - 28-02-26",
-        "poster": "https:\/\/ivi1.scdn.st\/thumbs\/6fe399ad-d5a0-4137-b1c0-ea5f57641381.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/pw15etgj9x1a.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

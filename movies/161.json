@@ -3,9 +3,10 @@
     "title": "Eurus Sanz - 18-11-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/b07bb3d0-c98a-4e32-8002-869a1f31dc7a.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/cuzuhr3igdhh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/cuzuhr3igdhh_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/b07bb3d0-c98a-4e32-8002-869a1f31dc7a.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/cuzuhr3igdhh"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/yKZ2SgIVCGQcw"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/b07bb3d0-c98a-4e32-8002-869a1f31dc7a.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "160",
         "title": "Lia Tovar - 19-11-25",
-        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/edb12f4e-50ee-46a1-aea8-f3a4053d6d38.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/b6lr4okj4o2w.jpg"
     },
     "next_movie_data": {
         "id": "162",
         "title": "Mica Spengler - Nicole Zurich - 17-11-25",
-        "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/47833480-7872-4123-8463-d521ca23cadf.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/m7h0jmryr90k.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

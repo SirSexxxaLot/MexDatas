@@ -1,0 +1,41 @@
+{
+    "id": "847",
+    "title": "Ashley Sanz - 24-04-25",
+    "year": 2026,
+    "language": "tr",
+    "description": "Bunkr Otomatik Bot İçeriği",
+    "hide_description": false,
+    "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/20385ccc-dfe8-46ee-ac18-d09490f44e50.mp4_grid.png",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "36",
+            "name": "Ashley Sanz",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/psu.scdn.st\/storage\/media\/20385ccc-dfe8-46ee-ac18-d09490f44e50.mp4"
+        },
+        {
+            "name": "Bunkr Embed Server",
+            "type": "embed",
+            "url": "https:\/\/bunkr.cr\/e\/FaiUNKJaCfUUO"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "846",
+        "title": "Azul Morales - 28-11-26",
+        "poster": "https:\/\/img.lulustream.co\/jgwfa05s8mvv.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-06T12:12:40+03:00"
+}

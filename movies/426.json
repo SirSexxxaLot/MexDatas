@@ -3,9 +3,10 @@
     "title": "Isadora - 05-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/08b04e98-d2bf-4306-b95a-e07fb498050a.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/xq0j83fmzp48.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/xq0j83fmzp48_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/08b04e98-d2bf-4306-b95a-e07fb498050a.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/xq0j83fmzp48"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/GzNNTqX9cVaC6"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ke-b.cdn.cr\/storage\/media\/08b04e98-d2bf-4306-b95a-e07fb498050a.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "425",
         "title": "Lina Henao - 06-01-25",
-        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/e42b0090-0627-4ef5-8f0e-139a0e23a4d5.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/u9l9p7bhycf4.jpg"
     },
     "next_movie_data": {
         "id": "427",
         "title": "Salome Gil - 05-01-25",
-        "poster": "https:\/\/static.scdn.st\/d9c1b7a5-6e3f-4d28-8b4a-2c5e7f9a0d1b\/thumbs\/96585457-54b7-4d5f-a5cf-f3147bcbd1f4.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/cx3mgtchflsj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

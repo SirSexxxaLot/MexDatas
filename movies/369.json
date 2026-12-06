@@ -3,9 +3,10 @@
     "title": "Devil Khloe - 03-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/5e65128f-99bf-458f-9dca-238e45d3e704.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/kgshtknf8cv2.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/kgshtknf8cv2_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/pbc.scdn.st\/storage\/media\/5e65128f-99bf-458f-9dca-238e45d3e704.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/kgshtknf8cv2"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/awmkBFa7l5wWG"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/5e65128f-99bf-458f-9dca-238e45d3e704.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "368",
         "title": "Elizabeth Marquez - 04-03-25",
-        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/177e6671-86e2-46a6-9bcd-755273768caa.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/4m4dezqj91op.jpg"
     },
     "next_movie_data": {
         "id": "370",
         "title": "Lele Mantilla - 02-03-25",
-        "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/43a87d7c-387d-499b-b7a1-9408c119614f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/26h2iwpoiv23.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

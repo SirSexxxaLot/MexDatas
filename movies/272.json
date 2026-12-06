@@ -3,9 +3,10 @@
     "title": "Danna Vallejo - Elizabeth Marquez - Emily Thorne - Nicole Zurich - 20-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/24359e38-8868-456d-9d19-1038405deb4a\/thumbs\/1d609fb8-0350-4159-b41f-20e008c39a4d.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/7buqz3oyo0ws.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/7buqz3oyo0ws_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -39,26 +40,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/1d609fb8-0350-4159-b41f-20e008c39a4d.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/7buqz3oyo0ws"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/GpFIia0j7NyvX"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ch-b.cdn.cr\/storage\/media\/1d609fb8-0350-4159-b41f-20e008c39a4d.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "271",
         "title": "Kari Cachonda - 21-06-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/6177fe90-1c80-4abe-8d3e-3eb3d6016ed7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/x1tlqmi1ht5d.jpg"
     },
     "next_movie_data": {
         "id": "273",
         "title": "Danna Vallejo - 19-06-25",
-        "poster": "https:\/\/static.scdn.st\/5d0c8e2a-3f7b-4a69-b1d6-9a4c7f3e0b5d\/thumbs\/f752bff6-222b-48cd-92ed-538a8ce7e8a7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/pz0emv1ss8z2.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

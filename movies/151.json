@@ -3,9 +3,10 @@
     "title": "Elizabeth Marquez - 10-12-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/32d0d602-ce29-400f-beab-925e3f08d263.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/546tvu2rg9gv.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/546tvu2rg9gv_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/32d0d602-ce29-400f-beab-925e3f08d263.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/546tvu2rg9gv"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/6ge0OVxD0mdq9"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/32d0d602-ce29-400f-beab-925e3f08d263.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "150",
         "title": "Adry Blaze - 16-12-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/36583970-002f-4062-9c1f-6f9d1247a4a0.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/tfdw50ng89gf.jpg"
     },
     "next_movie_data": {
         "id": "152",
         "title": "Adry Blaze - 03-12-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/7617b30f-fcb1-4a7f-a833-3146283788b2.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/b86ovom1ef1o.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

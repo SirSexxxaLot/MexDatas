@@ -3,9 +3,10 @@
     "title": "Emily Thorne - 04-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/8fc7a47e-3cc3-4be6-a765-5661fc358116.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/7u3w1zgwm79i.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/7u3w1zgwm79i_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/8fc7a47e-3cc3-4be6-a765-5661fc358116.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/7u3w1zgwm79i"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/TrjksEOZboldI"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/8fc7a47e-3cc3-4be6-a765-5661fc358116.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "457",
         "title": "Elizabeth Marquez - 05-12-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/d2122404-d9c5-4bf2-8044-7c431f55dda1.png"
+        "poster": "https:\/\/img.lulustream.co\/3oa9q3iv1lky.jpg"
     },
     "next_movie_data": {
         "id": "459",
         "title": "Yorgelis Carrillo - 03-12-24",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/6e16f83d-9755-4247-9854-833a6cb98e48.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ngkqkiyc6u6b.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

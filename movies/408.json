@@ -3,9 +3,10 @@
     "title": "Karol Jaramillo - 24-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/8b3e7c1a-5f9d-4b62-a4d8-6c0e2a7f3b9d\/thumbs\/45a71257-0b51-439d-a65f-ed72d9b9b817.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/8cgocitzq48e.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8cgocitzq48e_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/45a71257-0b51-439d-a65f-ed72d9b9b817.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8cgocitzq48e"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/jTPgvW9lCOTFf"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1na-b.cdn.cr\/storage\/media\/45a71257-0b51-439d-a65f-ed72d9b9b817.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "407",
         "title": "Nicole Zurich - 25-01-25",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/399e0d07-4839-4eb3-b623-01671bf2e09a.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/jygrux210asw.jpg"
     },
     "next_movie_data": {
         "id": "409",
         "title": "Lina Henao - 23-01-25",
-        "poster": "https:\/\/static.scdn.st\/1d5a9f3c-8b7e-4c46-b2a6-4e0d7c9f1a3b\/thumbs\/a1fea51d-7101-4d5a-95b9-5022685af976.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/oieynzg2woo8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

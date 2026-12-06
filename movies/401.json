@@ -3,9 +3,10 @@
     "title": "Devil Khloe - 30-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/596d962f-00fd-411a-94b9-fb591153e889.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/fjh28qt1fce9.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/fjh28qt1fce9_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/596d962f-00fd-411a-94b9-fb591153e889.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/fjh28qt1fce9"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/hpf6fVB8CecEY"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/596d962f-00fd-411a-94b9-fb591153e889.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "400",
         "title": "Gaby Veracruz - 31-01-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/4fbb568b-151c-47b3-9a16-42e849ce9489.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ff6q3gjspylw.jpg"
     },
     "next_movie_data": {
         "id": "402",
         "title": "Sol Raven - 29-01-25",
-        "poster": "https:\/\/static.scdn.st\/c7a9b5d3-1e4f-4c82-a6d8-3b7e9f0c2a1d\/thumbs\/8ccc0915-d4e7-4e4c-bbf9-c2c52a13c905.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/6zrq6cv56vci.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

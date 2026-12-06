@@ -3,9 +3,10 @@
     "title": "Lil Milk - 20-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/f0fecc76-facf-4183-82ef-2cc051af1bd3.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/uw6lh1cszjfp.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/uw6lh1cszjfp_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/f0fecc76-facf-4183-82ef-2cc051af1bd3.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/uw6lh1cszjfp"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/meCKIxmhGb5id"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/f0fecc76-facf-4183-82ef-2cc051af1bd3.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "245",
         "title": "Gali Diva - 22-07-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/ddffd677-7402-4e23-9c94-4bf0e6a9d093.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/i2zo3r085axx.jpg"
     },
     "next_movie_data": {
         "id": "247",
         "title": "Anai Loves - 19-07-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/1a832a18-4aec-4bac-9735-83447d391d10.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/zfrn3doz6dst.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

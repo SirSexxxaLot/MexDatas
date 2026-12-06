@@ -3,9 +3,10 @@
     "title": "Melany Latina - 27-06-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/ino2.scdn.st\/thumbs\/a5df67c4-046f-4213-8fb3-104bc4087bd8.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/nv3n4sqbgb10.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/nv3n4sqbgb10_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2no2-b.cdn.cr\/storage\/media\/a5df67c4-046f-4213-8fb3-104bc4087bd8.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/nv3n4sqbgb10"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/p4PPzN0kdkMQj"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2no2-b.cdn.cr\/storage\/media\/a5df67c4-046f-4213-8fb3-104bc4087bd8.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "56",
         "title": "Stefanny Star - 27-06-26",
-        "poster": "https:\/\/ino2.scdn.st\/thumbs\/971480ed-7f1e-4b57-b1e4-f830dd673f4c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/j78zq0pxcs0x.jpg"
     },
     "next_movie_data": {
         "id": "58",
         "title": "Harley Rosembush - 26-06-26",
-        "poster": "https:\/\/static.scdn.st\/027e12ae-683b-4e42-950f-2b3f12448931\/thumbs\/9733585a-6cc1-43a1-a96a-261d2d3a619c.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/8myaikpw3n02.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:57+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

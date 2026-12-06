@@ -3,9 +3,10 @@
     "title": "Sharon Piel - 26-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/2a931006-01b8-4741-87f3-5e96999a2c4e\/thumbs\/e2d011a5-ee43-401f-901e-af23d74f3903.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/9c5x0smc4hta.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9c5x0smc4hta_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/e2d011a5-ee43-401f-901e-af23d74f3903.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9c5x0smc4hta"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/TPchkp8PZAgwN"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c1mp-b.cdn.cr\/storage\/media\/e2d011a5-ee43-401f-901e-af23d74f3903.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "223",
         "title": "Paola Rubiel - 27-08-25",
-        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/0f0d7182-bb89-4630-9073-d3da4e8e4b05.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/m1y2i3lllp6v.jpg"
     },
     "next_movie_data": {
         "id": "225",
         "title": "Gatita Veve - 15-08-25",
-        "poster": "https:\/\/static.scdn.st\/e5a3c9d1-7f4b-4b27-b8e2-6d0a3c7f5b1e\/thumbs\/5d2efdae-df58-4b64-ab7b-a9ed40ff1993.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/kgouulx8yjjz.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

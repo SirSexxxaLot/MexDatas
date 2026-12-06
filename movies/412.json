@@ -3,9 +3,10 @@
     "title": "Daniela Andrea - 20-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/cec2163a-995e-4aa5-a6ea-88c6465e0129.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/82gysv0vqp1z.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/82gysv0vqp1z_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/cec2163a-995e-4aa5-a6ea-88c6465e0129.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/82gysv0vqp1z"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/mQvCKwlwRlpTQ"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/cec2163a-995e-4aa5-a6ea-88c6465e0129.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "411",
         "title": "Devil Khloe - 19-01-25",
-        "poster": "https:\/\/static.scdn.st\/a6d4f2e8-7c1b-4a93-b5e9-0d3a8c6f1b7e\/thumbs\/a67db9d3-8317-49b3-a30b-74a1751a77f7.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/kfbrzvp5dovq.jpg"
     },
     "next_movie_data": {
         "id": "413",
         "title": "Camila Costa - 18-01-25",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/82522886-b844-4941-ad8d-b943cfaf809b.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/ody7du9di1v9.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

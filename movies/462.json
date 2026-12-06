@@ -3,9 +3,10 @@
     "title": "Dasha - 01-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/ce6618df-22d1-41b4-a377-3d463f7ea19e.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/ivz7eabwg2sj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ivz7eabwg2sj_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/ce6618df-22d1-41b4-a377-3d463f7ea19e.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ivz7eabwg2sj"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/BUxgq5i2Nnj2i"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c3wi-b.cdn.cr\/storage\/media\/ce6618df-22d1-41b4-a377-3d463f7ea19e.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "461",
         "title": "Dasha - 01-12-24 4k",
-        "poster": "https:\/\/static.scdn.st\/3a8d5f1c-9e7b-4a24-b6c2-0d4e8a3f7c1b\/thumbs\/0f939a8b-a0f4-4193-bdfc-d8f33cba6223.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu.jpg"
     },
     "next_movie_data": {
         "id": "463",
         "title": "Sarah Black - 30-11-24",
-        "poster": "https:\/\/i-wiener.bunkr.ru\/thumbs\/76971a57-548e-463d-be97-de7f870aca40.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/13nu2s4axong.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:40+03:00"
 }

@@ -3,9 +3,10 @@
     "title": "Danna Vallejo - 18-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/1ddaf291-4d1d-45cb-92ed-7d23c69b2ef3.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/sa7xcwlutooy.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/sa7xcwlutooy_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/pbc.scdn.st\/storage\/media\/1ddaf291-4d1d-45cb-92ed-7d23c69b2ef3.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/sa7xcwlutooy"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/vmM4pPPHOjG2a"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/pbc.scdn.st\/storage\/media\/1ddaf291-4d1d-45cb-92ed-7d23c69b2ef3.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "353",
         "title": "Gali Diva - Gaby Veracruz - 19-03-25",
-        "poster": "https:\/\/static.scdn.st\/9f4b2d8a-1c6e-4a57-b3e7-5a0d9c8f2b4e\/thumbs\/e1aa7810-725d-495d-a7de-15be1707492e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/zajfdg5a2pjx.jpg"
     },
     "next_movie_data": {
         "id": "355",
         "title": "Elizabeth Marquez - 17-03-25",
-        "poster": "https:\/\/static.scdn.st\/6c1e9a7b-2d5f-4b83-a8d4-3f0c7e2b6a9d\/thumbs\/4e667fa7-a08c-4c65-af6b-dc5b1b07b85f.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/7puasaxxezbf.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }

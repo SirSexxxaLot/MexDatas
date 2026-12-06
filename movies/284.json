@@ -3,9 +3,10 @@
     "title": "Nicole Zurich - 06-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği",
+    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/ef8c5e4f-941d-4506-a778-ae403e99cd8b.mp4_grid.png",
+    "poster": "https:\/\/img.lulustream.co\/w0rtd4c7rvms.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/w0rtd4c7rvms_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -21,26 +22,31 @@
     ],
     "sources": [
         {
-            "name": "Bunkr Direct MP4",
-            "type": "mp4",
-            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/ef8c5e4f-941d-4506-a778-ae403e99cd8b.mp4"
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/w0rtd4c7rvms"
         },
         {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/OwFlZhMRvT2XG"
+        },
+        {
+            "name": "Bunkr Direct MP4",
+            "type": "mp4",
+            "url": "https:\/\/c2ri-b.cdn.cr\/storage\/media\/ef8c5e4f-941d-4506-a778-ae403e99cd8b.mp4"
         }
     ],
     "previous_movie_data": {
         "id": "283",
         "title": "Malena Doll - 07-06-25",
-        "poster": "https:\/\/i-rice.bunkr.ru\/thumbs\/e578ceb7-e95d-4ea4-bfd3-e7aab605d4cd.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/t12lnvqu4e7p.jpg"
     },
     "next_movie_data": {
         "id": "285",
         "title": "Gali Diva - 05-06-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/71bba658-74b6-4a85-887c-a92070a0bd9e.mp4_grid.png"
+        "poster": "https:\/\/img.lulustream.co\/n06mbmwvwdw7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-04T13:11:56+03:00"
+    "last_updated": "2026-12-06T12:12:41+03:00"
 }
