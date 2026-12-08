@@ -3,12 +3,12 @@
     "title": "Michelle Dom - 30-10-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/z9lba6yeimpl.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/z9lba6yeimpl_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/4mulkajmfb7frk8c.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/4mulkajmfb7frk8c.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/64je4fzqmahingx6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/64je4fzqmahingx6.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/j10oh9o0jacu"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/z9lba6yeimpl"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/rsaquigljsjn"
         },
         {
             "name": "Bunkr Embed Server",
@@ -52,8 +52,8 @@
     "next_movie_data": {
         "id": "9",
         "title": "Estella Osorio - 27-10-26",
-        "poster": "https:\/\/imgds.net\/snaps\/06g24154w2n0c2qb.jpg"
+        "poster": "https:\/\/img.lulustream.co\/xizrcr3lih86.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

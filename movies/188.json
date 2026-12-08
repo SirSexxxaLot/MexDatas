@@ -3,10 +3,12 @@
     "title": "Elizabeth Lara - 19-10-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/hxf3i83bh7y7.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/hxf3i83bh7y7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/owzwr6um17lhxa6n.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/owzwr6um17lhxa6n.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/hxf3i83bh7y7"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/erxqeixlzvw2"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/IStZQhcrVKuUG"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "187",
         "title": "Sarah Black - 20-10-25",
-        "poster": "https:\/\/img.lulustream.co\/3p8ap7ws040r.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/4ex5yrrgop4y2kd4.jpg"
     },
     "next_movie_data": {
         "id": "189",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/eabh1s7cas53.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

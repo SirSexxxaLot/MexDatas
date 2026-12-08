@@ -3,10 +3,12 @@
     "title": "Harley Rosembush - 12-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/4s3ej7fqfa1u.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/4s3ej7fqfa1u_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/n649i5tlfsq4nq70.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/n649i5tlfsq4nq70.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/4s3ej7fqfa1u"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/5gb3joq5kk2f"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/mgqrf78pjvii.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Silvana Lee - 30-09-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/nhw6u7x8kjkw.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/nhw6u7x8kjkw_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/5sqgsrskbw7cjd61.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/5sqgsrskbw7cjd61.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/nhw6u7x8kjkw"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/uvr2zpzuds9t"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/78pk3i25jssh.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

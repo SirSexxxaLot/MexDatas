@@ -3,10 +3,12 @@
     "title": "Sol Raven - 07-11-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/dcftysnz2y5g.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/dcftysnz2y5g_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/31q0fxiu6fxwq1jo.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/31q0fxiu6fxwq1jo.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/dcftysnz2y5g"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/5j8i1chg8idv"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/Qrbo16LeSTHQo"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "171",
         "title": "Danna Vallejo - 08-11-25",
-        "poster": "https:\/\/img.lulustream.co\/qjdlu0i1s69y.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/sygcbgi5mbwofo71.jpg"
     },
     "next_movie_data": {
         "id": "173",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/y8uybezdvjpu.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

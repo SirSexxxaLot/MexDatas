@@ -3,10 +3,12 @@
     "title": "Naty Delgado - 07-07-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ftkgpb6l2u33.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ftkgpb6l2u33_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/anipzjh8nbippx1q.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/anipzjh8nbippx1q.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ftkgpb6l2u33"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/hlas046iodlj"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/85uxsh1vrpan.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

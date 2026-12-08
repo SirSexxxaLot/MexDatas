@@ -3,10 +3,12 @@
     "title": "Valeria Lopez - 06-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/a008lidnvtpx.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/a008lidnvtpx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/b6ax441wdfqmm6ba.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/b6ax441wdfqmm6ba.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/a008lidnvtpx"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/v5b51avckig8"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/0y630k55scgg.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

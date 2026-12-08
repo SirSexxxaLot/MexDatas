@@ -3,10 +3,12 @@
     "title": "Diann Ornelas - 20-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/c13j04kqob8j.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/c13j04kqob8j_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/cknhd1zssp2h9qrf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/cknhd1zssp2h9qrf.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/c13j04kqob8j"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/fsqluj1zbqwz"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/zajfdg5a2pjx.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

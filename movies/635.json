@@ -3,10 +3,12 @@
     "title": "Marcieli Koltermann - 08-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/bwrkoohitrvc.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/bwrkoohitrvc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/cvtmkydsrzz9v91k.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/cvtmkydsrzz9v91k.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/bwrkoohitrvc"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bd1pfdq3j6ws"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/m6sktnj1jyo4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

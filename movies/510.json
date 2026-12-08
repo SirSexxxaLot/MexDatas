@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - 12-10-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/vro99rygjt8f.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/vro99rygjt8f_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/os4k5x7c084sica2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/os4k5x7c084sica2.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/vro99rygjt8f"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8n455v9rgb80"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/luWrl1M0ljKyH"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "509",
         "title": "Kari Cachonda - Analia Lipha - Gali Diva - 14-10-24",
-        "poster": "https:\/\/img.lulustream.co\/c45ddwbiwpzk.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/uwjh2v13fge3qhck.jpg"
     },
     "next_movie_data": {
         "id": "511",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/01j59dud4wpn.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

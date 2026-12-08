@@ -3,10 +3,12 @@
     "title": "Letzy Lizz - Sofia Vega - 29-02-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/w06iyani0uac.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/w06iyani0uac_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/f6god2rb9xtpku9z.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/f6god2rb9xtpku9z.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/w06iyani0uac"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/hdjinajs24yj"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/SCkr9JTBnlVAf"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/xa8nxnpyo92a.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Emily Thorne - 01-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gbv9oobyqeod.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/gbv9oobyqeod_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/swsx0zj5pee0yt7o.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/swsx0zj5pee0yt7o.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/gbv9oobyqeod"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4uxlrvrud71v"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/103znipqk2x5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

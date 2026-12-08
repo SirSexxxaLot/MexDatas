@@ -3,10 +3,12 @@
     "title": "Haide Unique - Gali Diva - 20-10-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/s1hy2hsw31io.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/s1hy2hsw31io_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/efyfo55dacj33uoo.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/efyfo55dacj33uoo.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/s1hy2hsw31io"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/fxp0s4nhxg8i"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/hXFWOIE5thqbf"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/4pmrmeo1hwdc.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

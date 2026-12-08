@@ -3,10 +3,12 @@
     "title": "Danna Vallejo - Elizabeth Marquez - Emily Thorne - Nicole Zurich - 20-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7buqz3oyo0ws.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7buqz3oyo0ws_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/bh2g9xo9yjdjc6yg.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/bh2g9xo9yjdjc6yg.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -45,6 +47,11 @@
             "url": "https:\/\/lulustream.com\/e\/7buqz3oyo0ws"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/v0ec39yctcvi"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/GpFIia0j7NyvX"
@@ -58,7 +65,7 @@
     "previous_movie_data": {
         "id": "271",
         "title": "Kari Cachonda - 21-06-25",
-        "poster": "https:\/\/img.lulustream.co\/x1tlqmi1ht5d.jpg"
+        "poster": "https:\/\/img.lulustream.co\/x1tlqmi1ht5d_x.jpg"
     },
     "next_movie_data": {
         "id": "273",
@@ -66,5 +73,5 @@
         "poster": "https:\/\/img.lulustream.co\/pz0emv1ss8z2.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Amanda Mayahuel - 02-06-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/6jimpa1cbwu5.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/6jimpa1cbwu5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pvs7r0yysof4qi0l.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pvs7r0yysof4qi0l.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/6jimpa1cbwu5"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/2pwedqyf5zsh"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/4QheleBDV90HC"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "74",
         "title": "Nicole Zurich - 01-06-26",
-        "poster": "https:\/\/img.lulustream.co\/tr40b34bq7ny.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/2dq86pz7q12g2e3d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

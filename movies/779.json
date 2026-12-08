@@ -3,10 +3,12 @@
     "title": "Cassandra - 28-09-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/bi4z93muiv5o.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/bi4z93muiv5o_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/oy1aw2um8q0gh2f7.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/oy1aw2um8q0gh2f7.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/bi4z93muiv5o"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ihl3j2tsyb6i"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/2remvmdpp36g.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

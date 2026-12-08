@@ -3,12 +3,12 @@
     "title": "Dafne - 06-10-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/tnnm6hbpv5g2.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/tnnm6hbpv5g2_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/b94n7ufxbbz6m623.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/b94n7ufxbbz6m623.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/novgmfxiny9oc1tb.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/novgmfxiny9oc1tb.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/5m1fccs46wxw"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/tnnm6hbpv5g2"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yb6gl6ecrwtk"
         },
         {
             "name": "Bunkr Embed Server",
@@ -52,8 +52,8 @@
     "next_movie_data": {
         "id": "17",
         "title": "Camila Henao - 01-10-26",
-        "poster": "https:\/\/imgds.net\/snaps\/zofmzv56nbbfurjy.jpg"
+        "poster": "https:\/\/img.lulustream.co\/ptqw1qa91qxf.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

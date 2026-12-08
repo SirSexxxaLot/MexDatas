@@ -3,10 +3,12 @@
     "title": "Haide Unique - Patricia Acevedo - 06-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/jms07q9mjyah.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/jms07q9mjyah_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/plrg7brhrls3d63l.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/plrg7brhrls3d63l.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/jms07q9mjyah"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ngvk9ukawaa0"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/9VMjlLqZL3rTH"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/pbzvix5z7ugn.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

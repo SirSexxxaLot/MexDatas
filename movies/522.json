@@ -3,10 +3,12 @@
     "title": "Loree Sexlove - 02-10-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/51qkwwgi0z2u.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/51qkwwgi0z2u_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/asknum95xnrr2hgv.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/asknum95xnrr2hgv.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/51qkwwgi0z2u"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ki6f6u3t4yp3"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/68PfHjMj6U2ev"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "521",
         "title": "Loree Sexlove - 02-10-24 4k",
-        "poster": "https:\/\/img.lulustream.co\/zsueoqbhtdvr.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/bievsgz3ayqgprv8.jpg"
     },
     "next_movie_data": {
         "id": "523",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/g48b5gzkk53v.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

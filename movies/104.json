@@ -3,10 +3,12 @@
     "title": "Angela Spades - 23-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/0db0paoisgij.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/0db0paoisgij_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/x2gtgp6il2cpflzq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/x2gtgp6il2cpflzq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/0db0paoisgij"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/l1nzji6n0vqs"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/uxwqjd5530nq.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

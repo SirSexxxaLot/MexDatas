@@ -3,10 +3,12 @@
     "title": "Mia Sanz - 14-10-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7es2cypkxlg6.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7es2cypkxlg6_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ycalkgvo1p9fywqd.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ycalkgvo1p9fywqd.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/7es2cypkxlg6"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/asi0ffi8iqx8"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/CbdqaMygctGKJ"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "803",
         "title": "Letzy Lizz - 06-10-23",
-        "poster": "https:\/\/img.lulustream.co\/gs5u1cag6anf.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/elt4kmwg70h9xifv.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

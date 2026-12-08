@@ -3,10 +3,12 @@
     "title": "Roxsana Gutierrez - 24-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/i5945xet993i.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/i5945xet993i_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/c2vd6zcfxp1lajmp.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/c2vd6zcfxp1lajmp.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/i5945xet993i"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/07z20ryb2nye"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/tfkX1SHnCDZe5"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "294",
         "title": "Ambar Prada - 25-05-25",
-        "poster": "https:\/\/img.lulustream.co\/hmxy88z6mdbq.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/2ohf0nxiahberw9g.jpg"
     },
     "next_movie_data": {
         "id": "296",
         "title": "Gali Diva - 23-05-25",
-        "poster": "https:\/\/img.lulustream.co\/tqzgubf2h85w.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/7v1uzn99z6eo2ob4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

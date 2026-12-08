@@ -3,10 +3,12 @@
     "title": "Gali Diva - Kari Cachonda - Loree Sexlove - 14-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/pqpern0toq50.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/pqpern0toq50_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1pp7x3yhiuvvkbf3.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1pp7x3yhiuvvkbf3.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -39,6 +41,11 @@
             "url": "https:\/\/lulustream.com\/e\/pqpern0toq50"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/r04ijq8qzf10"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/CuL2dWlB6iPYd"
@@ -60,5 +67,5 @@
         "poster": "https:\/\/img.lulustream.co\/n5xmrsiqdsoy.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Haide Unique - Mia Sanz - 22-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/4fwi9qpx9pgj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/4fwi9qpx9pgj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/4y4s9j4l1rfs3ixp.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/4y4s9j4l1rfs3ixp.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/4fwi9qpx9pgj"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/1m8popx35rrm"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/sxCiLgfQypRwF"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/cdn531rpbw0x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

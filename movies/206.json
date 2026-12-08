@@ -3,10 +3,12 @@
     "title": "Sofia Lara - 25-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/z179f85tuirr.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/z179f85tuirr_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1nem449xyt23fuju.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1nem449xyt23fuju.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/z179f85tuirr"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yb2qx70k2j6w"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/YDBri1gPPJcPr"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "207",
         "title": "Devil Khloee - 24-09-25",
-        "poster": "https:\/\/img.lulustream.co\/1mes6n3619jq.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/xassu5gfrvelp3q6.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

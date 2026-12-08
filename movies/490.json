@@ -3,10 +3,12 @@
     "title": "Angie Miller - 03-11-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/2mxh9m2p82wq.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/2mxh9m2p82wq_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/p8w4zf6z8l0cjc0j.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/p8w4zf6z8l0cjc0j.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/2mxh9m2p82wq"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/iyibqxb4s00d"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/psnPxjwz0G6fU"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "491",
         "title": "Emily Thorne - 01-11-24",
-        "poster": "https:\/\/img.lulustream.co\/df4ihrdeltq3.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/s9gr4gb0c8ow5fy0.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

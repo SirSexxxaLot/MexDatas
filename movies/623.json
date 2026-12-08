@@ -3,10 +3,12 @@
     "title": "Lina Henao - 22-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/hrgbegyth4rh.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/hrgbegyth4rh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0krungm1oem5haqu.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0krungm1oem5haqu.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/hrgbegyth4rh"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yc46dw84m4bf"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/VlfH2kmldxGph"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "624",
         "title": "Melany Latina - 20-06-24",
-        "poster": "https:\/\/img.lulustream.co\/l5k4axe5414n.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/kuqjwxoamha3mqs8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Kitzia Suarez - 24-02-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/fn07jggwvyiu.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/fn07jggwvyiu_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9hp0491ua6jrywdg.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9hp0491ua6jrywdg.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/fn07jggwvyiu"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yfaso0e5av5h"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/DSwszhF7rTEkr"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "734",
         "title": "Patricia Acevedo - 25-02-24",
-        "poster": "https:\/\/img.lulustream.co\/wxfpssjztj13.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/hxmr87rp2ywk6nlu.jpg"
     },
     "next_movie_data": {
         "id": "736",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/evvl0n70yun4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

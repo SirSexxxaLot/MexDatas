@@ -3,10 +3,12 @@
     "title": "Melanie Caceres - 01-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/caluwfr0jdhj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/caluwfr0jdhj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/tn03usp15pd4cjcr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/tn03usp15pd4cjcr.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/caluwfr0jdhj"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/wqxihf2qvyuu"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/JKDFjmVJXgxH7"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "313",
         "title": "Malena Doll - 02-05-25",
-        "poster": "https:\/\/img.lulustream.co\/3uhydjv3ccd7.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/rovlv4rqnlshq55e.jpg"
     },
     "next_movie_data": {
         "id": "315",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/8bgsqf8n0y52.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

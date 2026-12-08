@@ -3,10 +3,12 @@
     "title": "Sofia Miller - 31-05-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/bgu7euxklthh.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/bgu7euxklthh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/nw5usa455vfj28lq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/nw5usa455vfj28lq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/bgu7euxklthh"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/i6lu0zctnsg9"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/BfwNveGmbdZxH"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "74",
         "title": "Nicole Zurich - 01-06-26",
-        "poster": "https:\/\/img.lulustream.co\/tr40b34bq7ny.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/2dq86pz7q12g2e3d.jpg"
     },
     "next_movie_data": {
         "id": "76",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/6l14xnwyr65s.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

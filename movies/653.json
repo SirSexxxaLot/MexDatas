@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - 17-05-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gbr9b5wlabat.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/gbr9b5wlabat_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/onjlh3045rznk1pq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/onjlh3045rznk1pq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/gbr9b5wlabat"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/edr3g67he46e"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/GwF5kXjyrmmol"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "652",
         "title": "Marcieli Koltermann - 20-05-24",
-        "poster": "https:\/\/img.lulustream.co\/25excdrolrs9.jpg"
+        "poster": "https:\/\/img.lulustream.co\/25excdrolrs9_x.jpg"
     },
     "next_movie_data": {
         "id": "654",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ee1jnhhta3i7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

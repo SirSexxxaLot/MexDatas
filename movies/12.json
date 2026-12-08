@@ -3,12 +3,12 @@
     "title": "Madison Morgan - 20-10-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ultgujrymxm5.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ultgujrymxm5_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/1job4dgxhtotpnw4.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/1job4dgxhtotpnw4.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/deiorsbn3gtciwa6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/deiorsbn3gtciwa6.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/jxi5lc0x1f5g"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ultgujrymxm5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8wv6x55mtrni"
         },
         {
             "name": "Bunkr Embed Server",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/pbovq4yqf4oj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

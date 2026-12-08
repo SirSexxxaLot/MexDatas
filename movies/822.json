@@ -3,10 +3,12 @@
     "title": "Carla Morelli - 11-11-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/g2vi5liz5lkb.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/g2vi5liz5lkb_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/80rz8hwwee6aps5g.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/80rz8hwwee6aps5g.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/g2vi5liz5lkb"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/nyxsnhpyuli3"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/hr1otxkqx88o.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

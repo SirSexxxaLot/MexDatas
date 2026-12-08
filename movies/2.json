@@ -3,12 +3,10 @@
     "title": "Fernanda Sw - Dione Jill - 08-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/jk01e3u0d4hm.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/jk01e3u0d4hm_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/39xxov9dro7s2szx.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/39xxov9dro7s2szx.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -30,14 +28,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/1lessi9cb0e4"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/jk01e3u0d4hm"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4525xl0tl052"
         },
         {
             "name": "Bunkr Embed Server",
@@ -53,13 +51,13 @@
     "previous_movie_data": {
         "id": "1",
         "title": "Azul Morales - 09-11-26",
-        "poster": "https:\/\/imgds.net\/snaps\/itzg6t98umuxcbzu.jpg"
+        "poster": "https:\/\/img.lulustream.co\/0dsm1qc2t7k2.jpg"
     },
     "next_movie_data": {
         "id": "3",
         "title": "Paola Rubiel - 07-11-26",
-        "poster": "https:\/\/imgds.net\/snaps\/dmv45aevl00lxqi1.jpg"
+        "poster": "https:\/\/img.lulustream.co\/wfgnlt1epy7d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

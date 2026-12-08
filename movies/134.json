@@ -3,10 +3,12 @@
     "title": "Estella Osorio - 06-03-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/xtsdkuhrdajw.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/xtsdkuhrdajw_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/hj2jfjvof4dh8pz1.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/hj2jfjvof4dh8pz1.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/xtsdkuhrdajw"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6tndip7d9jek"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/WhLKAyViKKXtw"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "133",
         "title": "Paola Rubiel - 07-03-26",
-        "poster": "https:\/\/img.lulustream.co\/2djs5hv6vhnl.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/runaf17vxqrj7sfk.jpg"
     },
     "next_movie_data": {
         "id": "135",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/oqijvkfhfjya.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

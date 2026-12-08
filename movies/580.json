@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - 04-08-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/axcrr2ktj18d.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/axcrr2ktj18d_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/35456ofavy6fe04j.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/35456ofavy6fe04j.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/axcrr2ktj18d"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/nb9skxvaq5cp"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/LCF9jmpx88wrn"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "579",
         "title": "Letzy Lizz - 05-08-24",
-        "poster": "https:\/\/img.lulustream.co\/02ra1zo7ehwt.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/3do425x2j3gctamv.jpg"
     },
     "next_movie_data": {
         "id": "581",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/hp5p1ytkl6ci.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

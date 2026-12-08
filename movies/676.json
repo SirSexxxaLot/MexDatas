@@ -3,10 +3,12 @@
     "title": "Alondra - 22-04-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/3ha906r223n0.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/3ha906r223n0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ljaflqfhov69k4gv.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ljaflqfhov69k4gv.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/3ha906r223n0"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/uz9jupfzu2m8"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/DdMW0iOBWbXGz"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "677",
         "title": "Malena Doll - 20-04-24",
-        "poster": "https:\/\/img.lulustream.co\/2ctqfkl3gf8u.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/pu5oza13mnjhjj6c.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Sofia Vega - 22-02-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ho8qrlt1iu9w.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ho8qrlt1iu9w_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pmh2o4opfx7hl0in.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pmh2o4opfx7hl0in.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ho8qrlt1iu9w"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/plg338k2ca6p"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ppe1wdtsdkqs.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

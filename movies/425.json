@@ -3,10 +3,12 @@
     "title": "Lina Henao - 06-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/u9l9p7bhycf4.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/u9l9p7bhycf4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ki5isg0oeniymws4.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ki5isg0oeniymws4.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/u9l9p7bhycf4"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yz1ar8aqge91"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/fhnEoBGO7YCbx"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "424",
         "title": "Karol Jaramillo - 07-01-25",
-        "poster": "https:\/\/img.lulustream.co\/osqcir8zgmab.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/6g0ugfqv6z0eqjpu.jpg"
     },
     "next_movie_data": {
         "id": "426",
         "title": "Isadora - 05-01-25",
-        "poster": "https:\/\/img.lulustream.co\/xq0j83fmzp48.jpg"
+        "poster": "https:\/\/img.lulustream.co\/xq0j83fmzp48_x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

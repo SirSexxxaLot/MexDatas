@@ -3,10 +3,12 @@
     "title": "La Mansion - 16-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/qinq6gijo8dj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/qinq6gijo8dj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/sb6go0ir579nup2g.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/sb6go0ir579nup2g.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/qinq6gijo8dj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/066ff7yjcm48"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/4dfvkqscy8g6.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

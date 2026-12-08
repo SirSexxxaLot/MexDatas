@@ -3,10 +3,12 @@
     "title": "Kim Marin - 05-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/d055jwt5wajr.jpg",
+    "poster": "https:\/\/img.lulustream.co\/d055jwt5wajr_x.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/d055jwt5wajr_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0jgsfnnsbr4pnuze.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0jgsfnnsbr4pnuze.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/d055jwt5wajr"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tev9o7gcnap8"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/gvw7j7jsaj59.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

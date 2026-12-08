@@ -3,10 +3,12 @@
     "title": "Haide Unique - 20-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/907c6jcu21m0.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/907c6jcu21m0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ffmydug6d6gijivh.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ffmydug6d6gijivh.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/907c6jcu21m0"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/m1170y5quv21"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/3v50iltlydqr.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

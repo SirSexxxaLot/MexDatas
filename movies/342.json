@@ -3,10 +3,12 @@
     "title": "Carolina Guerrero - Sarah Black - 31-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/35oigiwidnyh.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/35oigiwidnyh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/jtww9jk5y5w3raa8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/jtww9jk5y5w3raa8.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/35oigiwidnyh"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gwcxff2secvv"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/bZ3mRVKA5oL8X"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/6wtengxkujei.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

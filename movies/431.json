@@ -3,10 +3,12 @@
     "title": "Gali Diva - Marcieli Koltermann - 01-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/onnvis0208r5.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/onnvis0208r5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9ikr18e6drnbb6q8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9ikr18e6drnbb6q8.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/onnvis0208r5"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/a6y8evqfcob8"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/rfRWkUnPoz9Is"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/wuz6rpwewsch.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

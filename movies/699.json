@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - 28-03-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/td9c06g9h40d.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/td9c06g9h40d_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/44u8kx5oenb1wmqw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/44u8kx5oenb1wmqw.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/td9c06g9h40d"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/hqp20vpqvn27"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/24rUNboCHmGBI"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "698",
         "title": "Nicole Garcia - 30-03-24",
-        "poster": "https:\/\/img.lulustream.co\/2hzzc09a9gt9.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/bv75rc7u1n6pxuue.jpg"
     },
     "next_movie_data": {
         "id": "700",
         "title": "Patricia Acevedo - 29-03-24",
-        "poster": "https:\/\/img.lulustream.co\/m36ppenfojcd.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/tq7yukmqgphps4c4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Gali Diva - 05-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/n06mbmwvwdw7.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/n06mbmwvwdw7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/4n0nsr1tvh2ckbeg.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/4n0nsr1tvh2ckbeg.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/n06mbmwvwdw7"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dlfr68d3p2mw"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/MHwrXaarRSFUw"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "286",
         "title": "Carolina Guerrero - 04-06-25",
-        "poster": "https:\/\/img.lulustream.co\/nfiz4v0pl4zn.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/8zr6qxirfsux7v3d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

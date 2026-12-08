@@ -3,10 +3,12 @@
     "title": "Lula Stocch - 08-06-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/18hijnf2181o.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/18hijnf2181o_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6hr4u6qgqsp173mf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6hr4u6qgqsp173mf.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/18hijnf2181o"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ubcl4ih79siq"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/xogof1b2s6tm.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

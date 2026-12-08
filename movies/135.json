@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - Sara Blonde - 05-03-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/oqijvkfhfjya.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/oqijvkfhfjya_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/hu177msqwe3qb0e2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/hu177msqwe3qb0e2.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/oqijvkfhfjya"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3gy5vkf0vbu0"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/8VTyGRvSyIZbc"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/kn7q589r1tqc.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Carolina Guerrero - 13-04-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/jnhbewyxoxrg.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/jnhbewyxoxrg_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/axn7rvbgs0taeiy0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/axn7rvbgs0taeiy0.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/jnhbewyxoxrg"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/uq32ehnc0n05"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/B0hpJ78H7FPSm"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "115",
         "title": "Camila Henao - 12-04-26",
-        "poster": "https:\/\/img.lulustream.co\/repj6kxz6bra.jpg"
+        "poster": "https:\/\/img.lulustream.co\/repj6kxz6bra_x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

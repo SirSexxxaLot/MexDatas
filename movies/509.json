@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - Analia Lipha - Gali Diva - 14-10-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/c45ddwbiwpzk.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/c45ddwbiwpzk_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/uwjh2v13fge3qhck.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/uwjh2v13fge3qhck.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/c45ddwbiwpzk.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/c45ddwbiwpzk_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -39,6 +41,11 @@
             "url": "https:\/\/lulustream.com\/e\/c45ddwbiwpzk"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ttgcndg8so84"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/qzPQyHdUSVXMq"
@@ -60,5 +67,5 @@
         "poster": "https:\/\/img.lulustream.co\/vro99rygjt8f.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

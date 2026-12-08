@@ -3,10 +3,12 @@
     "title": "Salome Gil - 05-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/cx3mgtchflsj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/cx3mgtchflsj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3ccm2um40fovgijz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3ccm2um40fovgijz.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/cx3mgtchflsj"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4liavyj7jsgd"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/Y290cS9mhmCYN"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "426",
         "title": "Isadora - 05-01-25",
-        "poster": "https:\/\/img.lulustream.co\/xq0j83fmzp48.jpg"
+        "poster": "https:\/\/img.lulustream.co\/xq0j83fmzp48_x.jpg"
     },
     "next_movie_data": {
         "id": "428",
         "title": "Angie Miller - Gatita Veve - 03-01-25",
-        "poster": "https:\/\/img.lulustream.co\/cnbhpd038tlu.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/nyowm1zrlm1drfm9.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

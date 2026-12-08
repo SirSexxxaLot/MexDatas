@@ -3,10 +3,12 @@
     "title": "Valeria Lopez - 07-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/hjrvthp40fzh.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/hjrvthp40fzh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/vn6bmb0nxkwizq6x.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/vn6bmb0nxkwizq6x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/hjrvthp40fzh"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/geudlc6voh0t"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/iO2BiFxcqFOIG"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "308",
         "title": "Silvia Santez - 08-05-25",
-        "poster": "https:\/\/img.lulustream.co\/oodqiucoaozc.jpg"
+        "poster": "https:\/\/img.lulustream.co\/oodqiucoaozc_x.jpg"
     },
     "next_movie_data": {
         "id": "310",
         "title": "Kari Cachonda - 06-05-25",
-        "poster": "https:\/\/img.lulustream.co\/pqwtn2b42lvr.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/c9wcof543zwdeqpd.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

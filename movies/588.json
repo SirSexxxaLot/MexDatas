@@ -3,10 +3,12 @@
     "title": "Gatita Veve - Malena Doll - 27-07-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/d75bw51mnt2m.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/d75bw51mnt2m_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/r7vealrvbuoqu9yf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/r7vealrvbuoqu9yf.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/d75bw51mnt2m"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/aqm28t6lcm2g"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/Pwavzx7OCUBlh"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/p87xyt8ov3ot.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

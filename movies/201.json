@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - Nicole Zurich - Mica Spengler - 03-10-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/5lb15i03e4ff.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/5lb15i03e4ff_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/o82jn8ah3e7hgsba.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/o82jn8ah3e7hgsba.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -39,6 +41,11 @@
             "url": "https:\/\/lulustream.com\/e\/5lb15i03e4ff"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/lw1rr724kh8o"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/B35WdouPg5Dju"
@@ -60,5 +67,5 @@
         "poster": "https:\/\/img.lulustream.co\/hbilufkkclrz.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

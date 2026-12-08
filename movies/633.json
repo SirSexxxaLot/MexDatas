@@ -3,10 +3,12 @@
     "title": "Patricia Acevedo - 10-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7vaa4clf1qms.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7vaa4clf1qms_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/iv7ytkkisvo838i2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/iv7ytkkisvo838i2.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/7vaa4clf1qms"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/jqwjoo0v5th3"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/n84gvj577b3l.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

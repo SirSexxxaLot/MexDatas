@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - 05-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/3oa9q3iv1lky.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/3oa9q3iv1lky_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/62be5iwjw2fs12wq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/62be5iwjw2fs12wq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/3oa9q3iv1lky"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/klc1egz5p054"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/7u3w1zgwm79i.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

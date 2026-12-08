@@ -3,10 +3,12 @@
     "title": "Gali Diva - 08-10-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/qeyz2gyy4b4l.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/qeyz2gyy4b4l_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/jbrxbp5tld9a0hda.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/jbrxbp5tld9a0hda.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/qeyz2gyy4b4l"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/1zmm0e27hm8f"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/34yP0CQYTfXML"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "777",
         "title": "Mia Sanz - 19-09-23",
-        "poster": "https:\/\/img.lulustream.co\/62o94o0llpw0.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/d4l33d46inqyojra.jpg"
     },
     "next_movie_data": {
         "id": "779",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/bi4z93muiv5o.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

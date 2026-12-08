@@ -3,10 +3,12 @@
     "title": "Camila Henao - 07-08-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/mv1ryfr7jen8.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/mv1ryfr7jen8_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3ys9rou8xhr2ktml.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3ys9rou8xhr2ktml.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/mv1ryfr7jen8"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/i87twlbfiief"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/mmng3q555go9.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

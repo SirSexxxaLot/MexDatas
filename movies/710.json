@@ -3,10 +3,12 @@
     "title": "Fernanda Sw - Kourtney Love - 18-03-24 4k",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/xi0tdswa9ios.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/xi0tdswa9ios_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/u1snf9ak5p05maas.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/u1snf9ak5p05maas.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/xi0tdswa9ios"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tsg1dgi7y306"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/m7tYB8dxhrlJk"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/rzrnzqxl6w8a.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

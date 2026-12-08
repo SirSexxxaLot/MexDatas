@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - 25-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/0xlic2lc0aqj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/0xlic2lc0aqj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kk8hk7wtdpgw9er1.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kk8hk7wtdpgw9er1.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/0xlic2lc0aqj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/b0tqy6ma2yk7"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/wq1g99qsip5u.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

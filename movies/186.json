@@ -3,10 +3,12 @@
     "title": "Sofi Lara - 21-10-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/k5fp2f36gaqi.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/k5fp2f36gaqi_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/31hsdmmnfsm29nbb.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/31hsdmmnfsm29nbb.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/k5fp2f36gaqi"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8b31dgnmfla0"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/l4v5969svca3F"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "187",
         "title": "Sarah Black - 20-10-25",
-        "poster": "https:\/\/img.lulustream.co\/3p8ap7ws040r.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/4ex5yrrgop4y2kd4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

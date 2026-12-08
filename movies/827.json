@@ -3,10 +3,12 @@
     "title": "Letzy Lizz - 03-11-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/98j5slgh80yc.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/98j5slgh80yc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/u49c33yphzhlq1bj.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/u49c33yphzhlq1bj.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/98j5slgh80yc"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4c2cwkugmb0g"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/cjg1M516wCGc9"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "828",
         "title": "Kari Cachonda - 02-11-23",
-        "poster": "https:\/\/img.lulustream.co\/lhaf21pjyhjr.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/s89y847c6stfa4jm.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Gali Diva - Sol Raven - 25-03-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/fesjtius42ar.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/fesjtius42ar_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/w9ql0fr5le51n5w2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/w9ql0fr5le51n5w2.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/fesjtius42ar"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gaj9jix19izh"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/CtxA8jWZmTc7F"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/6mz0mvilpn2k.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

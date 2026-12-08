@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - 23-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/q2fitnhevis5.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/q2fitnhevis5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/cgmv4kw5o96xkxmc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/cgmv4kw5o96xkxmc.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/q2fitnhevis5"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/31uo0yf5d7r8"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/MqUSzg1aiSyD9"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "207",
         "title": "Devil Khloee - 24-09-25",
-        "poster": "https:\/\/img.lulustream.co\/1mes6n3619jq.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/xassu5gfrvelp3q6.jpg"
     },
     "next_movie_data": {
         "id": "209",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/514dbt0nqqq1.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

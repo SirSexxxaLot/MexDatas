@@ -3,10 +3,12 @@
     "title": "Carolina Guerrero - 14-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/vrv363j8l1oe.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/vrv363j8l1oe_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/gsel2hsf7kgcjj6f.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/gsel2hsf7kgcjj6f.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/vrv363j8l1oe"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/jm15ir91gz6w"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/h2P5YSbwVWxp8"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "302",
         "title": "Ashley Sanz - 16-05-25",
-        "poster": "https:\/\/img.lulustream.co\/gwkjsx0evk9n.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/vsws1829apczngns.jpg"
     },
     "next_movie_data": {
         "id": "304",
         "title": "Daniela Andrea - 13-05-25",
-        "poster": "https:\/\/img.lulustream.co\/8zlpo6kteowv.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/x75q56u0dm0ayg7h.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

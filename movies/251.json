@@ -3,10 +3,12 @@
     "title": "Danna Vallejo - 15-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/6l02ikbou8jf.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/6l02ikbou8jf_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/i843l9d1ebzndtf8.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/i843l9d1ebzndtf8.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/6l02ikbou8jf.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/6l02ikbou8jf_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/6l02ikbou8jf"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bqqx6j4q03cy"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/tta3z7ghfjzt.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

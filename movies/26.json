@@ -3,10 +3,12 @@
     "title": "Amanda Mayahuel - 02-09-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/i91mukzeluzy.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/i91mukzeluzy_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pt6ta8lwnxxyp67t.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pt6ta8lwnxxyp67t.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/i91mukzeluzy"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/we5xrgtvw4u8"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/842bvlnyixyu.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Lina Henao - 16-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ysco17s1t4ba.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ysco17s1t4ba_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/e0ed8y6clhuqeagq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/e0ed8y6clhuqeagq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ysco17s1t4ba"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3ssqugrw9b51"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/vcf391oqhnci.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

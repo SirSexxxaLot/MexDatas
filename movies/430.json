@@ -3,10 +3,12 @@
     "title": "Silvia Santez - 31-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/w8zaqprjsuio.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/w8zaqprjsuio_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0sgochaqlm9d2usi.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0sgochaqlm9d2usi.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/w8zaqprjsuio"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/04g45wuna7fi"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/onnvis0208r5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

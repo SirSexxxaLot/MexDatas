@@ -3,10 +3,12 @@
     "title": "Anai Loves - 29-11-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/vaor8qpf05a3.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/vaor8qpf05a3_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/lln3xsdy7fgw9bkj.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/lln3xsdy7fgw9bkj.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/vaor8qpf05a3"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/u9z7aofyva98"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ki381i5fyed5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

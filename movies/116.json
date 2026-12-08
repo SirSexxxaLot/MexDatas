@@ -3,10 +3,12 @@
     "title": "Vanessa Teen - 11-04-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gcvw20ht6xl5.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/gcvw20ht6xl5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/erqyxvm4tidsd554.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/erqyxvm4tidsd554.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/gcvw20ht6xl5"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/olfdc62fz0pn"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/GP3fg1B8hn6EA"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "115",
         "title": "Camila Henao - 12-04-26",
-        "poster": "https:\/\/img.lulustream.co\/repj6kxz6bra.jpg"
+        "poster": "https:\/\/img.lulustream.co\/repj6kxz6bra_x.jpg"
     },
     "next_movie_data": {
         "id": "117",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/8kc25rl1bj0d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

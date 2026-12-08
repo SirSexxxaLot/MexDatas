@@ -3,10 +3,12 @@
     "title": "Danna Vallejo - 09-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/x5lj3e9gegd9.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/x5lj3e9gegd9_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/1kdsrn7oa7wzty0n.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/1kdsrn7oa7wzty0n.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/x5lj3e9gegd9.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/x5lj3e9gegd9_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/x5lj3e9gegd9"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/s4if2ly8oebt"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/oIKujQBN84mQV"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "306",
         "title": "Claudia De La Vega - Sandra Paola - 10-05-25",
-        "poster": "https:\/\/img.lulustream.co\/c8spmqldw266.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/ujysef1mcw66p0ke.jpg"
     },
     "next_movie_data": {
         "id": "308",
         "title": "Silvia Santez - 08-05-25",
-        "poster": "https:\/\/img.lulustream.co\/oodqiucoaozc.jpg"
+        "poster": "https:\/\/img.lulustream.co\/oodqiucoaozc_x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

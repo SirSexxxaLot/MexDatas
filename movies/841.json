@@ -3,10 +3,12 @@
     "title": "Paola Rubiel - 01-12-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/v7vm8mh0zfsf.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/v7vm8mh0zfsf_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fiu5vt70mlb4ch45.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fiu5vt70mlb4ch45.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/v7vm8mh0zfsf"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/nyu4uf4i4715"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/17k2a3pad62o.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

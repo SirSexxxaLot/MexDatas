@@ -3,10 +3,12 @@
     "title": "Camila Costa - 26-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/fyhna5oiwwqa.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/fyhna5oiwwqa_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2oxw0pklmhwg2bbq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2oxw0pklmhwg2bbq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/fyhna5oiwwqa"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/spfaiqbobjso"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/R7XrHSKrv5LiU"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "618",
         "title": "Letzy Lizz - 27-06-24",
-        "poster": "https:\/\/img.lulustream.co\/ubc6gp1ktikk.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/0w4w0m5pxpsfpoqp.jpg"
     },
     "next_movie_data": {
         "id": "620",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/6scze8hlo2d7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Michelle Dom - 30-07-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/dg8w3jnhifx4.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/dg8w3jnhifx4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/m577s1z8hd1f4rxi.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/m577s1z8hd1f4rxi.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/dg8w3jnhifx4"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/s1tcisbmqss0"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/1z79E2b9QCMpq"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "40",
         "title": "Kari Cachonda - 29-07-26",
-        "poster": "https:\/\/img.lulustream.co\/s2z6xo8vmims.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/8wgfzpcz88mtdt1h.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

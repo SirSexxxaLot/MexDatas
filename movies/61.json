@@ -3,10 +3,12 @@
     "title": "Ashley Sanz - 22-06-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/r44d8ax5193s.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/r44d8ax5193s_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pmjzmib7vgmrk0fh.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pmjzmib7vgmrk0fh.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -17,7 +19,7 @@
             "id": "36",
             "name": "Ashley Sanz",
             "actor_image": "",
-            "movie_count": 7
+            "movie_count": 6
         }
     ],
     "sources": [
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/r44d8ax5193s"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/nqsg0yle3qfl"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/9e9kt5e7nhe5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

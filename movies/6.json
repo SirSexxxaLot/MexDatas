@@ -3,12 +3,12 @@
     "title": "Keila Bassi - 01-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/imgds.net\/snaps\/y2det4vobju3q1lq.jpg",
-    "backdrop": "https:\/\/imgds.net\/splash\/y2det4vobju3q1lq.jpg",
-    "poster_2": "https:\/\/img.lulustream.co\/ykx1papl9xl3.jpg",
-    "backdrop_2": "https:\/\/img.lulustream.co\/ykx1papl9xl3_x.jpg",
+    "poster": "https:\/\/img.lulustream.co\/ykx1papl9xl3.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ykx1papl9xl3_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0lqt17i03iz9fhig.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0lqt17i03iz9fhig.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/mh21zsqjiu31"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ykx1papl9xl3"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6x42wdhtnrsm"
         },
         {
             "name": "Bunkr Embed Server",
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "5",
         "title": "Nicole Zurich - 02-11-26",
-        "poster": "https:\/\/imgds.net\/snaps\/6hzg9d3deob4du2q.jpg"
+        "poster": "https:\/\/img.lulustream.co\/g2iqfxry5evq.jpg"
     },
     "next_movie_data": {
         "id": "7",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/f87akwbs02ly.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

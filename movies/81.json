@@ -3,10 +3,12 @@
     "title": "Lia Tovar - 15-05-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/nm29u2pp98dd.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/nm29u2pp98dd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pkz713shkk9r2sbg.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pkz713shkk9r2sbg.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/nm29u2pp98dd"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/g5y21qv30ftj"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/h4mOXg1VziRDq"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "82",
         "title": "Anai Loves - 09-05-26",
-        "poster": "https:\/\/img.lulustream.co\/b8ol0j5l6dcu.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/96hc7bwe4ygv2tfn.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

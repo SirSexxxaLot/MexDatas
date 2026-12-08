@@ -3,10 +3,12 @@
     "title": "Emily Thorne - 16-10-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ajlbtb5cfgpj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ajlbtb5cfgpj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/cl0azbbaubrsr7wh.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/cl0azbbaubrsr7wh.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/ajlbtb5cfgpj"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/h5a77ev50c07"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/35Jb5XovVuW4w"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "799",
         "title": "Helena Danae - 02-10-23",
-        "poster": "https:\/\/img.lulustream.co\/hzi3hslkxao5.jpg"
+        "poster": "https:\/\/imgds.net\/splash\/rx9zupirb3xw9z62.jpg"
     },
     "next_movie_data": {
         "id": "801",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/hf1exs4wq4kv.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

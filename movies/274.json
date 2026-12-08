@@ -3,10 +3,12 @@
     "title": "Sandra Paola - 18-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/k3l99fw6zs8q.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/k3l99fw6zs8q_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/cyokewmpvag3bdcn.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/cyokewmpvag3bdcn.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/k3l99fw6zs8q"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/pnts6yqj9w78"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/n0989jgltzsa.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

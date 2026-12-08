@@ -3,10 +3,12 @@
     "title": "Helena Danae - 02-10-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/hzi3hslkxao5.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/hzi3hslkxao5_x.jpg",
+    "poster": "https:\/\/imgds.net\/splash\/rx9zupirb3xw9z62.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/rx9zupirb3xw9z62.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/hzi3hslkxao5.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/hzi3hslkxao5_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/hzi3hslkxao5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/sykmphhaf3b0"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ajlbtb5cfgpj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Mica Spengler - Nicole Zurich - 17-11-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/m7h0jmryr90k.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/m7h0jmryr90k_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/jjnwc2u17ns2b5pq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/jjnwc2u17ns2b5pq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/m7h0jmryr90k"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ugi982td0xfm"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/GDbJkwR39jpEG"
@@ -51,8 +58,8 @@
     "next_movie_data": {
         "id": "163",
         "title": "Gali Diva - 16-11-25",
-        "poster": "https:\/\/img.lulustream.co\/ve1p62nu0s3v.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/9qeiy8x9e13ap2wn.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

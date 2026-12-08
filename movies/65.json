@@ -3,10 +3,12 @@
     "title": "Barbielu - 14-06-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/n0pum6kmmysw.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/n0pum6kmmysw_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zwkjuej5u5tneek6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zwkjuej5u5tneek6.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/n0pum6kmmysw"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/1opwfg5yjzds"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/bpjtlk5ay7vs.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

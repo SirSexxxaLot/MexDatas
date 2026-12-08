@@ -3,12 +3,12 @@
     "title": "Nicole Zurich - 02-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/imgds.net\/snaps\/6hzg9d3deob4du2q.jpg",
-    "backdrop": "https:\/\/imgds.net\/splash\/6hzg9d3deob4du2q.jpg",
-    "poster_2": "https:\/\/img.lulustream.co\/g2iqfxry5evq.jpg",
-    "backdrop_2": "https:\/\/img.lulustream.co\/g2iqfxry5evq_x.jpg",
+    "poster": "https:\/\/img.lulustream.co\/g2iqfxry5evq.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/g2iqfxry5evq_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/oln22wdtqsasln12.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/oln22wdtqsasln12.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/xkugsb6grjia"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/g2iqfxry5evq"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dgfwhrq34eiy"
         },
         {
             "name": "Bunkr Embed Server",
@@ -47,13 +47,13 @@
     "previous_movie_data": {
         "id": "4",
         "title": "Andrea Castro - Carolinne Cossey - 03-11-26",
-        "poster": "https:\/\/imgds.net\/snaps\/ou0yep9b7988wpx7.jpg"
+        "poster": "https:\/\/img.lulustream.co\/whg0rd8vq7f6.jpg"
     },
     "next_movie_data": {
         "id": "6",
         "title": "Keila Bassi - 01-11-26",
-        "poster": "https:\/\/imgds.net\/snaps\/y2det4vobju3q1lq.jpg"
+        "poster": "https:\/\/img.lulustream.co\/ykx1papl9xl3.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

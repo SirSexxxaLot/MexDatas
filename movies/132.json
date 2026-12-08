@@ -3,10 +3,12 @@
     "title": "Salome Gil - 12-03-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/6uvsk6mlk1dj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/6uvsk6mlk1dj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2wapts84owwniy0y.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2wapts84owwniy0y.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/6uvsk6mlk1dj"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/szdq944wshfe"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/iMyDBOgtyGUEA"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "133",
         "title": "Paola Rubiel - 07-03-26",
-        "poster": "https:\/\/img.lulustream.co\/2djs5hv6vhnl.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/runaf17vxqrj7sfk.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

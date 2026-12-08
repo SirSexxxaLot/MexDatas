@@ -3,10 +3,12 @@
     "title": "Sofi Lara - 25-10-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gk7gjyqh8ehk.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/gk7gjyqh8ehk_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/wplm5mz9oo1z8ukz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/wplm5mz9oo1z8ukz.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/gk7gjyqh8ehk"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/fntfq0roeomh"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/zqis2m75tzfw.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

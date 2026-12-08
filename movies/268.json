@@ -3,10 +3,12 @@
     "title": "Anai Loves - Gali Diva - 25-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/efum3hvh2i2i.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/efum3hvh2i2i_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/81nguvcamgn2d6h9.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/81nguvcamgn2d6h9.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/efum3hvh2i2i"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ge2z1q7vhafy"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/WqpmUAJ2mDYck"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/fgvs4g34phd0.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

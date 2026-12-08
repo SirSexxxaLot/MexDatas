@@ -3,10 +3,12 @@
     "title": "Silvia Santez - 08-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/oodqiucoaozc.jpg",
+    "poster": "https:\/\/img.lulustream.co\/oodqiucoaozc_x.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/oodqiucoaozc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9zh29t874xjtbmvn.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9zh29t874xjtbmvn.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/oodqiucoaozc"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/a29xjokan1t7"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/f6VJqwWQBZ0s9"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "307",
         "title": "Danna Vallejo - 09-05-25",
-        "poster": "https:\/\/img.lulustream.co\/x5lj3e9gegd9.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/1kdsrn7oa7wzty0n.jpg"
     },
     "next_movie_data": {
         "id": "309",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/hjrvthp40fzh.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

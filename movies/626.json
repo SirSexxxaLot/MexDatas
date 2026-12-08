@@ -3,10 +3,12 @@
     "title": "Silvia Santez - 19-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/4svfkx1vjvyf.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/4svfkx1vjvyf_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/4a4bdq313rfd668s.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/4a4bdq313rfd668s.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/4svfkx1vjvyf"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/0c4t3bl5kq8h"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/lCItxFyQ9Qfr7"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "625",
         "title": "Marcieli Koltermann - 21-06-24",
-        "poster": "https:\/\/img.lulustream.co\/5s76eb5ft11w.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/d8yjda59644apvn4.jpg"
     },
     "next_movie_data": {
         "id": "627",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/hxiaai21g1u9.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

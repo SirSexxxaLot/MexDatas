@@ -3,10 +3,12 @@
     "title": "Angie Miller - Gatita Veve - Nicole Zurich - 05-10-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/eubggxvzqj7d.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/eubggxvzqj7d_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/mxx72guis2gu3yo0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/mxx72guis2gu3yo0.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -39,6 +41,11 @@
             "url": "https:\/\/lulustream.com\/e\/eubggxvzqj7d"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gybhfix227q6"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/JBhpt89U1poXC"
@@ -60,5 +67,5 @@
         "poster": "https:\/\/img.lulustream.co\/2p4ca0mv1ob8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - Loree Sexlove - 02-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/vhwpn8rbn2gv.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/vhwpn8rbn2gv_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/a9tdmuxoxy1dkwtt.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/a9tdmuxoxy1dkwtt.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/vhwpn8rbn2gv"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/aeewsetrs9ln"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/eXJ5KCOjRb6Qt"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/gbv9oobyqeod.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

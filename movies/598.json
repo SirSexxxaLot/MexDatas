@@ -3,10 +3,12 @@
     "title": "Sarah Black - 17-07-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/57tspxix1w7b.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/57tspxix1w7b_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2mjw60h4s1nwf99q.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2mjw60h4s1nwf99q.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/57tspxix1w7b"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/de7okfwerltl"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/sXzniPOBPfXfQ"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "597",
         "title": "Camila Costa - 18-07-24",
-        "poster": "https:\/\/img.lulustream.co\/4hdmnb61zxo0.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/l30kvnal93w6sovk.jpg"
     },
     "next_movie_data": {
         "id": "599",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/yy5977s1m8k0.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

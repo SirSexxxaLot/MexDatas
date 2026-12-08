@@ -3,10 +3,12 @@
     "title": "Gali Diva - 11-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/xj3uagrtnoew.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/xj3uagrtnoew_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fysaacxoyq4gaohl.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fysaacxoyq4gaohl.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/xj3uagrtnoew"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/llql0cvcgfdf"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/t64u5zPT6Nxq5"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "421",
         "title": "Yorgelis Carrillo - 10-01-25",
-        "poster": "https:\/\/img.lulustream.co\/fq4tpu4cej3m.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/lpoh5w798rcs25s7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

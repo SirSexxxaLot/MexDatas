@@ -3,10 +3,12 @@
     "title": "Hilary Rhodes - 22-10-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\r\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/371psibjsrst.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/371psibjsrst_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pplziku2eesa7wye.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pplziku2eesa7wye.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -22,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/9ozzqlheq7vf"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/371psibjsrst"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/2eqb1cqe4xlo"
         },
         {
             "name": "Bunkr Embed Server",
@@ -45,7 +47,7 @@
     "previous_movie_data": {
         "id": "9",
         "title": "Estella Osorio - 27-10-26",
-        "poster": "https:\/\/imgds.net\/snaps\/06g24154w2n0c2qb.jpg"
+        "poster": "https:\/\/img.lulustream.co\/xizrcr3lih86.jpg"
     },
     "next_movie_data": {
         "id": "11",
@@ -53,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/f9nd7teb44of.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

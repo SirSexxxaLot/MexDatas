@@ -3,10 +3,12 @@
     "title": "Sharon Piel - Sandra Paola - 22-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/514dbt0nqqq1.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/514dbt0nqqq1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/bxkyc5039lahdaeb.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/bxkyc5039lahdaeb.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/514dbt0nqqq1"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6tc4btexgivi"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/Xy2Qvs3pyR5g0"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/1y7oghkulsft.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

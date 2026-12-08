@@ -3,10 +3,12 @@
     "title": "Sarah Black - 05-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/pbzvix5z7ugn.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/pbzvix5z7ugn_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/89ryiixt72h0uefc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/89ryiixt72h0uefc.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/pbzvix5z7ugn"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d3k523ulvov0"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/df2tjjv1ewwe.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

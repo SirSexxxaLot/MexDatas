@@ -3,12 +3,12 @@
     "title": "Luna Solari - 31-10-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/f87akwbs02ly.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/f87akwbs02ly_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/2oxlxbur40epk25q.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/2oxlxbur40epk25q.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/15l8uc66xt7l3ya8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/15l8uc66xt7l3ya8.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/d40ch45kcuuz"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/f87akwbs02ly"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/zia839gs1guo"
         },
         {
             "name": "Bunkr Embed Server",
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "6",
         "title": "Keila Bassi - 01-11-26",
-        "poster": "https:\/\/imgds.net\/snaps\/y2det4vobju3q1lq.jpg"
+        "poster": "https:\/\/img.lulustream.co\/ykx1papl9xl3.jpg"
     },
     "next_movie_data": {
         "id": "8",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/z9lba6yeimpl.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

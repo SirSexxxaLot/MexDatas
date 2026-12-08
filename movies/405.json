@@ -3,10 +3,12 @@
     "title": "Ashley Sanz - 26-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ebmd12u7oa1c.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ebmd12u7oa1c_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/xhy3lip3ee586jiv.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/xhy3lip3ee586jiv.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -17,7 +19,7 @@
             "id": "36",
             "name": "Ashley Sanz",
             "actor_image": "",
-            "movie_count": 7
+            "movie_count": 6
         }
     ],
     "sources": [
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ebmd12u7oa1c"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yb9tl3so0xe5"
         },
         {
             "name": "Bunkr Embed Server",
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "404",
         "title": "Gali Diva - 28-01-25",
-        "poster": "https:\/\/img.lulustream.co\/ui7zt69mvox7.jpg"
+        "poster": "https:\/\/img.lulustream.co\/ui7zt69mvox7_x.jpg"
     },
     "next_movie_data": {
         "id": "406",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/hhldsf5vt29j.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

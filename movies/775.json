@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - Malena Doll - 05-10-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/jmla4vpo1ixl.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/jmla4vpo1ixl_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/urlzr8r7wbh3gbky.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/urlzr8r7wbh3gbky.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/jmla4vpo1ixl"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/co0ypmbxnrvw"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/0fLFOE3lXcooD"
@@ -51,8 +58,8 @@
     "next_movie_data": {
         "id": "776",
         "title": "Letzy Lizz - 31-08-23",
-        "poster": "https:\/\/img.lulustream.co\/w810nukceyy6.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/10c357gl60qoc6mr.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

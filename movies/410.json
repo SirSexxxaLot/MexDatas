@@ -3,10 +3,12 @@
     "title": "Kim Marin - 21-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/523okqlda8wq.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/523okqlda8wq_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3ksk6ec8rwojjm1l.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3ksk6ec8rwojjm1l.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/523okqlda8wq"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/pn2mapw9oj0x"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/oTPfrd1NkOMVH"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "409",
         "title": "Lina Henao - 23-01-25",
-        "poster": "https:\/\/img.lulustream.co\/oieynzg2woo8.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/9unv3qilq9kowppx.jpg"
     },
     "next_movie_data": {
         "id": "411",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/kfbrzvp5dovq.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

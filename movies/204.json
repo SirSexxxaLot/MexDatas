@@ -3,10 +3,12 @@
     "title": "Bequii Alvarado - 28-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/f6d4m8r8ldbo.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/f6d4m8r8ldbo_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zn78tvotv7wv3sx3.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zn78tvotv7wv3sx3.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/f6d4m8r8ldbo"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/v84wqtfq12b6"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/7vlztf2vp8nm.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

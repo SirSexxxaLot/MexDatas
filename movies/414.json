@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - Gatita Veve - 17-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7u6d409sh7q0.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7u6d409sh7q0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/oy2u74a3zlu9e2ur.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/oy2u74a3zlu9e2ur.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/7u6d409sh7q0"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ilf3dduympt6"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/WQzpjMBdxts8b"
@@ -46,7 +53,7 @@
     "previous_movie_data": {
         "id": "413",
         "title": "Camila Costa - 18-01-25",
-        "poster": "https:\/\/img.lulustream.co\/ody7du9di1v9.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/jiwxafpt1jggyvid.jpg"
     },
     "next_movie_data": {
         "id": "415",
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/fqffivop2jws.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

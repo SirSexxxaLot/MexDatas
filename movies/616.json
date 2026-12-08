@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - 29-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/2kl24nensa7m.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/2kl24nensa7m_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6bk7xk5fdzewh2vs.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6bk7xk5fdzewh2vs.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/2kl24nensa7m"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/80tolk89hgft"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/TQHCNrfALaejM"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "617",
         "title": "Devil Khloe - 28-06-24",
-        "poster": "https:\/\/img.lulustream.co\/htlst3ry50fw.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/4l3du7udtke7b3rp.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Angie Miller - 06-08-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/sza34z70psn9.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/sza34z70psn9_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/w6uvcct16s5p6uzl.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/w6uvcct16s5p6uzl.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/sza34z70psn9"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/02xkzlqzg7bx"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/uF4ABHZpFlLDE"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "579",
         "title": "Letzy Lizz - 05-08-24",
-        "poster": "https:\/\/img.lulustream.co\/02ra1zo7ehwt.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/3do425x2j3gctamv.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

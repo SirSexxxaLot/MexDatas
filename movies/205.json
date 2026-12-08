@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - Mica Spengler - Lia Tovar - 26-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7vlztf2vp8nm.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7vlztf2vp8nm_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/f5e1clhx82j0iyhq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/f5e1clhx82j0iyhq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -39,6 +41,11 @@
             "url": "https:\/\/lulustream.com\/e\/7vlztf2vp8nm"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ebfq84nf47yo"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/xIRlZy1PkYJnG"
@@ -60,5 +67,5 @@
         "poster": "https:\/\/img.lulustream.co\/z179f85tuirr.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

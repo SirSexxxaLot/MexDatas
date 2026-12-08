@@ -3,10 +3,12 @@
     "title": "Gatita Veve - Nicole Zurich - 31-08-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/103znipqk2x5.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/103znipqk2x5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/nr8zzon3f8kar51a.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/nr8zzon3f8kar51a.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/103znipqk2x5"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/fn3m42wpfdio"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/8ubTYuerTPSi6"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/ccn2gi3l8xy7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

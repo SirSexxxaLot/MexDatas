@@ -3,10 +3,12 @@
     "title": "Alondra - Karol Jaramillo - 10-03-24 4k",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/c4jotcy1m36f.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/c4jotcy1m36f_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0r1rcpavmj8ejl47.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0r1rcpavmj8ejl47.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/c4jotcy1m36f"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/wa7v9kc9ac07"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/EzNTLCC7NovPw"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/2776n8bdr8u7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Daniela Andrea - Lina Henao - 11-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/1ar45ruj8apt.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/1ar45ruj8apt_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ao27ec24g2z7j56b.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ao27ec24g2z7j56b.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/1ar45ruj8apt"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/oue000932pts"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/b8MKiTygbLZXn"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/n4rv0zcu1kk5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

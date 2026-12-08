@@ -3,10 +3,12 @@
     "title": "Claudia De La Vega - Sandra Paola - 10-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/c8spmqldw266.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/c8spmqldw266_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/ujysef1mcw66p0ke.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/ujysef1mcw66p0ke.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/c8spmqldw266.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/c8spmqldw266_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/c8spmqldw266"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/c9mxdejztzyh"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/bTuO3GcR6ClM1"
@@ -46,13 +53,13 @@
     "previous_movie_data": {
         "id": "305",
         "title": "Daniela Gomez - 11-05-25",
-        "poster": "https:\/\/img.lulustream.co\/5siozp1ncj8t.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/xx5i8nxc2vszn6yz.jpg"
     },
     "next_movie_data": {
         "id": "307",
         "title": "Danna Vallejo - 09-05-25",
-        "poster": "https:\/\/img.lulustream.co\/x5lj3e9gegd9.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/1kdsrn7oa7wzty0n.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

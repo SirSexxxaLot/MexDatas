@@ -3,10 +3,12 @@
     "title": "Estella Osorio - 20-02-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/cqak90ztvkbm.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/cqak90ztvkbm_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3h5mqhq0braoys7b.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3h5mqhq0braoys7b.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/cqak90ztvkbm"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/lg10jwh46v48"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/L9RFRKbnyDfLC"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "141",
         "title": "Gaby Veracruz - 24-02-26",
-        "poster": "https:\/\/img.lulustream.co\/cfgjb124avq1.jpg"
+        "poster": "https:\/\/img.lulustream.co\/cfgjb124avq1_x.jpg"
     },
     "next_movie_data": {
         "id": "143",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/t1w0h22s5gr6.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

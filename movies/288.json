@@ -3,10 +3,12 @@
     "title": "Kari Cachonda - 01-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/bmq83pj1oudk.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/bmq83pj1oudk_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1uavz442dorwpsnv.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1uavz442dorwpsnv.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/bmq83pj1oudk"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mgylju51evim"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/WcYLSuUscpjZD"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "287",
         "title": "Danna Vallejo - 03-06-25",
-        "poster": "https:\/\/img.lulustream.co\/p5t2zwa0w655.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/qruxzh64ann4jqun.jpg"
     },
     "next_movie_data": {
         "id": "289",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/xwqp2ibcqrzz.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

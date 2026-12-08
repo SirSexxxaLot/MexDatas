@@ -3,10 +3,12 @@
     "title": "Malena Doll - 14-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/3ek92f94wyye.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/3ek92f94wyye_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/xe9fha4lik7mcmq7.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/xe9fha4lik7mcmq7.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/3ek92f94wyye"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/avj2lwiy683i"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/X57tjpx4Prvxs"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "418",
         "title": "Silvia Santez - 13-01-25",
-        "poster": "https:\/\/img.lulustream.co\/r8z8pgq8j1jp.jpg"
+        "poster": "https:\/\/img.lulustream.co\/r8z8pgq8j1jp_x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Nekita Vanessa - 21-10-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gqifni8upxmi.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/gqifni8upxmi_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fgsihspda5h8wx85.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fgsihspda5h8wx85.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/gqifni8upxmi"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d2zbty07f0t8"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/elbnj36jx2c5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

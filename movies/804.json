@@ -3,10 +3,12 @@
     "title": "Carla Morelli - 04-10-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/50lx68ls60yy.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/50lx68ls60yy_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/dhit4zqekvzb3h5o.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/dhit4zqekvzb3h5o.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/50lx68ls60yy"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8ig55byj4gup"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/d1APVcarV84Jo"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "803",
         "title": "Letzy Lizz - 06-10-23",
-        "poster": "https:\/\/img.lulustream.co\/gs5u1cag6anf.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/elt4kmwg70h9xifv.jpg"
     },
     "next_movie_data": {
         "id": "805",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/2n7r6mhct869.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

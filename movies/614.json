@@ -3,10 +3,12 @@
     "title": "Jocessita - 01-07-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/mvwdbqq2dk0a.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/mvwdbqq2dk0a_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/n6my4mbkbm1a3t52.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/n6my4mbkbm1a3t52.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/mvwdbqq2dk0a"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/hnnxhzm0ur2v"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/zZPBkDgPpemeo"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "613",
         "title": "Kari Cachonda - 02-07-24",
-        "poster": "https:\/\/img.lulustream.co\/fynm7j4614jw.jpg"
+        "poster": "https:\/\/img.lulustream.co\/fynm7j4614jw_x.jpg"
     },
     "next_movie_data": {
         "id": "615",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/n2hipvifzqs3.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

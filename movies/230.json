@@ -3,10 +3,12 @@
     "title": "Lina Henao - 09-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/d35ik9323zfj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/d35ik9323zfj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ngpef24f7n1wotuq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ngpef24f7n1wotuq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/d35ik9323zfj"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ao9fabhq1opc"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/SSihKB6c2D8cc"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "231",
         "title": "Elizabeth Marquez - 08-08-25",
-        "poster": "https:\/\/img.lulustream.co\/iwpz5k4cn1l9.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/8uwswssacuh7hhnu.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

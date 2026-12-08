@@ -3,10 +3,12 @@
     "title": "Salome Gil - 14-11-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/h301ou24uco1.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/h301ou24uco1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9l3ymigs04g4snku.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9l3ymigs04g4snku.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/h301ou24uco1"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ndgrfbhtkorl"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/bL00aLAjQ5KxE"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "478",
         "title": "Emily Thorne - 15-11-24",
-        "poster": "https:\/\/img.lulustream.co\/oc7uv0z5tjsk.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/0j2f5n0x0przcn76.jpg"
     },
     "next_movie_data": {
         "id": "480",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/o0hc4qtsiwlt.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

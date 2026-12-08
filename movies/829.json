@@ -3,10 +3,12 @@
     "title": "Emily Thorne - 31-10-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/0w3c0ycxq3y6.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/0w3c0ycxq3y6_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/r9szys77014wdccg.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/r9szys77014wdccg.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/0w3c0ycxq3y6"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/2qgzyyuevv2w"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/XP9CJhISwTwL8"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "828",
         "title": "Kari Cachonda - 02-11-23",
-        "poster": "https:\/\/img.lulustream.co\/lhaf21pjyhjr.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/s89y847c6stfa4jm.jpg"
     },
     "next_movie_data": {
         "id": "830",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/gvvhnqpb1cvm.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

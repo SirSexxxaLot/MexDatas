@@ -3,10 +3,12 @@
     "title": "Haide Unique - Loree Sexlove - 13-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/drx4bkc0lrpc.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/drx4bkc0lrpc_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/ihmut8bl40o8v57v.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/ihmut8bl40o8v57v.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/drx4bkc0lrpc.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/drx4bkc0lrpc_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/drx4bkc0lrpc"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/fffr2v4fxguy"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/gjS4XVoF7NjWs"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/7fvhvglyu1zc.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

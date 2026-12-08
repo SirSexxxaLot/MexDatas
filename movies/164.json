@@ -3,10 +3,12 @@
     "title": "Anai Loves - 15-11-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/y9fqn0emaqns.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/y9fqn0emaqns_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/wpec150zeu1nvndj.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/wpec150zeu1nvndj.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/y9fqn0emaqns"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tiwdobk94ts1"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/KznsJ0UTvFda7"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "163",
         "title": "Gali Diva - 16-11-25",
-        "poster": "https:\/\/img.lulustream.co\/ve1p62nu0s3v.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/9qeiy8x9e13ap2wn.jpg"
     },
     "next_movie_data": {
         "id": "165",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/adxe7nf34qey.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

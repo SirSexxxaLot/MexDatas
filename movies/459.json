@@ -3,10 +3,12 @@
     "title": "Yorgelis Carrillo - 03-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ngkqkiyc6u6b.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ngkqkiyc6u6b_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/a7qplnwlh5jmw0rb.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/a7qplnwlh5jmw0rb.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ngkqkiyc6u6b"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/o51j0jwiwk0s"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/b2ubhc91jtfb.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

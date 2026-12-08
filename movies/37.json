@@ -3,10 +3,12 @@
     "title": "Melany Latina - 04-08-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/qsgnok02q2dr.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/qsgnok02q2dr_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9sqaqslrvd926xns.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9sqaqslrvd926xns.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/qsgnok02q2dr"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/85rxhfpk9c1s"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/0yjk3t31ns06.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

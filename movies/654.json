@@ -3,10 +3,12 @@
     "title": "Malena Doll - 16-05-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ee1jnhhta3i7.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ee1jnhhta3i7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/8igfjshmbimd29cy.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/8igfjshmbimd29cy.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ee1jnhhta3i7"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xtg09kh2lbk2"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/s3yehvpiwxrf.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

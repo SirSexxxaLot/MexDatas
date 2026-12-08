@@ -3,10 +3,12 @@
     "title": "Carla Morelli - Naty Delgado - 20-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/pja9261d11ni.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/pja9261d11ni_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rusawo424k0iokbe.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rusawo424k0iokbe.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/pja9261d11ni"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xqadve1tsxl1"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/2MTlFOZ1JQyeB"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/hm03b4ah4ait.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

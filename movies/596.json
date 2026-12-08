@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - 19-07-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/lgev38po1wla.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/lgev38po1wla_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/tjq3wy43aqqak6cw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/tjq3wy43aqqak6cw.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/lgev38po1wla"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6arnq23lvjbm"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/4HjS0Tq9ZtuyZ"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "597",
         "title": "Camila Costa - 18-07-24",
-        "poster": "https:\/\/img.lulustream.co\/4hdmnb61zxo0.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/l30kvnal93w6sovk.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

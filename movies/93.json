@@ -3,10 +3,12 @@
     "title": "Adry Blaze - 25-04-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/t9az0n3x6eru.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/t9az0n3x6eru_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/56fjp05vymf5fyvh.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/56fjp05vymf5fyvh.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/t9az0n3x6eru"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/81jqg08tttyj"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/39sycb5turcj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

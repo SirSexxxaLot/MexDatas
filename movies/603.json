@@ -3,10 +3,12 @@
     "title": "Jessica Osorio - 06-07-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/adj2b1wp2p7i.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/adj2b1wp2p7i_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/sq2rkoh498lb80w4.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/sq2rkoh498lb80w4.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/adj2b1wp2p7i"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/p7zv4z6n37qh"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ftkgpb6l2u33.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

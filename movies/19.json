@@ -3,10 +3,12 @@
     "title": "Keila Bassi - 17-09-26 - 4k",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/3ct50q0navc7.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/3ct50q0navc7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zggfsiuvcx1k8r3v.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zggfsiuvcx1k8r3v.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/3ct50q0navc7"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/p197y51axiar"
+        },
+        {
             "name": "Bunkr Direct MP4",
             "type": "mp4",
             "url": "https:\/\/c6no4-b.cdn.cr\/storage\/media\/9e225804-0b86-4ffc-8add-2f711c9c7979.mp4"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "18",
         "title": "Andrea Castro - 25-09-26",
-        "poster": "https:\/\/imgds.net\/snaps\/fofffs2qb99vd1uv.jpg"
+        "poster": "https:\/\/img.lulustream.co\/0f4bsjjdxf6q.jpg"
     },
     "next_movie_data": {
         "id": "20",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/39kvdkbibmia.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

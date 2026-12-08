@@ -3,10 +3,12 @@
     "title": "Sandra Paola - 22-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ih2qfedb8vgc.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ih2qfedb8vgc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2ihxglzznqip29mp.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2ihxglzznqip29mp.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/ih2qfedb8vgc"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9mv6vxmw6efj"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/fPGUBrOlal0yP"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "296",
         "title": "Gali Diva - 23-05-25",
-        "poster": "https:\/\/img.lulustream.co\/tqzgubf2h85w.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/7v1uzn99z6eo2ob4.jpg"
     },
     "next_movie_data": {
         "id": "298",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/i28uo4x2ltb5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

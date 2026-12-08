@@ -3,10 +3,12 @@
     "title": "Annie Marin - 25-06-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/79ga8i5md677.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/79ga8i5md677_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/n6sc9q1a9a30fo1n.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/n6sc9q1a9a30fo1n.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/79ga8i5md677"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gei3m1e9pvdm"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/728qcw3syekr.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

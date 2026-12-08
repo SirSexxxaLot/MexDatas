@@ -3,10 +3,12 @@
     "title": "Alejandra Palacios - 03-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gvw7j7jsaj59.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/gvw7j7jsaj59_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6uj8x60he58dc755.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6uj8x60he58dc755.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/gvw7j7jsaj59"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/iej4gek9jx59"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/NC7Bw1zsvZFrk"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "234",
         "title": "Kim Marin - 05-08-25",
-        "poster": "https:\/\/img.lulustream.co\/d055jwt5wajr.jpg"
+        "poster": "https:\/\/img.lulustream.co\/d055jwt5wajr_x.jpg"
     },
     "next_movie_data": {
         "id": "236",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/r6z541z2ud1h.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

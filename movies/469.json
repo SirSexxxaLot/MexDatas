@@ -3,10 +3,12 @@
     "title": "Daniela Andrea - Salome Gil - 25-11-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/w0o9q12kwpa0.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/w0o9q12kwpa0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/tv7lerz20gcxtnze.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/tv7lerz20gcxtnze.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/w0o9q12kwpa0"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/2vjfc8ue9pdi"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/Mi2RJCqZiL6jY"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/5jccjrxqqz45.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

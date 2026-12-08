@@ -3,10 +3,12 @@
     "title": "Karol Jaramillo - 07-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/osqcir8zgmab.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/osqcir8zgmab_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/6g0ugfqv6z0eqjpu.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/6g0ugfqv6z0eqjpu.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/osqcir8zgmab.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/osqcir8zgmab_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/osqcir8zgmab"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/alaqzpitkcft"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/nzPQZsaEBp0kY"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "423",
         "title": "Sarah Black - 08-01-25",
-        "poster": "https:\/\/img.lulustream.co\/w15hetdt4dv5.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/nclzrcim0pa84f5i.jpg"
     },
     "next_movie_data": {
         "id": "425",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/u9l9p7bhycf4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

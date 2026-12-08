@@ -3,10 +3,12 @@
     "title": "Gali Diva - 03-12-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/u2bxvz6u4all.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/u2bxvz6u4all_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/nvfavl1a8y2x1d7d.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/nvfavl1a8y2x1d7d.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/u2bxvz6u4all.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/u2bxvz6u4all_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/u2bxvz6u4all"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/j8aenttt4bjr"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/bdw3m9dsu5vl.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

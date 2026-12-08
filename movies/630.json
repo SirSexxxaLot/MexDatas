@@ -3,10 +3,12 @@
     "title": "Gali Diva - Jocessita - 14-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ugzs18uh1ht0.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ugzs18uh1ht0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pdu4teyi9jjiv8hc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pdu4teyi9jjiv8hc.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/ugzs18uh1ht0"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qmq4eao940be"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/fnLkTaSz0Au3R"
@@ -51,8 +58,8 @@
     "next_movie_data": {
         "id": "631",
         "title": "Gali Diva - Jocessita - 13-06-24",
-        "poster": "https:\/\/img.lulustream.co\/xjevykv8e6vu.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/vhpfym45kqozit6u.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

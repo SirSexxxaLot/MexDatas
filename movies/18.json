@@ -3,12 +3,12 @@
     "title": "Andrea Castro - 25-09-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/imgds.net\/snaps\/fofffs2qb99vd1uv.jpg",
-    "backdrop": "https:\/\/imgds.net\/splash\/fofffs2qb99vd1uv.jpg",
-    "poster_2": "https:\/\/img.lulustream.co\/0f4bsjjdxf6q.jpg",
-    "backdrop_2": "https:\/\/img.lulustream.co\/0f4bsjjdxf6q_x.jpg",
+    "poster": "https:\/\/img.lulustream.co\/0f4bsjjdxf6q.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/0f4bsjjdxf6q_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/dh6ec2xa36y71tda.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/dh6ec2xa36y71tda.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/tna5pig49b9r"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/0f4bsjjdxf6q"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6kj7itmnuaud"
         },
         {
             "name": "Bunkr Embed Server",
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "17",
         "title": "Camila Henao - 01-10-26",
-        "poster": "https:\/\/imgds.net\/snaps\/zofmzv56nbbfurjy.jpg"
+        "poster": "https:\/\/img.lulustream.co\/ptqw1qa91qxf.jpg"
     },
     "next_movie_data": {
         "id": "19",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/3ct50q0navc7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

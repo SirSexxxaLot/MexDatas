@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - 12-06-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/6j7dasa925cq.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/6j7dasa925cq_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zspakx3341v0xl0f.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zspakx3341v0xl0f.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/6j7dasa925cq"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/evswx2ctqxe6"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/jAvHLqbvJZT1Q"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "278",
         "title": "Sol Raven - 13-06-25",
-        "poster": "https:\/\/img.lulustream.co\/sbyddjvohmh5.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/i6vsddc6n5w3ad9f.jpg"
     },
     "next_movie_data": {
         "id": "280",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/39yuz670u9q5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

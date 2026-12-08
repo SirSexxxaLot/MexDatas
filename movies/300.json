@@ -3,10 +3,12 @@
     "title": "Maria Rojas - 18-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/na6t6ruwpla2.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/na6t6ruwpla2_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/36iyy0w419uc93s5.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/36iyy0w419uc93s5.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/na6t6ruwpla2.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/na6t6ruwpla2_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/na6t6ruwpla2"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xwuo3g3rew27"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/sftwn7lafha4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

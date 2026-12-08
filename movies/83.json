@@ -3,10 +3,12 @@
     "title": "Melissa Gomez - 07-05-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/8amoukkj3suk.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/8amoukkj3suk_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/r5so65z2exlzhoqf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/r5so65z2exlzhoqf.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/8amoukkj3suk"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bu5zcuza1sl7"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/4la3mJllHL60U"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "82",
         "title": "Anai Loves - 09-05-26",
-        "poster": "https:\/\/img.lulustream.co\/b8ol0j5l6dcu.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/96hc7bwe4ygv2tfn.jpg"
     },
     "next_movie_data": {
         "id": "84",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/6egtymy7ysz8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Melany Latina - 20-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/l5k4axe5414n.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/l5k4axe5414n_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/kuqjwxoamha3mqs8.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/kuqjwxoamha3mqs8.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/l5k4axe5414n.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/l5k4axe5414n_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/l5k4axe5414n"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yrc3oap9g7in"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/IEGALFZvwGxTp"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "625",
         "title": "Marcieli Koltermann - 21-06-24",
-        "poster": "https:\/\/img.lulustream.co\/5s76eb5ft11w.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/d8yjda59644apvn4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

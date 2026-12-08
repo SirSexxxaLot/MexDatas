@@ -3,10 +3,12 @@
     "title": "Laila - 21-04-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/0dvaikc6ioat.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/0dvaikc6ioat_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pwkeaxfgsskj0cmy.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pwkeaxfgsskj0cmy.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/0dvaikc6ioat"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4vtug2k7wz86"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/niPkbdF31n68h"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "677",
         "title": "Malena Doll - 20-04-24",
-        "poster": "https:\/\/img.lulustream.co\/2ctqfkl3gf8u.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/pu5oza13mnjhjj6c.jpg"
     },
     "next_movie_data": {
         "id": "679",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ocrnqj9ro52c.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Gaby Veracruz - 10-07-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gid67rx8dbib.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/gid67rx8dbib_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3qxgbo9nvdpiha6h.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3qxgbo9nvdpiha6h.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/gid67rx8dbib"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/1aj3duzc143u"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/9ts64eixgqw6.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

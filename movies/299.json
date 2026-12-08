@@ -3,10 +3,12 @@
     "title": "Danna Vallejo - 20-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7jn8lxm4x4v8.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7jn8lxm4x4v8_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/85j62igs2t1a7vli.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/85j62igs2t1a7vli.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/7jn8lxm4x4v8"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qhkpkc91ywum"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/6wM9QjaNWaVXF"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "300",
         "title": "Maria Rojas - 18-05-25",
-        "poster": "https:\/\/img.lulustream.co\/na6t6ruwpla2.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/36iyy0w419uc93s5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

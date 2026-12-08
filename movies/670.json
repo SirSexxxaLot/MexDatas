@@ -3,10 +3,12 @@
     "title": "Alondra - Michelle Aldrete - 27-04-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/w0vng9nufwpc.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/w0vng9nufwpc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/i7i6b9c5ifxohrbt.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/i7i6b9c5ifxohrbt.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/w0vng9nufwpc"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/133vjv3x1pcv"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/o08SfOQDDTX0p"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/0uh76cufj5zt.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

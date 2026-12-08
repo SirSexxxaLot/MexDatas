@@ -3,10 +3,12 @@
     "title": "Adry Blaze - 03-12-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/b86ovom1ef1o.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/b86ovom1ef1o_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/p8u2cjcgq87w3d0m.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/p8u2cjcgq87w3d0m.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/b86ovom1ef1o"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/z8gv0t847y48"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/DgLbzUyp8V7By"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "151",
         "title": "Elizabeth Marquez - 10-12-25",
-        "poster": "https:\/\/img.lulustream.co\/546tvu2rg9gv.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/eq5vxt1a5jgz8ur2.jpg"
     },
     "next_movie_data": {
         "id": "153",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/b1j7z9ubnawc.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

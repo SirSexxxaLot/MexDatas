@@ -3,10 +3,12 @@
     "title": "Patricia Acevedo - 25-02-24 4k",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/8opxpcd0uqgx.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/8opxpcd0uqgx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/mag8x0yj1gr08eo0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/mag8x0yj1gr08eo0.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/8opxpcd0uqgx"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/axjavzkys2ou"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/SolVGjeMzAMbK"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "734",
         "title": "Patricia Acevedo - 25-02-24",
-        "poster": "https:\/\/img.lulustream.co\/wxfpssjztj13.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/hxmr87rp2ywk6nlu.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

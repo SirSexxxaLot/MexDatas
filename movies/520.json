@@ -3,10 +3,12 @@
     "title": "Carla Morelli - Naty Delgado - 03-10-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/n1ltppeukz5u.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/n1ltppeukz5u_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/7rfi6agyo7xqy4qt.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/7rfi6agyo7xqy4qt.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/n1ltppeukz5u"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/liaqimzcgwow"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/oBPZV6k16RQeK"
@@ -51,8 +58,8 @@
     "next_movie_data": {
         "id": "521",
         "title": "Loree Sexlove - 02-10-24 4k",
-        "poster": "https:\/\/img.lulustream.co\/zsueoqbhtdvr.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/bievsgz3ayqgprv8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

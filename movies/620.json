@@ -3,10 +3,12 @@
     "title": "Kaeelen Garcia - 25-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/6scze8hlo2d7.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/6scze8hlo2d7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/p4gyrteguqq3zj1o.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/p4gyrteguqq3zj1o.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/6scze8hlo2d7"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/lq2w9171nqph"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/i5qg2tf99dlt.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

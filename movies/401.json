@@ -3,10 +3,12 @@
     "title": "Devil Khloe - 30-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/fjh28qt1fce9.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/fjh28qt1fce9_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/haf9yekmna5hixei.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/haf9yekmna5hixei.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/fjh28qt1fce9"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/rpu2inxrjan0"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/hpf6fVB8CecEY"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "400",
         "title": "Gaby Veracruz - 31-01-25",
-        "poster": "https:\/\/img.lulustream.co\/ff6q3gjspylw.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/emta31dini04oz8f.jpg"
     },
     "next_movie_data": {
         "id": "402",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/6zrq6cv56vci.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

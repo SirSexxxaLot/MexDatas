@@ -3,10 +3,12 @@
     "title": "Letzy Lizz - 05-08-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/02ra1zo7ehwt.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/02ra1zo7ehwt_x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/3do425x2j3gctamv.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/3do425x2j3gctamv.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/02ra1zo7ehwt.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/02ra1zo7ehwt_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/02ra1zo7ehwt"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4ra0682toyoy"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/axcrr2ktj18d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Sol Raven - 17-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/sftwn7lafha4.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/sftwn7lafha4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/c1wyq0zekfjnvkc0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/c1wyq0zekfjnvkc0.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/sftwn7lafha4"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/crzsvcadvqwr"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/CozUPBUunU5c3"
@@ -40,13 +47,13 @@
     "previous_movie_data": {
         "id": "300",
         "title": "Maria Rojas - 18-05-25",
-        "poster": "https:\/\/img.lulustream.co\/na6t6ruwpla2.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/36iyy0w419uc93s5.jpg"
     },
     "next_movie_data": {
         "id": "302",
         "title": "Ashley Sanz - 16-05-25",
-        "poster": "https:\/\/img.lulustream.co\/gwkjsx0evk9n.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/vsws1829apczngns.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

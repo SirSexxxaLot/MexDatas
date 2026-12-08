@@ -3,10 +3,12 @@
     "title": "Karol Jaramillo - 13-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/s4e8h4t4t48r.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/s4e8h4t4t48r_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ii1bamg7fnycbw30.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ii1bamg7fnycbw30.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/s4e8h4t4t48r"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mg954nvl8yzk"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/5gvxugtcqqzf.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

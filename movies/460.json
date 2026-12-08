@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - Haide Unique - 02-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/b2ubhc91jtfb.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/b2ubhc91jtfb_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/qqw8nn9zzly20lii.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/qqw8nn9zzly20lii.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/b2ubhc91jtfb"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/a3ibqt74iknu"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/ol51MjIYv0EBT"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

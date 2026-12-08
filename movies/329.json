@@ -3,10 +3,12 @@
     "title": "Aisha Ferrari - 13-04-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/o5pkgu3py7jv.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/o5pkgu3py7jv_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/08e2h5y846rjghg8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/08e2h5y846rjghg8.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/o5pkgu3py7jv"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/t8uo8tro2kyp"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/38uuw9k1dvfk.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

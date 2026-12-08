@@ -3,10 +3,12 @@
     "title": "Daniela Andrea - 20-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/82gysv0vqp1z.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/82gysv0vqp1z_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pbp3502wfo8fez99.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pbp3502wfo8fez99.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/82gysv0vqp1z"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qje2ix3giiki"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/mQvCKwlwRlpTQ"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "413",
         "title": "Camila Costa - 18-01-25",
-        "poster": "https:\/\/img.lulustream.co\/ody7du9di1v9.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/jiwxafpt1jggyvid.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

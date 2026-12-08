@@ -3,10 +3,12 @@
     "title": "Malena Doll - 06-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/8i73j3xz3yjj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/8i73j3xz3yjj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9ku65cs4xzta2nwp.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9ku65cs4xzta2nwp.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/8i73j3xz3yjj"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mazycuqavbvg"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/awrkDjfyEKPz2"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "234",
         "title": "Kim Marin - 05-08-25",
-        "poster": "https:\/\/img.lulustream.co\/d055jwt5wajr.jpg"
+        "poster": "https:\/\/img.lulustream.co\/d055jwt5wajr_x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

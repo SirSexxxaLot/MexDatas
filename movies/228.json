@@ -3,10 +3,12 @@
     "title": "Bequii Alvarado - 12-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/q49lxvtp492i.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/q49lxvtp492i_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/p0mf8h5ytx0nl5kr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/p0mf8h5ytx0nl5kr.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/q49lxvtp492i"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/p1f006wruxyq"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/WkFdnAA1mqaSR"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "227",
         "title": "Layla Horny - 13-08-25",
-        "poster": "https:\/\/img.lulustream.co\/mqxsq8gptkaw.jpg"
+        "poster": "https:\/\/img.lulustream.co\/mqxsq8gptkaw_x.jpg"
     },
     "next_movie_data": {
         "id": "229",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/xfydtocadg1r.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

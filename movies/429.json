@@ -3,10 +3,12 @@
     "title": "Malena Doll - 02-01-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/x5r0uldr8uji.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/x5r0uldr8uji_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/7uof2ck4xvsdgbrs.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/7uof2ck4xvsdgbrs.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/x5r0uldr8uji"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6js849t40og3"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/yqKXEKKAlQdT2"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "428",
         "title": "Angie Miller - Gatita Veve - 03-01-25",
-        "poster": "https:\/\/img.lulustream.co\/cnbhpd038tlu.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/nyowm1zrlm1drfm9.jpg"
     },
     "next_movie_data": {
         "id": "430",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/w8zaqprjsuio.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Vanessa Teen - 29-04-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/p7jpb4r89u7q.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/p7jpb4r89u7q_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0uhrj7ge12ggo3l3.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0uhrj7ge12ggo3l3.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/p7jpb4r89u7q"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/hpf2jv3r9dpj"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/invxdpbm838c.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

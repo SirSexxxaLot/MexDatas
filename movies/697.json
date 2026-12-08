@@ -3,10 +3,12 @@
     "title": "Michelle Aldrete - 01-04-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/d86dv7t6zjix.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/d86dv7t6zjix_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/16m6wu1qj7mfku6h.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/16m6wu1qj7mfku6h.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/d86dv7t6zjix"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qnremfjiiaks"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/KsTzRx8YwNYCA"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "698",
         "title": "Nicole Garcia - 30-03-24",
-        "poster": "https:\/\/img.lulustream.co\/2hzzc09a9gt9.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/bv75rc7u1n6pxuue.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

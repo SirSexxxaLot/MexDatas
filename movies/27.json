@@ -3,10 +3,12 @@
     "title": "Carolinne Cossey - 31-08-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/842bvlnyixyu.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/842bvlnyixyu_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/24nru3nxdvmwv2qj.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/24nru3nxdvmwv2qj.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/842bvlnyixyu"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d1l87elh3bvx"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/nwyuuonelq2x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

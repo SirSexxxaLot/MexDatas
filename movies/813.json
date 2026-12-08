@@ -3,10 +3,12 @@
     "title": "Mila Gros - 21-11-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/qf91mtuc2kdj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/qf91mtuc2kdj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/qbw3eawgqu2tjt5j.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/qbw3eawgqu2tjt5j.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/qf91mtuc2kdj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9wbzie2oc1gn"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/htfd6vzyq746.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Camila Costa - Jessica Osorio - 17-08-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/1n48qudexs9j.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/1n48qudexs9j_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/j6jz6idy9k860uvs.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/j6jz6idy9k860uvs.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/1n48qudexs9j"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/c2kmqu9xqfi3"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/4eAml6zFCTj8w"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/jr0uw9d7fy8z.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

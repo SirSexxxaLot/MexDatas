@@ -3,10 +3,12 @@
     "title": "Sol Raven - 24-02-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/klhkcowtd6gj.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/klhkcowtd6gj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3rs17h1jlnz0xowl.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3rs17h1jlnz0xowl.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/klhkcowtd6gj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/cjvh6j3fau68"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/v0ms3azq4zj1.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,10 +3,12 @@
     "title": "Ydray - 10-05-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/cluyn8ok9nzw.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/cluyn8ok9nzw_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/qbvg9yankga1hl0d.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/qbvg9yankga1hl0d.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/cluyn8ok9nzw"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/iur15gdslwxg"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/0247wccm92c8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

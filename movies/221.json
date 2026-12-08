@@ -3,10 +3,12 @@
     "title": "Andrea Castro - 30-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/26ooq0szs2nx.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/26ooq0szs2nx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/acm4b4ljankykwb9.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/acm4b4ljankykwb9.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/26ooq0szs2nx"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dzc1exap2vja"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/qDPMtoHLfdnkH"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "220",
         "title": "Elizabeth Lara - 31-08-25",
-        "poster": "https:\/\/img.lulustream.co\/hqrliobfym3c.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/fkuonn4k32ymgui5.jpg"
     },
     "next_movie_data": {
         "id": "222",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/tdx3u6xnywx9.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

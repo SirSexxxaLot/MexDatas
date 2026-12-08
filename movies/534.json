@@ -3,10 +3,12 @@
     "title": "Gatita Veve - 21-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/36jp4c924kl3.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/36jp4c924kl3_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/mvdnsrcdbuqplbm0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/mvdnsrcdbuqplbm0.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/36jp4c924kl3"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/7k2lz6cyb2ab"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/pja9261d11ni.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

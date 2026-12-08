@@ -3,10 +3,12 @@
     "title": "Daniela Andrea - 09-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7um3n7na25x4.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7um3n7na25x4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/x60zvim58frdknj4.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/x60zvim58frdknj4.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/7um3n7na25x4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ii45ritzhy38"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/po67af2dpzny.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

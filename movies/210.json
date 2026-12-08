@@ -3,10 +3,12 @@
     "title": "Alejandra Palacios - 21-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/1y7oghkulsft.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/1y7oghkulsft_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/h9u8m1wunkgd38ym.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/h9u8m1wunkgd38ym.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/1y7oghkulsft"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/x63ieys4siyr"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ve9vg130dltz.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

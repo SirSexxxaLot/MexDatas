@@ -3,10 +3,12 @@
     "title": "Gali Diva - Nekita Vanessa - 19-08-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/cjsqadhjbh7m.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/cjsqadhjbh7m_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/eb6ce31807mg2rxr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/eb6ce31807mg2rxr.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/cjsqadhjbh7m"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/592gtcvhkwvr"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/2aQXnMVJ2xnZs"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/repwyovu0ldh.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

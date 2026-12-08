@@ -3,10 +3,12 @@
     "title": "Gatita Veve - Nicole Zurich - 11-09-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/7fvhvglyu1zc.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/7fvhvglyu1zc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/4eq70orag9n8osmw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/4eq70orag9n8osmw.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/7fvhvglyu1zc"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dp95qsatoacn"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/h08wN2S93jF2k"
@@ -46,7 +53,7 @@
     "previous_movie_data": {
         "id": "541",
         "title": "Haide Unique - Loree Sexlove - 13-09-24",
-        "poster": "https:\/\/img.lulustream.co\/drx4bkc0lrpc.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/ihmut8bl40o8v57v.jpg"
     },
     "next_movie_data": {
         "id": "543",
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/4s3ej7fqfa1u.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

@@ -3,12 +3,12 @@
     "title": "Paola Rubiel - 07-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/imgds.net\/snaps\/dmv45aevl00lxqi1.jpg",
-    "backdrop": "https:\/\/imgds.net\/splash\/dmv45aevl00lxqi1.jpg",
-    "poster_2": "https:\/\/img.lulustream.co\/wfgnlt1epy7d.jpg",
-    "backdrop_2": "https:\/\/img.lulustream.co\/wfgnlt1epy7d_x.jpg",
+    "poster": "https:\/\/img.lulustream.co\/wfgnlt1epy7d.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/wfgnlt1epy7d_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/r7jnu0arp6y3g4wf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/r7jnu0arp6y3g4wf.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -24,14 +24,14 @@
     ],
     "sources": [
         {
-            "name": "DoodStream",
-            "type": "embed",
-            "url": "https:\/\/dood.li\/e\/201crv367gpn"
-        },
-        {
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/wfgnlt1epy7d"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qkzybrarmtr2"
         },
         {
             "name": "Bunkr Embed Server",
@@ -52,8 +52,8 @@
     "next_movie_data": {
         "id": "4",
         "title": "Andrea Castro - Carolinne Cossey - 03-11-26",
-        "poster": "https:\/\/imgds.net\/snaps\/ou0yep9b7988wpx7.jpg"
+        "poster": "https:\/\/img.lulustream.co\/whg0rd8vq7f6.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

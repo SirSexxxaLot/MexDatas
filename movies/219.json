@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - 03-09-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/hnamkgo3i9lt.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/hnamkgo3i9lt_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/m74ndasfvuzood7s.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/m74ndasfvuzood7s.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/hnamkgo3i9lt"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bbveiwp03t9e"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/jdEUVXf3gn2cW"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "220",
         "title": "Elizabeth Lara - 31-08-25",
-        "poster": "https:\/\/img.lulustream.co\/hqrliobfym3c.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/fkuonn4k32ymgui5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

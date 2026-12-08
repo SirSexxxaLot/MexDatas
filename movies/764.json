@@ -3,10 +3,12 @@
     "title": "Emily Thorne - 04-12-23",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/jifgnkxyyewd.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/jifgnkxyyewd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/f0qq8f1d4n5ycffw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/f0qq8f1d4n5ycffw.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/jifgnkxyyewd"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/anmih3qx44dc"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/ZPJRt739LSy4f"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "765",
         "title": "Gali Diva - 03-12-23",
-        "poster": "https:\/\/img.lulustream.co\/u2bxvz6u4all.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/nvfavl1a8y2x1d7d.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

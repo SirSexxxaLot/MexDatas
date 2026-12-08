@@ -3,10 +3,12 @@
     "title": "Mica Spengler - 27-10-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/zqis2m75tzfw.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/zqis2m75tzfw_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/awmmtb6t2fpyri8c.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/awmmtb6t2fpyri8c.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/zqis2m75tzfw"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4hofff0gtnxq"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/8w1sw8Gqs6mEE"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "182",
         "title": "Emily Thorne - 26-10-25",
-        "poster": "https:\/\/img.lulustream.co\/l6m1s9n0bel6.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/bfihfhxkecniu65x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

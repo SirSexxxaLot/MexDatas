@@ -3,10 +3,12 @@
     "title": "Gatita Veve - 29-08-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/tdx3u6xnywx9.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/tdx3u6xnywx9_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/xib4kqcz7kkfptsl.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/xib4kqcz7kkfptsl.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/tdx3u6xnywx9"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/pqncx2l20a02"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/4G07QGYi8m27p"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "223",
         "title": "Paola Rubiel - 27-08-25",
-        "poster": "https:\/\/img.lulustream.co\/m1y2i3lllp6v.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/6pgqy25f4j6qmuk1.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

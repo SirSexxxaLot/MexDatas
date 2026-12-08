@@ -3,10 +3,12 @@
     "title": "Silvia Santez - 23-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/i5k29ly89cdb.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/i5k29ly89cdb_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/u55b0ckwsilxzhcx.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/u55b0ckwsilxzhcx.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/i5k29ly89cdb"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qvi31qopk6q2"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/NLqel1TnBWc8O"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "440",
         "title": "Daniela Andrea - 21-12-24",
-        "poster": "https:\/\/img.lulustream.co\/qnehkp42v93w.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/i21eoyetyoyyao6q.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

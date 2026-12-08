@@ -3,10 +3,12 @@
     "title": "Gali Diva - Gaby Veracruz - 19-03-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/zajfdg5a2pjx.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/zajfdg5a2pjx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kfrphd3scb9k3l74.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kfrphd3scb9k3l74.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/zajfdg5a2pjx"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/vnlhai83wwzb"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/ge2te61ZgE7GM"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/sa7xcwlutooy.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

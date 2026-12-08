@@ -3,10 +3,12 @@
     "title": "Paola Rubiel - 16-07-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/2c7bekd2uyvh.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/2c7bekd2uyvh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/os010dyxy9ohpx6y.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/os010dyxy9ohpx6y.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/2c7bekd2uyvh"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/r9yrn4p43obg"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/z5IvIIUEHnzk8"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "251",
         "title": "Danna Vallejo - 15-07-25",
-        "poster": "https:\/\/img.lulustream.co\/6l02ikbou8jf.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/i843l9d1ebzndtf8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

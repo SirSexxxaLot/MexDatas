@@ -3,10 +3,12 @@
     "title": "Nicole Zurich - 02-03-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ooguf1rvw5gv.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/ooguf1rvw5gv_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/e2onit30yw42nwpz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/e2onit30yw42nwpz.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/ooguf1rvw5gv"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/zdlm8msvc88e"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/sh3zfeio59dy.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

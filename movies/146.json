@@ -3,10 +3,12 @@
     "title": "Anai Loves - Silvia Santez - 01-01-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/bwtdwj62f1p1.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/bwtdwj62f1p1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/i8mvke1sddj7i1eh.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/i8mvke1sddj7i1eh.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/bwtdwj62f1p1"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3eoqvahypyzw"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/HZubUsbaUsaxE"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/y4ag3b322di7.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

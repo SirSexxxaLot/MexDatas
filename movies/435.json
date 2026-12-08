@@ -3,10 +3,12 @@
     "title": "Gali Diva - 27-12-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/udhhjs1qw550.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/udhhjs1qw550_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/z2i3996rtv1i3u44.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/z2i3996rtv1i3u44.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/udhhjs1qw550"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6sj9m7gmk6s2"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/ib0lE1k7aMYuP"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "434",
         "title": "Lina Henao - 28-12-24",
-        "poster": "https:\/\/img.lulustream.co\/ev6isbx4bl3j.jpg"
+        "poster": "https:\/\/img.lulustream.co\/ev6isbx4bl3j_x.jpg"
     },
     "next_movie_data": {
         "id": "436",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/68demc8dx3zh.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

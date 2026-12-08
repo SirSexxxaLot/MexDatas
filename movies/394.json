@@ -3,10 +3,12 @@
     "title": "Yorgelis Carrillo - Sarah Black - 06-02-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/b75mm5fh5r95.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/b75mm5fh5r95_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rnaqab0of452gk3s.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rnaqab0of452gk3s.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/b75mm5fh5r95"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/wr93if7rcvms"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/c8Z5MvkGyCXpm"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/cg0lo1zam3ke.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

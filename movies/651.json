@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - 21-05-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/hge859nl4r0l.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/hge859nl4r0l_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/a0y696lgqm4tf3g2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/a0y696lgqm4tf3g2.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/hge859nl4r0l"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/u26twvfdptjv"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/sMWNkx6r30NyH"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "652",
         "title": "Marcieli Koltermann - 20-05-24",
-        "poster": "https:\/\/img.lulustream.co\/25excdrolrs9.jpg"
+        "poster": "https:\/\/img.lulustream.co\/25excdrolrs9_x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

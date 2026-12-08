@@ -3,10 +3,12 @@
     "title": "Emily Thorne - Michelle Aldrete - 20-02-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/8rlidrg1u6aa.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/8rlidrg1u6aa_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ff5899km1n9dr55z.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ff5899km1n9dr55z.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -33,6 +35,11 @@
             "url": "https:\/\/lulustream.com\/e\/8rlidrg1u6aa"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/uaet47dorxn8"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/0V2ZbpOVRWftq"
@@ -54,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/otlbgxtzro5n.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

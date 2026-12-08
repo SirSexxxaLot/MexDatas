@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - 14-02-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/18mmr3whiuuo.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/18mmr3whiuuo_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/55tdt8y6e6nim9yz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/55tdt8y6e6nim9yz.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/18mmr3whiuuo"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/x7ld7dl07n1u"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/mj7iaYiHJMszU"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "385",
         "title": "Harley Rosembush - 15-02-25",
-        "poster": "https:\/\/img.lulustream.co\/272ptlwx0yn6.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/diz53y6qljsfv23q.jpg"
     },
     "next_movie_data": {
         "id": "387",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/qz8hqe62qo38.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

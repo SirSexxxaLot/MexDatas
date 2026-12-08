@@ -3,10 +3,12 @@
     "title": "Mica Spengler - 12-11-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/w4idxj0j2vrr.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/w4idxj0j2vrr_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/nfgjj50h10qzqnlq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/nfgjj50h10qzqnlq.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -25,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/w4idxj0j2vrr"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/5uk3ghv96ahi"
         },
         {
             "name": "Bunkr Embed Server",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ozfp1cbjv35y.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }

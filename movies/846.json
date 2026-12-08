@@ -3,10 +3,12 @@
     "title": "Azul Morales - 28-11-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/jgwfa05s8mvv.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/jgwfa05s8mvv_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/e2hmvnrd88cmkq97.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/e2hmvnrd88cmkq97.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/jgwfa05s8mvv"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dhbz7ilfyvcv"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/MUautDGv5NknH"
@@ -42,11 +49,6 @@
         "title": "Ross - 03-12-26",
         "poster": "https:\/\/img.lulustream.co\/zj6uyh6y6l93.jpg"
     },
-    "next_movie_data": {
-        "id": "847",
-        "title": "Ashley Sanz - 24-04-25",
-        "poster": "https:\/\/static.scdn.st\/2e7a4c9f-8d3b-4b16-a5c1-6f0e3d7b9a2c\/thumbs\/20385ccc-dfe8-46ee-ac18-d09490f44e50.mp4_grid.png"
-    },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

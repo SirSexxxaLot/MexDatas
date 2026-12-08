@@ -3,10 +3,12 @@
     "title": "Gaby Veracruz - 11-06-24",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/wze56ogg9yo4.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/wze56ogg9yo4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0fu0dhydc02t40ha.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0fu0dhydc02t40ha.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/wze56ogg9yo4"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/na3tlirwk0vn"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/LHeXxNdjVP19P"
@@ -40,7 +47,7 @@
     "previous_movie_data": {
         "id": "631",
         "title": "Gali Diva - Jocessita - 13-06-24",
-        "poster": "https:\/\/img.lulustream.co\/xjevykv8e6vu.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/vhpfym45kqozit6u.jpg"
     },
     "next_movie_data": {
         "id": "633",
@@ -48,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/7vaa4clf1qms.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:40+03:00"
+    "last_updated": "2026-12-08T08:24:48+03:00"
 }

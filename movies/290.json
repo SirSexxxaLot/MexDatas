@@ -3,10 +3,12 @@
     "title": "Elizabeth Marquez - 30-05-25",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/mjrdf2x8yvkg.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/mjrdf2x8yvkg_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/m0qpsgrcsz12mf4o.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/m0qpsgrcsz12mf4o.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -27,6 +29,11 @@
             "url": "https:\/\/lulustream.com\/e\/mjrdf2x8yvkg"
         },
         {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9kq1bpkiwsto"
+        },
+        {
             "name": "Bunkr Embed Server",
             "type": "embed",
             "url": "https:\/\/bunkr.cr\/e\/hZ7TA4ddxjaof"
@@ -45,8 +52,8 @@
     "next_movie_data": {
         "id": "291",
         "title": "Daniela Andrea - 29-05-25",
-        "poster": "https:\/\/img.lulustream.co\/nx5lwbio44np.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/3tjw0zab7kppya3i.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-06T12:12:41+03:00"
+    "last_updated": "2026-12-08T08:24:49+03:00"
 }
