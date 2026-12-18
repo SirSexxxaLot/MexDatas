@@ -1,0 +1,48 @@
+{
+    "id": "1116",
+    "title": "Diosa Victoria - 25-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/njyv3iymqxiw.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/njyv3iymqxiw_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ced16k9iu63nm3mw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ced16k9iu63nm3mw.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "208",
+            "name": "Diosa Victoria",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/njyv3iymqxiw"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mln8hm28xf4l"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1115",
+        "title": "Angie Miller - 24-12-20",
+        "poster": "https:\/\/img.lulustream.co\/krl4rqm7v004.jpg"
+    },
+    "next_movie_data": {
+        "id": "1117",
+        "title": "Evelyn - 26-12-20",
+        "poster": "https:\/\/img.lulustream.co\/wjccyim1ws68.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

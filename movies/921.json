@@ -1,0 +1,54 @@
+{
+    "id": "921",
+    "title": "Silvia Santez - Teresa Ferrer - 11-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/vn0kn6ywkcar.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/vn0kn6ywkcar_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/or37kd01w60xttvy.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/or37kd01w60xttvy.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "28",
+            "name": "Silvia Santez",
+            "actor_image": "",
+            "movie_count": 25
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/vn0kn6ywkcar"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9mmx86nskujn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "920",
+        "title": "Naomi Hernandez - 09-01-20",
+        "poster": "https:\/\/img.lulustream.co\/lq1ur4589us1.jpg"
+    },
+    "next_movie_data": {
+        "id": "922",
+        "title": "Pamela Rios - 15-01-20",
+        "poster": "https:\/\/img.lulustream.co\/f3t9civqwh1l.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

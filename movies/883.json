@@ -1,0 +1,54 @@
+{
+    "id": "883",
+    "title": "Teresa Ferrer - Janeth Rubio - 14-06-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/27g1bpamfo5e.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/27g1bpamfo5e_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/8l8lwebyg1059fnc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/8l8lwebyg1059fnc.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        },
+        {
+            "id": "170",
+            "name": "Janeth Rubio",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/27g1bpamfo5e"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/m6nebc1p5m0q"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "882",
+        "title": "Teresa Ferrer - 05-06-19",
+        "poster": "https:\/\/img.lulustream.co\/ykk35fm5ktim.jpg"
+    },
+    "next_movie_data": {
+        "id": "884",
+        "title": "Sara Villegas - 25-06-19",
+        "poster": "https:\/\/img.lulustream.co\/i2od9p9qv600.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

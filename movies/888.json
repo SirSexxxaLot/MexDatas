@@ -1,0 +1,54 @@
+{
+    "id": "888",
+    "title": "Angie Miller - Paula Hernandez - 17-07-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/1vysxv53thce.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/1vysxv53thce_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zusr8rm282yinnsw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zusr8rm282yinnsw.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 27
+        },
+        {
+            "id": "173",
+            "name": "Paula Hernandez",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/1vysxv53thce"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bf4rlnyh2xm9"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "887",
+        "title": "Giselle Montes - 12-07-19",
+        "poster": "https:\/\/img.lulustream.co\/od95qn1v6mau.jpg"
+    },
+    "next_movie_data": {
+        "id": "889",
+        "title": "Helena Danae - 23-07-19",
+        "poster": "https:\/\/img.lulustream.co\/9ojjkb2knazy.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

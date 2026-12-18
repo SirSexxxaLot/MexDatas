@@ -1,0 +1,54 @@
+{
+    "id": "1004",
+    "title": "Ana Paula - Gali Diva - 31-07-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/zjymvspgcxqc.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/zjymvspgcxqc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1s8253pqljiwf4za.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1s8253pqljiwf4za.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 54
+        },
+        {
+            "id": "196",
+            "name": "Ana Paula",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/zjymvspgcxqc"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gb4qj7z6074j"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1003",
+        "title": "Vika Borja - 29-07-20",
+        "poster": "https:\/\/img.lulustream.co\/e8dry5cp403q.jpg"
+    },
+    "next_movie_data": {
+        "id": "1005",
+        "title": "Kourtney Love - 01-08-20",
+        "poster": "https:\/\/img.lulustream.co\/o1yoh3kgobsn.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

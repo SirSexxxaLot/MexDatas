@@ -1,0 +1,48 @@
+{
+    "id": "1117",
+    "title": "Evelyn - 26-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/wjccyim1ws68.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/wjccyim1ws68_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6gqy1i1qxd1mnx76.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6gqy1i1qxd1mnx76.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/wjccyim1ws68"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tkslohe1uqjh"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1116",
+        "title": "Diosa Victoria - 25-12-20",
+        "poster": "https:\/\/img.lulustream.co\/njyv3iymqxiw.jpg"
+    },
+    "next_movie_data": {
+        "id": "1118",
+        "title": "Gali Diva - 28-12-20",
+        "poster": "https:\/\/img.lulustream.co\/kv5vcabjkt7k.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

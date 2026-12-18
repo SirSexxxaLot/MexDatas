@@ -1,0 +1,48 @@
+{
+    "id": "1025",
+    "title": "Teresa Ferrer - 31-08-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ojnv9l5ktwun.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ojnv9l5ktwun_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fmo5mvgjkt5fudvn.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fmo5mvgjkt5fudvn.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ojnv9l5ktwun"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/63oo8w99eeu1"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1024",
+        "title": "Michel Chika - 29-08-20",
+        "poster": "https:\/\/img.lulustream.co\/nl27sz6ojje6.jpg"
+    },
+    "next_movie_data": {
+        "id": "1026",
+        "title": "Alexandra Paris - 01-09-20",
+        "poster": "https:\/\/img.lulustream.co\/bj9m9fut9dme.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

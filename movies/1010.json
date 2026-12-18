@@ -1,0 +1,48 @@
+{
+    "id": "1010",
+    "title": "Alexandra Paris - 10-08-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ofjz5m5h2kga.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ofjz5m5h2kga_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/oowyjl6mmpp82b9c.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/oowyjl6mmpp82b9c.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "49",
+            "name": "Alexandra Paris",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ofjz5m5h2kga"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/t8kqn07kil30"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1009",
+        "title": "Nekane - 07-08-20",
+        "poster": "https:\/\/img.lulustream.co\/rdea3qxqxo1x.jpg"
+    },
+    "next_movie_data": {
+        "id": "1011",
+        "title": "Teresa Ferrer - Vika Borja - 11-08-20",
+        "poster": "https:\/\/img.lulustream.co\/8hzwxdcilnc8.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

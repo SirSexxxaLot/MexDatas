@@ -1,0 +1,48 @@
+{
+    "id": "1016",
+    "title": "Mei Cornejo - 18-08-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/dsmaofk7iq4q.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/dsmaofk7iq4q_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/tquhjeze0pgsub5t.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/tquhjeze0pgsub5t.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "195",
+            "name": "Mei Cornejo",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/dsmaofk7iq4q"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/uczlw9vlt6hv"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1015",
+        "title": "Claudia Valenzuela - 17-08-20",
+        "poster": "https:\/\/img.lulustream.co\/ps3nfm8xq3il.jpg"
+    },
+    "next_movie_data": {
+        "id": "1017",
+        "title": "Ana Paula - Angie Miller - 20-08-20",
+        "poster": "https:\/\/img.lulustream.co\/pz0mbha7o0ip.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

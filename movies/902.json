@@ -1,0 +1,49 @@
+{
+    "id": "902",
+    "title": "Gali Diva - 02-10-19",
+    "year": 2026,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/imgds.net\/snaps\/v5fv13ldk25e2l6w.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/v5fv13ldk25e2l6w.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/gzac89o5x1lm.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/gzac89o5x1lm_x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 54
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/gzac89o5x1lm"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/lbx5xuficatm"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "901",
+        "title": "Mariana Matrix - 30-09-19",
+        "poster": "https:\/\/img.lulustream.co\/l4rj1w3mseym.jpg"
+    },
+    "next_movie_data": {
+        "id": "903",
+        "title": "Pamela Rios - 04-10-19",
+        "poster": "https:\/\/img.lulustream.co\/qjf6z7nlzrk8.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

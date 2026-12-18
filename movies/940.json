@@ -1,0 +1,48 @@
+{
+    "id": "940",
+    "title": "Valery Corona - 16-03-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/z28yj7nr1c1g.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/z28yj7nr1c1g_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9qu4x6u6hxr4ol8h.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9qu4x6u6hxr4ol8h.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "185",
+            "name": "Valery Corona",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/z28yj7nr1c1g"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/aaj7hrlb7i2o"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "939",
+        "title": "Julieta Fraga - 08-03-20",
+        "poster": "https:\/\/img.lulustream.co\/xj52vih049bj.jpg"
+    },
+    "next_movie_data": {
+        "id": "941",
+        "title": "Teresa Ferrer - 25-03-20",
+        "poster": "https:\/\/img.lulustream.co\/fpfil4150lxa.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "865",
+    "title": "Analine - 13-11-18",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/18mmfeq2bfdf.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/18mmfeq2bfdf_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6okct56lqwlnogax.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6okct56lqwlnogax.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "157",
+            "name": "Analine",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/18mmfeq2bfdf"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/0pgpwr20xdz8"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "864",
+        "title": "Thayna Santos - 12-11-18",
+        "poster": "https:\/\/img.lulustream.co\/5abivdiwtb9p.jpg"
+    },
+    "next_movie_data": {
+        "id": "866",
+        "title": "Analine - 18-11-18",
+        "poster": "https:\/\/img.lulustream.co\/hx56tvsqz5g7.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

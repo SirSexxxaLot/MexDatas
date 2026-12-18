@@ -1,0 +1,48 @@
+{
+    "id": "1067",
+    "title": "Ana Paula - 29-10-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/urc748qpfdrj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/urc748qpfdrj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/dn558bz8bda565df.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/dn558bz8bda565df.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "196",
+            "name": "Ana Paula",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/urc748qpfdrj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gx2gqevq520s"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1066",
+        "title": "Silvia Santez - 27-10-20",
+        "poster": "https:\/\/img.lulustream.co\/1z6wr0rd35f1.jpg"
+    },
+    "next_movie_data": {
+        "id": "1068",
+        "title": "Vika Borja - 30-10-20",
+        "poster": "https:\/\/img.lulustream.co\/11bf1ljsrcy1.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

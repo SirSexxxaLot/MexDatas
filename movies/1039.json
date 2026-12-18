@@ -1,0 +1,48 @@
+{
+    "id": "1039",
+    "title": "Nekane - 19-09-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/mohknnuez9sz.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/mohknnuez9sz_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/uru5s09mjh4gqu9m.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/uru5s09mjh4gqu9m.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "187",
+            "name": "Nekane",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/mohknnuez9sz"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/md0uxybtkv7j"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1038",
+        "title": "Ana Paula - Janeth Rubio - 18-09-20",
+        "poster": "https:\/\/img.lulustream.co\/ifico2p9yple.jpg"
+    },
+    "next_movie_data": {
+        "id": "1040",
+        "title": "Pamela Rios - Teresa Ferrer - 21-09-20",
+        "poster": "https:\/\/img.lulustream.co\/0uckynbj2ouh.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

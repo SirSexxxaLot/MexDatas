@@ -1,0 +1,48 @@
+{
+    "id": "1099",
+    "title": "Nabi - 05-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/nlxxdw95x3sd.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/nlxxdw95x3sd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/hcsyp950wjahp9ss.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/hcsyp950wjahp9ss.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/nlxxdw95x3sd"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/k7gt2ygfcufr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1098",
+        "title": "Alexandra Paris - 04-12-20",
+        "poster": "https:\/\/img.lulustream.co\/iztuy922wzo3.jpg"
+    },
+    "next_movie_data": {
+        "id": "1100",
+        "title": "Gali Diva - 07-12-20",
+        "poster": "https:\/\/img.lulustream.co\/ynuioz3577nd.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

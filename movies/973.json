@@ -1,0 +1,48 @@
+{
+    "id": "973",
+    "title": "Pamela Rios - 03-06-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/wtkdedeqvxk1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/wtkdedeqvxk1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fdz3r2f45i10llxx.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fdz3r2f45i10llxx.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 22
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/wtkdedeqvxk1"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ftig7ov65uxu"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "972",
+        "title": "Teresa Ferrer - 31-05-20",
+        "poster": "https:\/\/img.lulustream.co\/xmlmwfy2moma.jpg"
+    },
+    "next_movie_data": {
+        "id": "974",
+        "title": "Citah - Pecosa - 05-06-20",
+        "poster": "https:\/\/img.lulustream.co\/nrw4rv1e8usq.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

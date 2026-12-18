@@ -1,0 +1,48 @@
+{
+    "id": "970",
+    "title": "CLaudia Valenzuela - 29-05-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ukmw08wgrcsi.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ukmw08wgrcsi_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/nd7eafdj1i13cmuz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/nd7eafdj1i13cmuz.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "191",
+            "name": "CLaudia Valenzuela",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ukmw08wgrcsi"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ri4uxlx4jklc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "969",
+        "title": "Angie Miller - 27-05-20",
+        "poster": "https:\/\/img.lulustream.co\/r91oumegk9r8.jpg"
+    },
+    "next_movie_data": {
+        "id": "971",
+        "title": "Gali Diva - 30-05-20",
+        "poster": "https:\/\/img.lulustream.co\/l0m6ni57dk9z.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

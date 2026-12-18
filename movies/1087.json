@@ -1,0 +1,48 @@
+{
+    "id": "1087",
+    "title": "Montse - 21-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/t0dbohw7y214.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/t0dbohw7y214_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2ysrtwhwae1ojkfd.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2ysrtwhwae1ojkfd.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/t0dbohw7y214"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/foxozcqtoxaq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1086",
+        "title": "Pecosa - 20-11-20",
+        "poster": "https:\/\/img.lulustream.co\/v9g1kjmedod0.jpg"
+    },
+    "next_movie_data": {
+        "id": "1088",
+        "title": "Vika Borja - 23-11-20",
+        "poster": "https:\/\/img.lulustream.co\/xwn3db7tjz9g.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

@@ -19,13 +19,13 @@
             "id": "74",
             "name": "Analia Lipha",
             "actor_image": "",
-            "movie_count": 13
+            "movie_count": 17
         },
         {
             "id": "92",
             "name": "Angie Miller",
             "actor_image": "",
-            "movie_count": 12
+            "movie_count": 27
         }
     ],
     "sources": [
@@ -61,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/jubkb19015m3.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-08T08:24:49+03:00"
+    "last_updated": "2026-12-18T15:43:46+03:00"
 }

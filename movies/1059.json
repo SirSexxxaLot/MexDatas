@@ -1,0 +1,48 @@
+{
+    "id": "1059",
+    "title": "Valery Garcia - 17-10-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/a9xqufy41r4r.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/a9xqufy41r4r_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3nbhsfkjojoisf3j.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3nbhsfkjojoisf3j.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "206",
+            "name": "Valery Garcia",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/a9xqufy41r4r"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/veerabos82ir"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1058",
+        "title": "Sol Raven - 16-10-20",
+        "poster": "https:\/\/img.lulustream.co\/ankrqfvquqk5.jpg"
+    },
+    "next_movie_data": {
+        "id": "1060",
+        "title": "Silvana Martell - 19-10-20",
+        "poster": "https:\/\/img.lulustream.co\/1yaafoopklwp.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

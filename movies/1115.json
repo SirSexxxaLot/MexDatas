@@ -1,0 +1,48 @@
+{
+    "id": "1115",
+    "title": "Angie Miller - 24-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/krl4rqm7v004.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/krl4rqm7v004_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/hpxvxd9gkm822n1k.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/hpxvxd9gkm822n1k.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/krl4rqm7v004"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3ftq9gw4rq1f"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1114",
+        "title": "Citah - 23-12-20",
+        "poster": "https:\/\/img.lulustream.co\/4v1pphgpfj0k.jpg"
+    },
+    "next_movie_data": {
+        "id": "1116",
+        "title": "Diosa Victoria - 25-12-20",
+        "poster": "https:\/\/img.lulustream.co\/njyv3iymqxiw.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

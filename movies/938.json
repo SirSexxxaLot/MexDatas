@@ -1,0 +1,48 @@
+{
+    "id": "938",
+    "title": "Pamela Rios - 07-03-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/9xugl1ytgn25.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9xugl1ytgn25_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zs1f91bnxjo8b7tu.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zs1f91bnxjo8b7tu.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 22
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9xugl1ytgn25"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/vgf4pbcv3t1q"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "937",
+        "title": "Michel Chika - 05-03-20",
+        "poster": "https:\/\/img.lulustream.co\/x6fd95p8p8mw.jpg"
+    },
+    "next_movie_data": {
+        "id": "939",
+        "title": "Julieta Fraga - 08-03-20",
+        "poster": "https:\/\/img.lulustream.co\/xj52vih049bj.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

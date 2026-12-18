@@ -1,0 +1,48 @@
+{
+    "id": "901",
+    "title": "Mariana Matrix - 30-09-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/l4rj1w3mseym.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/l4rj1w3mseym_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fg3opfeq1aqbwt8y.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fg3opfeq1aqbwt8y.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "165",
+            "name": "Mariana Martix",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/l4rj1w3mseym"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/hf6f77ozg6mg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "900",
+        "title": "Valeria Quintana - 21-09-19",
+        "poster": "https:\/\/img.lulustream.co\/pq9wh8pw7wf3.jpg"
+    },
+    "next_movie_data": {
+        "id": "902",
+        "title": "Gali Diva - 02-10-19",
+        "poster": "https:\/\/imgds.net\/snaps\/v5fv13ldk25e2l6w.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

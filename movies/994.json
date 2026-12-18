@@ -1,0 +1,48 @@
+{
+    "id": "994",
+    "title": "Mei Conejo - 13-07-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/yf0nydqfmt1l.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/yf0nydqfmt1l_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ay2vxsv6p9fyk916.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ay2vxsv6p9fyk916.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "195",
+            "name": "Mei Cornejo",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/yf0nydqfmt1l"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/rspf9nim4u4p"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "993",
+        "title": "Nekane - 11-07-20",
+        "poster": "https:\/\/img.lulustream.co\/zf1rm2jc0for.jpg"
+    },
+    "next_movie_data": {
+        "id": "995",
+        "title": "Teresa Ferrer - 15-07-20",
+        "poster": "https:\/\/img.lulustream.co\/eebgi7sv1tbt.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

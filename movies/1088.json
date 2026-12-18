@@ -1,0 +1,48 @@
+{
+    "id": "1088",
+    "title": "Vika Borja - 23-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/xwn3db7tjz9g.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/xwn3db7tjz9g_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/buew5nwgfsrhub5b.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/buew5nwgfsrhub5b.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 14
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/xwn3db7tjz9g"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/kq9s95n5j1y7"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1087",
+        "title": "Montse - 21-11-20",
+        "poster": "https:\/\/img.lulustream.co\/t0dbohw7y214.jpg"
+    },
+    "next_movie_data": {
+        "id": "1089",
+        "title": "Teresa Ferrer - 24-11-20",
+        "poster": "https:\/\/img.lulustream.co\/g153eyw0mcu1.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

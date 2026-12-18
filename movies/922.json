@@ -1,0 +1,48 @@
+{
+    "id": "922",
+    "title": "Pamela Rios - 15-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/f3t9civqwh1l.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/f3t9civqwh1l_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/oxaou7h2b8764sng.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/oxaou7h2b8764sng.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 22
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/f3t9civqwh1l"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/98519mxgbcw6"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "921",
+        "title": "Silvia Santez - Teresa Ferrer - 11-01-20",
+        "poster": "https:\/\/img.lulustream.co\/vn0kn6ywkcar.jpg"
+    },
+    "next_movie_data": {
+        "id": "923",
+        "title": "Nicole Stark - 17-01-20",
+        "poster": "https:\/\/img.lulustream.co\/fr9hc34z58sd.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

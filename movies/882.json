@@ -1,0 +1,48 @@
+{
+    "id": "882",
+    "title": "Teresa Ferrer - 05-06-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ykk35fm5ktim.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ykk35fm5ktim_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fnf90io5laf1eqgn.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fnf90io5laf1eqgn.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ykk35fm5ktim"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9iwls43mhup6"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "881",
+        "title": "Teresa Ferrer - Angie Miller - 06-05-19",
+        "poster": "https:\/\/img.lulustream.co\/imju4aa4ncv7.jpg"
+    },
+    "next_movie_data": {
+        "id": "883",
+        "title": "Teresa Ferrer - Janeth Rubio - 14-06-19",
+        "poster": "https:\/\/img.lulustream.co\/27g1bpamfo5e.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

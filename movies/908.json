@@ -1,0 +1,48 @@
+{
+    "id": "908",
+    "title": "Mariana Martix - 05-11-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/2zu47bqi9f44.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/2zu47bqi9f44_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/hbivupqjw8uuhvfa.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/hbivupqjw8uuhvfa.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "165",
+            "name": "Mariana Martix",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/2zu47bqi9f44"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/x0n1lgfv98sf"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "907",
+        "title": "Teresa Ferrer - 26-10-19",
+        "poster": "https:\/\/img.lulustream.co\/h53289s5bei3.jpg"
+    },
+    "next_movie_data": {
+        "id": "909",
+        "title": "Teresa Ferrer - 09-11-19",
+        "poster": "https:\/\/img.lulustream.co\/ssx6vgk77rqj.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

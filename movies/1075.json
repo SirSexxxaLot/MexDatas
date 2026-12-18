@@ -1,0 +1,48 @@
+{
+    "id": "1075",
+    "title": "Kathalina Lopez - 07-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/zq01p9pzo6dn.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/zq01p9pzo6dn_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pnpmpk5hvuf7qosi.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pnpmpk5hvuf7qosi.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "212",
+            "name": "Kathalina Lopez",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/zq01p9pzo6dn"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8h2rxmyciqfy"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1074",
+        "title": "Citah - 06-11-20",
+        "poster": "https:\/\/img.lulustream.co\/1khrcbi4jhit.jpg"
+    },
+    "next_movie_data": {
+        "id": "1076",
+        "title": "Vika Borja - 09-11-20",
+        "poster": "https:\/\/img.lulustream.co\/jnqtva2s1wlt.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

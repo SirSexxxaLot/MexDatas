@@ -1,0 +1,48 @@
+{
+    "id": "936",
+    "title": "Mariana Martix - 02-03-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/9drrblubepur.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9drrblubepur_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/axidvrys4uionk7f.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/axidvrys4uionk7f.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "165",
+            "name": "Mariana Martix",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9drrblubepur"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yh944uhc4krv"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "935",
+        "title": "Pamela Rios - 28-02-20",
+        "poster": "https:\/\/img.lulustream.co\/fmcrv92fpzfx.jpg"
+    },
+    "next_movie_data": {
+        "id": "937",
+        "title": "Michel Chika - 05-03-20",
+        "poster": "https:\/\/img.lulustream.co\/x6fd95p8p8mw.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

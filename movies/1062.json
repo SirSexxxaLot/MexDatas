@@ -1,0 +1,48 @@
+{
+    "id": "1062",
+    "title": "Sasha Ur - 22-10-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/jr3qwgny0dkd.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/jr3qwgny0dkd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/jpgv10plpl38ogj5.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/jpgv10plpl38ogj5.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "207",
+            "name": "Sasha Ur",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/jr3qwgny0dkd"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bqcb5g5goyx0"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1061",
+        "title": "Ana Paula - 20-10-20",
+        "poster": "https:\/\/img.lulustream.co\/rs1zc1udj4os.jpg"
+    },
+    "next_movie_data": {
+        "id": "1063",
+        "title": "Diosa Victoria - 23-10-20",
+        "poster": "https:\/\/img.lulustream.co\/1lr2hv4nz0xm.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

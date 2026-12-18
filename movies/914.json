@@ -1,0 +1,48 @@
+{
+    "id": "914",
+    "title": "Lia Ponce - 10-12-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/8epqxwhnwuf5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8epqxwhnwuf5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kxboq84icoj7ss13.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kxboq84icoj7ss13.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "176",
+            "name": "Lia Ponce",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8epqxwhnwuf5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/90r4oobz2wna"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "913",
+        "title": "Gali Diva - 07-12-19",
+        "poster": "https:\/\/img.lulustream.co\/gz9f4fzzbxd4.jpg"
+    },
+    "next_movie_data": {
+        "id": "915",
+        "title": "Sabana Gold - 21-12-19",
+        "poster": "https:\/\/img.lulustream.co\/t7wjozibd0hu.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

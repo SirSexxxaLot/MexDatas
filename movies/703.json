@@ -19,13 +19,13 @@
             "id": "55",
             "name": "Gali Diva",
             "actor_image": "",
-            "movie_count": 40
+            "movie_count": 54
         },
         {
             "id": "58",
             "name": "Sol Raven",
             "actor_image": "",
-            "movie_count": 15
+            "movie_count": 20
         }
     ],
     "sources": [
@@ -61,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/6mz0mvilpn2k.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-08T08:24:48+03:00"
+    "last_updated": "2026-12-18T15:43:46+03:00"
 }

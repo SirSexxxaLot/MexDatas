@@ -1,0 +1,48 @@
+{
+    "id": "918",
+    "title": "Tatiana - 03-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/8paj5d9tquki.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8paj5d9tquki_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/r6rm8bazgj59r7nf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/r6rm8bazgj59r7nf.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "161",
+            "name": "Tatiana",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8paj5d9tquki"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tahh3u4tjqpr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "917",
+        "title": "Teresa Ferrer - Silvia Santez - 30-12-19",
+        "poster": "https:\/\/img.lulustream.co\/uzgvvhq6byhh.jpg"
+    },
+    "next_movie_data": {
+        "id": "919",
+        "title": "Pamela Rios - 06-01-20",
+        "poster": "https:\/\/img.lulustream.co\/fh6ll1oevtqe.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

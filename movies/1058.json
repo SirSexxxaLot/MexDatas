@@ -1,0 +1,48 @@
+{
+    "id": "1058",
+    "title": "Sol Raven - 16-10-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ankrqfvquqk5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ankrqfvquqk5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/7e1ajl7yeg96oi0c.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/7e1ajl7yeg96oi0c.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ankrqfvquqk5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/7z65r6lomtq2"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1057",
+        "title": "Vika Borja - 15-10-20",
+        "poster": "https:\/\/img.lulustream.co\/g7oeklu4hyha.jpg"
+    },
+    "next_movie_data": {
+        "id": "1059",
+        "title": "Valery Garcia - 17-10-20",
+        "poster": "https:\/\/img.lulustream.co\/a9xqufy41r4r.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

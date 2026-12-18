@@ -1,0 +1,48 @@
+{
+    "id": "870",
+    "title": "Pamela Rios - 11-12-18",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/kqr8lsr5njlv.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/kqr8lsr5njlv_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rmajal0sb4e6lzqm.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rmajal0sb4e6lzqm.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 22
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/kqr8lsr5njlv"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gkjr8xpbq823"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "869",
+        "title": "Amia Miley - 09-12-18",
+        "poster": "https:\/\/img.lulustream.co\/vx2sycua7l1w.jpg"
+    },
+    "next_movie_data": {
+        "id": "871",
+        "title": "Isis Love - 13-12-18",
+        "poster": "https:\/\/img.lulustream.co\/8d01esai60ud.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

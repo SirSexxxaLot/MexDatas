@@ -1,0 +1,48 @@
+{
+    "id": "923",
+    "title": "Nicole Stark - 17-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/fr9hc34z58sd.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/fr9hc34z58sd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/bxo8biv19jx81gol.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/bxo8biv19jx81gol.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "179",
+            "name": "Nicole Stark",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/fr9hc34z58sd"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ah2gdtvm0fwr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "922",
+        "title": "Pamela Rios - 15-01-20",
+        "poster": "https:\/\/img.lulustream.co\/f3t9civqwh1l.jpg"
+    },
+    "next_movie_data": {
+        "id": "924",
+        "title": "Teresa Ferrer - Marian Franco - 21-01-20",
+        "poster": "https:\/\/img.lulustream.co\/ooeuf4bnsl1q.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

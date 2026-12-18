@@ -1,0 +1,49 @@
+{
+    "id": "1121",
+    "title": "Angie Miller - Diosa Victoria - 31-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/sshnwp09ye9m.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/sshnwp09ye9m_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/tms7bc0o3hrlxv57.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/tms7bc0o3hrlxv57.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 27
+        },
+        {
+            "id": "208",
+            "name": "Diosa Victoria",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/sshnwp09ye9m"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/k3ik9c97zes2"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1120",
+        "title": "Vika Borja - 30-12-20",
+        "poster": "https:\/\/img.lulustream.co\/dxcijlambk6e.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

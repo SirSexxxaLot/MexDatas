@@ -1,0 +1,48 @@
+{
+    "id": "930",
+    "title": "Penny Love - 05-02-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/9bkiu271wl95.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9bkiu271wl95_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/n8nrva7gxmnx8xws.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/n8nrva7gxmnx8xws.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "181",
+            "name": "Penny Love",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9bkiu271wl95"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/zobiotqo436j"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "929",
+        "title": "Teresa Ferrer - 02-02-20",
+        "poster": "https:\/\/img.lulustream.co\/r9b9d5bld0fa.jpg"
+    },
+    "next_movie_data": {
+        "id": "931",
+        "title": "Gali Diva - 13-02-20",
+        "poster": "https:\/\/img.lulustream.co\/ljkhjxgs5u4g.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

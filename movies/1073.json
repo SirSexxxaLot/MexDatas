@@ -1,0 +1,48 @@
+{
+    "id": "1073",
+    "title": "Teresa Ferrer - 05-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/822ejzq5fjgk.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/822ejzq5fjgk_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pysdj56fghyp2s3y.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pysdj56fghyp2s3y.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/822ejzq5fjgk"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gug03lchriwg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1072",
+        "title": "Lilyana - 04-11-20",
+        "poster": "https:\/\/img.lulustream.co\/it0apacfyu6j.jpg"
+    },
+    "next_movie_data": {
+        "id": "1074",
+        "title": "Citah - 06-11-20",
+        "poster": "https:\/\/img.lulustream.co\/1khrcbi4jhit.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

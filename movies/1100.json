@@ -1,0 +1,48 @@
+{
+    "id": "1100",
+    "title": "Gali Diva - 07-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ynuioz3577nd.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ynuioz3577nd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/awkor3k0um605ucd.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/awkor3k0um605ucd.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 54
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ynuioz3577nd"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/31avd6lh5jqp"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1099",
+        "title": "Nabi - 05-12-20",
+        "poster": "https:\/\/img.lulustream.co\/nlxxdw95x3sd.jpg"
+    },
+    "next_movie_data": {
+        "id": "1101",
+        "title": "Teresa Ferrer - 08-12-20",
+        "poster": "https:\/\/img.lulustream.co\/trmqd04kbsjs.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

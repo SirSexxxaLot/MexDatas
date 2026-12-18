@@ -1,0 +1,48 @@
+{
+    "id": "851",
+    "title": "Monica Valeria - 21-02-18",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/z835jcqioe4n.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/z835jcqioe4n_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3zstj8pv7hzr3tva.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3zstj8pv7hzr3tva.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "148",
+            "name": "Monica Valeria",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/z835jcqioe4n"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qe9z5ztuhj1j"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "850",
+        "title": "Roxana Susterman - 02-01-18",
+        "poster": "https:\/\/img.lulustream.co\/3y5tn49bzc94.jpg"
+    },
+    "next_movie_data": {
+        "id": "852",
+        "title": "Pamela Rios - 24-02-18",
+        "poster": "https:\/\/img.lulustream.co\/yjelwk2nk2am.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

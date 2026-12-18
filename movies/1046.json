@@ -1,0 +1,48 @@
+{
+    "id": "1046",
+    "title": "Sol Raven - 29-09-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/42tn6ryto5nj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/42tn6ryto5nj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/z0pgom6mxgq6yre1.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/z0pgom6mxgq6yre1.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/42tn6ryto5nj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/0slhu35nk9vu"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1045",
+        "title": "Vika Borja - 28-09-20",
+        "poster": "https:\/\/img.lulustream.co\/b5ft5p5zwtro.jpg"
+    },
+    "next_movie_data": {
+        "id": "1047",
+        "title": "Emily Pink - 01-10-20",
+        "poster": "https:\/\/img.lulustream.co\/7ua9j7lf6cgh.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

@@ -1,0 +1,54 @@
+{
+    "id": "1040",
+    "title": "Pamela Rios - Teresa Ferrer - 21-09-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/0uckynbj2ouh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/0uckynbj2ouh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3gkjh2tjyhrzodib.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3gkjh2tjyhrzodib.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 22
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/0uckynbj2ouh"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/i8hniki5tbd9"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1039",
+        "title": "Nekane - 19-09-20",
+        "poster": "https:\/\/img.lulustream.co\/mohknnuez9sz.jpg"
+    },
+    "next_movie_data": {
+        "id": "1041",
+        "title": "Sofia Caimanes - 22-09-20",
+        "poster": "https:\/\/img.lulustream.co\/d3l9s32b9a0m.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

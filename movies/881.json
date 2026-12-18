@@ -1,0 +1,54 @@
+{
+    "id": "881",
+    "title": "Teresa Ferrer - Angie Miller - 06-05-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/imju4aa4ncv7.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/imju4aa4ncv7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/z2h4vlzc9ku0jzks.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/z2h4vlzc9ku0jzks.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 27
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/imju4aa4ncv7"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ct3s91mk97ob"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "880",
+        "title": "Veronica Rodriguez - 09-04-19",
+        "poster": "https:\/\/img.lulustream.co\/9y5b4xvh267n.jpg"
+    },
+    "next_movie_data": {
+        "id": "882",
+        "title": "Teresa Ferrer - 05-06-19",
+        "poster": "https:\/\/img.lulustream.co\/ykk35fm5ktim.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

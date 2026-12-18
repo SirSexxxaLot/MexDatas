@@ -1,0 +1,48 @@
+{
+    "id": "1002",
+    "title": "Janeth Rubio - 27-07-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/p06u0l4slk73.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/p06u0l4slk73_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kfuvhiwhns79l8cw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kfuvhiwhns79l8cw.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "170",
+            "name": "Janeth Rubio",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/p06u0l4slk73"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/2mq8hjhghtb9"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1001",
+        "title": "Kesha Ortega - Sheila Ortega - 25-07-20",
+        "poster": "https:\/\/img.lulustream.co\/wn3naaupvhvr.jpg"
+    },
+    "next_movie_data": {
+        "id": "1003",
+        "title": "Vika Borja - 29-07-20",
+        "poster": "https:\/\/img.lulustream.co\/e8dry5cp403q.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

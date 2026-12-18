@@ -1,0 +1,48 @@
+{
+    "id": "866",
+    "title": "Analine - 18-11-18",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/hx56tvsqz5g7.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/hx56tvsqz5g7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2yktweady1ksxopv.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2yktweady1ksxopv.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "157",
+            "name": "Analine",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/hx56tvsqz5g7"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/23toq12z8hne"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "865",
+        "title": "Analine - 13-11-18",
+        "poster": "https:\/\/img.lulustream.co\/18mmfeq2bfdf.jpg"
+    },
+    "next_movie_data": {
+        "id": "867",
+        "title": "Roxy Panther - 23-11-18",
+        "poster": "https:\/\/img.lulustream.co\/qy12iplpl3gp.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

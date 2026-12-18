@@ -1,0 +1,54 @@
+{
+    "id": "946",
+    "title": "Angie Miller - Penny Love - 04-04-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/gdl4r72j7nmb.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/gdl4r72j7nmb_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/8lcidtblwhc26rw2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/8lcidtblwhc26rw2.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 27
+        },
+        {
+            "id": "181",
+            "name": "Penny Love",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/gdl4r72j7nmb"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/y4vz8m24sp8a"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "945",
+        "title": "Sabana Gold - 31-03-20",
+        "poster": "https:\/\/img.lulustream.co\/uwvabmsd6bfe.jpg"
+    },
+    "next_movie_data": {
+        "id": "947",
+        "title": "Ashley Grey - 06-04-20",
+        "poster": "https:\/\/img.lulustream.co\/6uquj7u5my12.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "975",
+    "title": "Sophie Dee - 06-06-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/rq5es6ils85p.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/rq5es6ils85p_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kl78fnyajhc1a1gc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kl78fnyajhc1a1gc.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "192",
+            "name": "Sophie Dee",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/rq5es6ils85p"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d69ai7y9ff4j"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "974",
+        "title": "Citah - Pecosa - 05-06-20",
+        "poster": "https:\/\/img.lulustream.co\/nrw4rv1e8usq.jpg"
+    },
+    "next_movie_data": {
+        "id": "976",
+        "title": "Julieta Venus - Teresa Ferrer - 08-06-20",
+        "poster": "https:\/\/img.lulustream.co\/v2tn30qwz7bv.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

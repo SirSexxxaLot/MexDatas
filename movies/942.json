@@ -1,0 +1,48 @@
+{
+    "id": "942",
+    "title": "Teresa Ferrer - 26-03-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/d3gz1motjfw5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/d3gz1motjfw5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6mf4ocsxd11sculr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6mf4ocsxd11sculr.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/d3gz1motjfw5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/evu3ikh87hbr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "941",
+        "title": "Teresa Ferrer - 25-03-20",
+        "poster": "https:\/\/img.lulustream.co\/fpfil4150lxa.jpg"
+    },
+    "next_movie_data": {
+        "id": "943",
+        "title": "Salome Gil - 27-03-20",
+        "poster": "https:\/\/img.lulustream.co\/zlz5gjlcjtg2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1114",
+    "title": "Citah - 23-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/4v1pphgpfj0k.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/4v1pphgpfj0k_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/imq4jhrk9dsarwof.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/imq4jhrk9dsarwof.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/4v1pphgpfj0k"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/cezjm1p5kqoi"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1113",
+        "title": "Alexandra Paris - 22-12-20",
+        "poster": "https:\/\/img.lulustream.co\/xbyyft0kfqem.jpg"
+    },
+    "next_movie_data": {
+        "id": "1115",
+        "title": "Angie Miller - 24-12-20",
+        "poster": "https:\/\/img.lulustream.co\/krl4rqm7v004.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

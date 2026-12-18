@@ -1,0 +1,48 @@
+{
+    "id": "960",
+    "title": "Salome Gil - 06-05-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/9lfpv80n7psc.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9lfpv80n7psc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/r6n1d39cptvrym0j.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/r6n1d39cptvrym0j.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "82",
+            "name": "Salome Gil",
+            "actor_image": "",
+            "movie_count": 18
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9lfpv80n7psc"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xli5h7tg3a2z"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "959",
+        "title": "Nekane - 04-05-20",
+        "poster": "https:\/\/img.lulustream.co\/i67vsa8j9weq.jpg"
+    },
+    "next_movie_data": {
+        "id": "961",
+        "title": "Gali Diva - Penny Love - 08-05-20",
+        "poster": "https:\/\/img.lulustream.co\/kf7l05icptwg.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "905",
+    "title": "Valeria Quintana - 15-10-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/veadjxif8f4h.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/veadjxif8f4h_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2nla7wr7enct0u4i.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2nla7wr7enct0u4i.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "174",
+            "name": "Valeria Quintana",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/veadjxif8f4h"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/iq1lb9m8wso0"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "904",
+        "title": "Teresa Ferrer - 08-10-19",
+        "poster": "https:\/\/img.lulustream.co\/cfq3i2kdzg6p.jpg"
+    },
+    "next_movie_data": {
+        "id": "906",
+        "title": "Alexandra Paris - Pamela Rios - 17-10-19",
+        "poster": "https:\/\/img.lulustream.co\/49706lxon12q.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

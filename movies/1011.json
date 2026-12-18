@@ -1,0 +1,54 @@
+{
+    "id": "1011",
+    "title": "Teresa Ferrer - Vika Borja - 11-08-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/8hzwxdcilnc8.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8hzwxdcilnc8_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2fy98914bkburzi8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2fy98914bkburzi8.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 14
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8hzwxdcilnc8"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dbg0kt86o6u2"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1010",
+        "title": "Alexandra Paris - 10-08-20",
+        "poster": "https:\/\/img.lulustream.co\/ofjz5m5h2kga.jpg"
+    },
+    "next_movie_data": {
+        "id": "1012",
+        "title": "Janeth Rubio - 13-08-20",
+        "poster": "https:\/\/img.lulustream.co\/mlp6qsfefamg.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

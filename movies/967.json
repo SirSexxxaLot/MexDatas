@@ -1,0 +1,48 @@
+{
+    "id": "967",
+    "title": "Apolonia Lapiedra - 23-05-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/34cew7umlu4a.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/34cew7umlu4a_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/bem0pkksuacfbpoa.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/bem0pkksuacfbpoa.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "189",
+            "name": "Apolonia Lapiedra",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/34cew7umlu4a"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/4y5o3im6zn7k"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "966",
+        "title": "Salome Gil - 22-05-20",
+        "poster": "https:\/\/img.lulustream.co\/n7emwmqhm96j.jpg"
+    },
+    "next_movie_data": {
+        "id": "968",
+        "title": "Julieta Venus - 25-05-20",
+        "poster": "https:\/\/img.lulustream.co\/ngxxf36u4ame.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

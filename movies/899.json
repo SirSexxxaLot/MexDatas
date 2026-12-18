@@ -1,0 +1,49 @@
+{
+    "id": "899",
+    "title": "Alexandra Paris - 15-09-19",
+    "year": 2026,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/z8d81ndu5iyr.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/z8d81ndu5iyr_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/u9oc1pmrmlkz0ukd.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/u9oc1pmrmlkz0ukd.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "49",
+            "name": "Alexandra Paris",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/z8d81ndu5iyr"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/axa6il8x0lrf"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "898",
+        "title": "Mariana Martix - 06-09-19",
+        "poster": "https:\/\/img.lulustream.co\/y7clbag83ai9.jpg"
+    },
+    "next_movie_data": {
+        "id": "900",
+        "title": "Valeria Quintana - 21-09-19",
+        "poster": "https:\/\/img.lulustream.co\/pq9wh8pw7wf3.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

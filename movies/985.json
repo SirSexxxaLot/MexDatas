@@ -1,0 +1,48 @@
+{
+    "id": "985",
+    "title": "Mei Cornejo - 27-06-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/5ehj7n15fsbz.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/5ehj7n15fsbz_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6j7ve89sol8i4sj8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6j7ve89sol8i4sj8.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "195",
+            "name": "Mei Cornejo",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/5ehj7n15fsbz"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/0fy84852atad"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "984",
+        "title": "Citah - Pecosa - 26-06-20",
+        "poster": "https:\/\/img.lulustream.co\/7b4yl665mqvo.jpg"
+    },
+    "next_movie_data": {
+        "id": "986",
+        "title": "Gali Diva - 29-06-20",
+        "poster": "https:\/\/img.lulustream.co\/q3lzaccrzmvl.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

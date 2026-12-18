@@ -1,0 +1,48 @@
+{
+    "id": "1090",
+    "title": "Kathalina Lopez - 25-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/kn3ahzkkmk4r.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/kn3ahzkkmk4r_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/yjd91wo1xkd5ins3.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/yjd91wo1xkd5ins3.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "212",
+            "name": "Kathalina Lopez",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/kn3ahzkkmk4r"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/j8th54b1iiz3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1089",
+        "title": "Teresa Ferrer - 24-11-20",
+        "poster": "https:\/\/img.lulustream.co\/g153eyw0mcu1.jpg"
+    },
+    "next_movie_data": {
+        "id": "1091",
+        "title": "Sasha Ur - 25-11-20",
+        "poster": "https:\/\/img.lulustream.co\/b6yvl62yytj4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

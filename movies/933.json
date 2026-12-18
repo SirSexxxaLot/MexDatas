@@ -1,0 +1,54 @@
+{
+    "id": "933",
+    "title": "Janeth Rubio - Mariana Martix - 18-02-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/pb3a3hoc08bi.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/pb3a3hoc08bi_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rq5yl5ck5ykqdmvz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rq5yl5ck5ykqdmvz.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "165",
+            "name": "Mariana Martix",
+            "actor_image": "",
+            "movie_count": 7
+        },
+        {
+            "id": "170",
+            "name": "Janeth Rubio",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/pb3a3hoc08bi"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/fy6rwamva2zl"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "932",
+        "title": "Julieta Fraga - 14-02-20",
+        "poster": "https:\/\/img.lulustream.co\/bs4imdrxqm7z.jpg"
+    },
+    "next_movie_data": {
+        "id": "934",
+        "title": "Penny Love - 20-02-20",
+        "poster": "https:\/\/img.lulustream.co\/r52g0b1ql66k.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "861",
+    "title": "Angelina Crow - 06-10-18",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/nyciwunw2te1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/nyciwunw2te1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/msu7fwyb6bxezzka.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/msu7fwyb6bxezzka.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "153",
+            "name": "Angelina Crow",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/nyciwunw2te1"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/7pwxnkq71p35"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "860",
+        "title": "Rebecca Linares - 14-09-18",
+        "poster": "https:\/\/img.lulustream.co\/3axp96jk4d70.jpg"
+    },
+    "next_movie_data": {
+        "id": "862",
+        "title": "Roxy Panther - 02-11-18",
+        "poster": "https:\/\/img.lulustream.co\/efjjqaglb93r.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

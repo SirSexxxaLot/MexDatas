@@ -1,0 +1,48 @@
+{
+    "id": "1068",
+    "title": "Vika Borja - 30-10-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/11bf1ljsrcy1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/11bf1ljsrcy1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/v620ofbfewtf9kk4.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/v620ofbfewtf9kk4.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 14
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/11bf1ljsrcy1"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/vlqnalrxe7pq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1067",
+        "title": "Ana Paula - 29-10-20",
+        "poster": "https:\/\/img.lulustream.co\/urc748qpfdrj.jpg"
+    },
+    "next_movie_data": {
+        "id": "1069",
+        "title": "Sol Raven - 31-10-20",
+        "poster": "https:\/\/img.lulustream.co\/e77z58z4ct2h.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

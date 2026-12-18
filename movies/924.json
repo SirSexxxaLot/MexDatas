@@ -1,0 +1,54 @@
+{
+    "id": "924",
+    "title": "Teresa Ferrer - Marian Franco - 21-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ooeuf4bnsl1q.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ooeuf4bnsl1q_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/x8xop03q1r1xezzh.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/x8xop03q1r1xezzh.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        },
+        {
+            "id": "180",
+            "name": "Marian Franco",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ooeuf4bnsl1q"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3hizi0962zp3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "923",
+        "title": "Nicole Stark - 17-01-20",
+        "poster": "https:\/\/img.lulustream.co\/fr9hc34z58sd.jpg"
+    },
+    "next_movie_data": {
+        "id": "925",
+        "title": "Naomi Hernandez - 23-01-20",
+        "poster": "https:\/\/img.lulustream.co\/af3urhaxh9bg.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

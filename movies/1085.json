@@ -1,0 +1,48 @@
+{
+    "id": "1085",
+    "title": "Ana Paula - 19-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/tmkgw3nn2rdr.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/tmkgw3nn2rdr_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/5243c0l13gnw6dkb.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/5243c0l13gnw6dkb.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "196",
+            "name": "Ana Paula",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/tmkgw3nn2rdr"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6k51vkgggek4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1084",
+        "title": "Sol Raven - 18-11-20",
+        "poster": "https:\/\/img.lulustream.co\/uw8qsyxlq3dz.jpg"
+    },
+    "next_movie_data": {
+        "id": "1086",
+        "title": "Pecosa - 20-11-20",
+        "poster": "https:\/\/img.lulustream.co\/v9g1kjmedod0.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "919",
+    "title": "Pamela Rios - 06-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/fh6ll1oevtqe.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/fh6ll1oevtqe_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/942w9p95vn11i31z.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/942w9p95vn11i31z.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 22
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/fh6ll1oevtqe"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ct07hvum3q9z"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "918",
+        "title": "Tatiana - 03-01-20",
+        "poster": "https:\/\/img.lulustream.co\/8paj5d9tquki.jpg"
+    },
+    "next_movie_data": {
+        "id": "920",
+        "title": "Naomi Hernandez - 09-01-20",
+        "poster": "https:\/\/img.lulustream.co\/lq1ur4589us1.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

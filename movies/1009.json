@@ -1,0 +1,48 @@
+{
+    "id": "1009",
+    "title": "Nekane - 07-08-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/rdea3qxqxo1x.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/rdea3qxqxo1x_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/u10nja85w9e7b8nl.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/u10nja85w9e7b8nl.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "187",
+            "name": "Nekane",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/rdea3qxqxo1x"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mpiz6f6337lc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1008",
+        "title": "Silvia Santez - 06-08-20",
+        "poster": "https:\/\/img.lulustream.co\/sp2dn72u0hnb.jpg"
+    },
+    "next_movie_data": {
+        "id": "1010",
+        "title": "Alexandra Paris - 10-08-20",
+        "poster": "https:\/\/img.lulustream.co\/ofjz5m5h2kga.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

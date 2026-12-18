@@ -1,0 +1,48 @@
+{
+    "id": "1007",
+    "title": "Lidia Santana - 05-08-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/8a0prylqu9ep.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8a0prylqu9ep_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/15qosema6xdfsrfi.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/15qosema6xdfsrfi.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "200",
+            "name": "Lidia Santana",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8a0prylqu9ep"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ou3ccsyhc6z0"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1006",
+        "title": "Angie Miller - 03-08-20",
+        "poster": "https:\/\/img.lulustream.co\/17dwd6ujalql.jpg"
+    },
+    "next_movie_data": {
+        "id": "1008",
+        "title": "Silvia Santez - 06-08-20",
+        "poster": "https:\/\/img.lulustream.co\/sp2dn72u0hnb.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "915",
+    "title": "Sabana Gold - 21-12-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/t7wjozibd0hu.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/t7wjozibd0hu_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1zhbeqt61ylwbqc9.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1zhbeqt61ylwbqc9.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "177",
+            "name": "Sabana Gold",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/t7wjozibd0hu"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dnlnvw7ubk86"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "914",
+        "title": "Lia Ponce - 10-12-19",
+        "poster": "https:\/\/img.lulustream.co\/8epqxwhnwuf5.jpg"
+    },
+    "next_movie_data": {
+        "id": "916",
+        "title": "Teresa Ferrer - 23-12-19",
+        "poster": "https:\/\/img.lulustream.co\/39nmg92q6d4c.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

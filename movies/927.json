@@ -1,0 +1,48 @@
+{
+    "id": "927",
+    "title": "Arlet - 27-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/24ryfv0r1k1z.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/24ryfv0r1k1z_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ni4g4upmohognn7v.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ni4g4upmohognn7v.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "182",
+            "name": "Arlet",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/24ryfv0r1k1z"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ztjkcsg9mbpk"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "926",
+        "title": "Penny Love - 25-01-20",
+        "poster": "https:\/\/img.lulustream.co\/hu0438i6gc7h.jpg"
+    },
+    "next_movie_data": {
+        "id": "928",
+        "title": "Julieta Fraga - 29-01-20",
+        "poster": "https:\/\/img.lulustream.co\/fhkdr4o3hqp7.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

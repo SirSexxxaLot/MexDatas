@@ -1,0 +1,48 @@
+{
+    "id": "945",
+    "title": "Sabana Gold - 31-03-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/uwvabmsd6bfe.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/uwvabmsd6bfe_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/q4loktwq2j4rsaum.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/q4loktwq2j4rsaum.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "177",
+            "name": "Sabana Gold",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/uwvabmsd6bfe"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tzga676al8q1"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "944",
+        "title": "Kourtney Love - 28-03-20",
+        "poster": "https:\/\/img.lulustream.co\/66tk2zvliu4x.jpg"
+    },
+    "next_movie_data": {
+        "id": "946",
+        "title": "Angie Miller - Penny Love - 04-04-20",
+        "poster": "https:\/\/img.lulustream.co\/gdl4r72j7nmb.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

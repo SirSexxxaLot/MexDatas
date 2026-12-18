@@ -1,0 +1,41 @@
+{
+    "id": "969",
+    "title": "Angie Miller - 27-05-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/r91oumegk9r8.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/r91oumegk9r8_x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/r91oumegk9r8"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "968",
+        "title": "Julieta Venus - 25-05-20",
+        "poster": "https:\/\/img.lulustream.co\/ngxxf36u4ame.jpg"
+    },
+    "next_movie_data": {
+        "id": "970",
+        "title": "CLaudia Valenzuela - 29-05-20",
+        "poster": "https:\/\/img.lulustream.co\/ukmw08wgrcsi.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

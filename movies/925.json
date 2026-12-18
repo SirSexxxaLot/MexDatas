@@ -1,0 +1,48 @@
+{
+    "id": "925",
+    "title": "Naomi Hernandez - 23-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/af3urhaxh9bg.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/af3urhaxh9bg_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/g3alt7yu70lzkmd5.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/g3alt7yu70lzkmd5.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "178",
+            "name": "Naomi Hernandez",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/af3urhaxh9bg"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/35bxnxovpod7"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "924",
+        "title": "Teresa Ferrer - Marian Franco - 21-01-20",
+        "poster": "https:\/\/img.lulustream.co\/ooeuf4bnsl1q.jpg"
+    },
+    "next_movie_data": {
+        "id": "926",
+        "title": "Penny Love - 25-01-20",
+        "poster": "https:\/\/img.lulustream.co\/hu0438i6gc7h.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1026",
+    "title": "Alexandra Paris - 01-09-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/bj9m9fut9dme.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/bj9m9fut9dme_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/bt21176f8kp2npya.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/bt21176f8kp2npya.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "49",
+            "name": "Alexandra Paris",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/bj9m9fut9dme"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d9a2y0vz5654"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1025",
+        "title": "Teresa Ferrer - 31-08-20",
+        "poster": "https:\/\/img.lulustream.co\/ojnv9l5ktwun.jpg"
+    },
+    "next_movie_data": {
+        "id": "1027",
+        "title": "Ana Paula - 02-09-20",
+        "poster": "https:\/\/img.lulustream.co\/bhy3ectypudz.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

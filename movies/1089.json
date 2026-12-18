@@ -1,0 +1,48 @@
+{
+    "id": "1089",
+    "title": "Teresa Ferrer - 24-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/g153eyw0mcu1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/g153eyw0mcu1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/a5n9uxy3qt5fzubn.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/a5n9uxy3qt5fzubn.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/g153eyw0mcu1"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/drocgbxw9xek"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1088",
+        "title": "Vika Borja - 23-11-20",
+        "poster": "https:\/\/img.lulustream.co\/xwn3db7tjz9g.jpg"
+    },
+    "next_movie_data": {
+        "id": "1090",
+        "title": "Kathalina Lopez - 25-11-20",
+        "poster": "https:\/\/img.lulustream.co\/kn3ahzkkmk4r.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

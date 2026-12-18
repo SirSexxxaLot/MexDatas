@@ -1,0 +1,48 @@
+{
+    "id": "894",
+    "title": "Helena Danae - 15-08-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/mq8k24hg9sgu.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/mq8k24hg9sgu_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/z0qnsulargc5uafw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/z0qnsulargc5uafw.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "135",
+            "name": "Helena Danae",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/mq8k24hg9sgu"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/n832naeqe4kp"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "893",
+        "title": "Fernanda Sw - 09-08-19",
+        "poster": "https:\/\/img.lulustream.co\/px37tx5ob4w7.jpg"
+    },
+    "next_movie_data": {
+        "id": "895",
+        "title": "Janeth Rubio - 23-08-19",
+        "poster": "https:\/\/img.lulustream.co\/clk6yryjhzqz.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

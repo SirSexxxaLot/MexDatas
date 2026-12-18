@@ -1,0 +1,48 @@
+{
+    "id": "979",
+    "title": "Sofia Caimanes - 13-06-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/3wiwof2pliy4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/3wiwof2pliy4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/yrjncvsu8vyds7gh.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/yrjncvsu8vyds7gh.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "193",
+            "name": "Sofia Caimanes",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/3wiwof2pliy4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/1an14lkhugiv"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "978",
+        "title": "CLaudia Valenzuela - 12-06-20",
+        "poster": "https:\/\/img.lulustream.co\/vdvtpw1sccwd.jpg"
+    },
+    "next_movie_data": {
+        "id": "980",
+        "title": "Penny Love - Angie Miller - 19-06-20",
+        "poster": "https:\/\/img.lulustream.co\/ep6xmhb7p1du.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

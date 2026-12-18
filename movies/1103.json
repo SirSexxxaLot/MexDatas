@@ -1,0 +1,48 @@
+{
+    "id": "1103",
+    "title": "Sol Raven - 10-12-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/tbybxzrwl67j.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/tbybxzrwl67j_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/yumxw36dc094t686.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/yumxw36dc094t686.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/tbybxzrwl67j"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/rvgc04qewim1"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1102",
+        "title": "Kesha Ortega - 09-12-20",
+        "poster": "https:\/\/img.lulustream.co\/hj9dawr613sf.jpg"
+    },
+    "next_movie_data": {
+        "id": "1104",
+        "title": "Sasha Ur - 11-12-20",
+        "poster": "https:\/\/img.lulustream.co\/2kteo6haz73m.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

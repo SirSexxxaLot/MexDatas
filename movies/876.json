@@ -1,0 +1,48 @@
+{
+    "id": "876",
+    "title": "Beverly Hills - 22-02-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/wrrqharlv2u6.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/wrrqharlv2u6_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pmkm7r39q1fcjllc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pmkm7r39q1fcjllc.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "164",
+            "name": "Beverly Hills",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/wrrqharlv2u6"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/c42vdolq426c"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "875",
+        "title": "Ana Lissa - 02-02-19",
+        "poster": "https:\/\/img.lulustream.co\/20s5guoc9bmt.jpg"
+    },
+    "next_movie_data": {
+        "id": "877",
+        "title": "Mariana Martix - 11-03-19",
+        "poster": "https:\/\/img.lulustream.co\/n8tp1nppdcea.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

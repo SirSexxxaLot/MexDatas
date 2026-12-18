@@ -1,0 +1,48 @@
+{
+    "id": "864",
+    "title": "Thayna Santos - 12-11-18",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/5abivdiwtb9p.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/5abivdiwtb9p_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/w1jmcv0c3lhrp60g.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/w1jmcv0c3lhrp60g.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "156",
+            "name": "Thayna Santos",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/5abivdiwtb9p"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3ne9fu5s7q9g"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "863",
+        "title": "Bruna Vieira - 07-11-18",
+        "poster": "https:\/\/img.lulustream.co\/9h2x51yzx23k.jpg"
+    },
+    "next_movie_data": {
+        "id": "865",
+        "title": "Analine - 13-11-18",
+        "poster": "https:\/\/img.lulustream.co\/18mmfeq2bfdf.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

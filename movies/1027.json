@@ -1,0 +1,48 @@
+{
+    "id": "1027",
+    "title": "Ana Paula - 02-09-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/bhy3ectypudz.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/bhy3ectypudz_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/mqjdxwcyuv6svvcr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/mqjdxwcyuv6svvcr.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "196",
+            "name": "Ana Paula",
+            "actor_image": "",
+            "movie_count": 9
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/bhy3ectypudz"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tca1xkwe1hc3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1026",
+        "title": "Alexandra Paris - 01-09-20",
+        "poster": "https:\/\/img.lulustream.co\/bj9m9fut9dme.jpg"
+    },
+    "next_movie_data": {
+        "id": "1028",
+        "title": "Vika Borja - 04-09-20",
+        "poster": "https:\/\/img.lulustream.co\/gu6wjqltsktd.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

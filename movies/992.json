@@ -1,0 +1,48 @@
+{
+    "id": "992",
+    "title": "Analia Lipha - 10-07-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/mux5894l8na4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/mux5894l8na4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zvtf3rtcj8s988pd.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zvtf3rtcj8s988pd.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "74",
+            "name": "Analia Lipha",
+            "actor_image": "",
+            "movie_count": 17
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/mux5894l8na4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tbo32jm9mthz"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "991",
+        "title": "Angie Miller - 08-07-20",
+        "poster": "https:\/\/img.lulustream.co\/wwzeztnni4fg.jpg"
+    },
+    "next_movie_data": {
+        "id": "993",
+        "title": "Nekane - 11-07-20",
+        "poster": "https:\/\/img.lulustream.co\/zf1rm2jc0for.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

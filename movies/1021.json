@@ -1,0 +1,48 @@
+{
+    "id": "1021",
+    "title": "Lidia Santana - 26-08-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/y2w74lufbd8v.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/y2w74lufbd8v_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/jmzsylqzzzj3ats6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/jmzsylqzzzj3ats6.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "200",
+            "name": "Lidia Santana",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/y2w74lufbd8v"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/easc82bajihn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1020",
+        "title": "Vika Borja - 24-08-20",
+        "poster": "https:\/\/img.lulustream.co\/h70kwrgzb8qx.jpg"
+    },
+    "next_movie_data": {
+        "id": "1022",
+        "title": "Gia Kush - 27-08-20",
+        "poster": "https:\/\/img.lulustream.co\/mcuegderzet4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

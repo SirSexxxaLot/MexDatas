@@ -1,0 +1,48 @@
+{
+    "id": "995",
+    "title": "Teresa Ferrer - 15-07-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/eebgi7sv1tbt.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/eebgi7sv1tbt_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pgndso83dqvksajz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pgndso83dqvksajz.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/eebgi7sv1tbt"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/wupzn339ic28"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "994",
+        "title": "Mei Conejo - 13-07-20",
+        "poster": "https:\/\/img.lulustream.co\/yf0nydqfmt1l.jpg"
+    },
+    "next_movie_data": {
+        "id": "996",
+        "title": "Sofia Caimanes - Pamela Rios - 17-07-20",
+        "poster": "https:\/\/img.lulustream.co\/ahdup7yn6oqq.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

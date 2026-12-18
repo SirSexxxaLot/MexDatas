@@ -1,0 +1,48 @@
+{
+    "id": "1052",
+    "title": "Citah - 08-10-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ue0rdiccl2t3.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ue0rdiccl2t3_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/tywdya8c8ultaox1.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/tywdya8c8ultaox1.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ue0rdiccl2t3"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/n32p4auu15un"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1051",
+        "title": "Diosa Victoria - 06-10-20",
+        "poster": "https:\/\/img.lulustream.co\/7xujd5gey9a4.jpg"
+    },
+    "next_movie_data": {
+        "id": "1053",
+        "title": "Pecosa - 09-10-20",
+        "poster": "https:\/\/img.lulustream.co\/ur6np8x14cpv.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

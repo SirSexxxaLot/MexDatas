@@ -1,0 +1,48 @@
+{
+    "id": "929",
+    "title": "Teresa Ferrer - 02-02-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/r9b9d5bld0fa.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/r9b9d5bld0fa_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/f9splmnzgarvderb.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/f9splmnzgarvderb.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/r9b9d5bld0fa"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xypbipr2ouho"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "928",
+        "title": "Julieta Fraga - 29-01-20",
+        "poster": "https:\/\/img.lulustream.co\/fhkdr4o3hqp7.jpg"
+    },
+    "next_movie_data": {
+        "id": "930",
+        "title": "Penny Love - 05-02-20",
+        "poster": "https:\/\/img.lulustream.co\/9bkiu271wl95.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

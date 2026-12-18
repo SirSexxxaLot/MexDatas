@@ -1,0 +1,48 @@
+{
+    "id": "928",
+    "title": "Julieta Fraga - 29-01-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/fhkdr4o3hqp7.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/fhkdr4o3hqp7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/knbrcj6o9j8yil7c.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/knbrcj6o9j8yil7c.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "183",
+            "name": "Julieta Fraga",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/fhkdr4o3hqp7"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/di2reilu3r5b"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "927",
+        "title": "Arlet - 27-01-20",
+        "poster": "https:\/\/img.lulustream.co\/24ryfv0r1k1z.jpg"
+    },
+    "next_movie_data": {
+        "id": "929",
+        "title": "Teresa Ferrer - 02-02-20",
+        "poster": "https:\/\/img.lulustream.co\/r9b9d5bld0fa.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "889",
+    "title": "Helena Danae - 23-07-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/9ojjkb2knazy.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9ojjkb2knazy_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/et2f024yal7l8qtr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/et2f024yal7l8qtr.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "135",
+            "name": "Helena Danae",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9ojjkb2knazy"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yhzen21esngn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "888",
+        "title": "Angie Miller - Paula Hernandez - 17-07-19",
+        "poster": "https:\/\/img.lulustream.co\/1vysxv53thce.jpg"
+    },
+    "next_movie_data": {
+        "id": "890",
+        "title": "Fernanda Sw - 26-07-19",
+        "poster": "https:\/\/img.lulustream.co\/4ybfavprwajt.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

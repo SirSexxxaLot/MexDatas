@@ -1,0 +1,54 @@
+{
+    "id": "1037",
+    "title": "Gali Diva - Vika Borja - 17-09-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/3e1xj570hbhh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/3e1xj570hbhh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/8ih42wzspw049ser.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/8ih42wzspw049ser.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 54
+        },
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 14
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/3e1xj570hbhh"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/wfsgzfzfjbpl"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1036",
+        "title": "Valery Garcia - 15-09-20",
+        "poster": "https:\/\/img.lulustream.co\/4ycflzlc8f5u.jpg"
+    },
+    "next_movie_data": {
+        "id": "1038",
+        "title": "Ana Paula - Janeth Rubio - 18-09-20",
+        "poster": "https:\/\/img.lulustream.co\/ifico2p9yple.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

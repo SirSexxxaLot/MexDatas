@@ -1,0 +1,54 @@
+{
+    "id": "911",
+    "title": "Valeria Quintana - Angie Miller - 22-11-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/8ev35m6z0kl2.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8ev35m6z0kl2_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2se6zlcto9eofn0i.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2se6zlcto9eofn0i.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 27
+        },
+        {
+            "id": "174",
+            "name": "Valeria Quintana",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8ev35m6z0kl2"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/7px1wemctd1a"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "910",
+        "title": "Tatiana - 12-11-19",
+        "poster": "https:\/\/img.lulustream.co\/dtr8wyht78xk.jpg"
+    },
+    "next_movie_data": {
+        "id": "912",
+        "title": "Alessa Shine Proof Of Love - 05-12-19",
+        "poster": "https:\/\/imgds.net\/snaps\/m13mgdvcxrshpl98.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

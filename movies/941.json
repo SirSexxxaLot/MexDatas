@@ -1,0 +1,48 @@
+{
+    "id": "941",
+    "title": "Teresa Ferrer - 25-03-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/fpfil4150lxa.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/fpfil4150lxa_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/qyevk10szfuqno2q.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/qyevk10szfuqno2q.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 30
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/fpfil4150lxa"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/5usbzmcyfmn3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "940",
+        "title": "Valery Corona - 16-03-20",
+        "poster": "https:\/\/img.lulustream.co\/z28yj7nr1c1g.jpg"
+    },
+    "next_movie_data": {
+        "id": "942",
+        "title": "Teresa Ferrer - 26-03-20",
+        "poster": "https:\/\/img.lulustream.co\/d3gz1motjfw5.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

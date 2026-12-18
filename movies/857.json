@@ -1,0 +1,48 @@
+{
+    "id": "857",
+    "title": "Angelina Flores - 23-07-18",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/a6kl8y8raxja.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/a6kl8y8raxja_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/twskj2cstzd82hor.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/twskj2cstzd82hor.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "150",
+            "name": "Angelina Flores",
+            "actor_image": "",
+            "movie_count": 1
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/a6kl8y8raxja"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d051gubzxvpk"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "856",
+        "title": "Audrey Bitoni - 13-07-18",
+        "poster": "https:\/\/img.lulustream.co\/wi728hviif7e.jpg"
+    },
+    "next_movie_data": {
+        "id": "858",
+        "title": "Mariah Milano - 21-08-18",
+        "poster": "https:\/\/img.lulustream.co\/0xxn0iwq1vmc.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

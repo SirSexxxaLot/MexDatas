@@ -1,0 +1,48 @@
+{
+    "id": "884",
+    "title": "Sara Villegas - 25-06-19",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/i2od9p9qv600.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/i2od9p9qv600_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/axc14igjn4x8n5xe.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/axc14igjn4x8n5xe.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "171",
+            "name": "Sara Villegas",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/i2od9p9qv600"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/abad4h8u13g1"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "883",
+        "title": "Teresa Ferrer - Janeth Rubio - 14-06-19",
+        "poster": "https:\/\/img.lulustream.co\/27g1bpamfo5e.jpg"
+    },
+    "next_movie_data": {
+        "id": "885",
+        "title": "Lily Love - 28-06-19",
+        "poster": "https:\/\/img.lulustream.co\/6fz0bbo8fqt4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

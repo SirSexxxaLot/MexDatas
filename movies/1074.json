@@ -1,0 +1,48 @@
+{
+    "id": "1074",
+    "title": "Citah - 06-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/1khrcbi4jhit.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/1khrcbi4jhit_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/uqckmc3hia2otx1j.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/uqckmc3hia2otx1j.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/1khrcbi4jhit"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/483h45dz73zc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1073",
+        "title": "Teresa Ferrer - 05-11-20",
+        "poster": "https:\/\/img.lulustream.co\/822ejzq5fjgk.jpg"
+    },
+    "next_movie_data": {
+        "id": "1075",
+        "title": "Kathalina Lopez - 07-11-20",
+        "poster": "https:\/\/img.lulustream.co\/zq01p9pzo6dn.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

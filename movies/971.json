@@ -1,0 +1,48 @@
+{
+    "id": "971",
+    "title": "Gali Diva - 30-05-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/l0m6ni57dk9z.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/l0m6ni57dk9z_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/33ey6z9dzuswwt4w.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/33ey6z9dzuswwt4w.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 54
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/l0m6ni57dk9z"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/inc9gndb2npo"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "970",
+        "title": "CLaudia Valenzuela - 29-05-20",
+        "poster": "https:\/\/img.lulustream.co\/ukmw08wgrcsi.jpg"
+    },
+    "next_movie_data": {
+        "id": "972",
+        "title": "Teresa Ferrer - 31-05-20",
+        "poster": "https:\/\/img.lulustream.co\/xmlmwfy2moma.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}

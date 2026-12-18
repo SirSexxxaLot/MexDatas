@@ -1,0 +1,48 @@
+{
+    "id": "1086",
+    "title": "Pecosa - 20-11-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/v9g1kjmedod0.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/v9g1kjmedod0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kjximk0te4mg8lvy.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kjximk0te4mg8lvy.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/v9g1kjmedod0"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/vv7gam2nzo05"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1085",
+        "title": "Ana Paula - 19-11-20",
+        "poster": "https:\/\/img.lulustream.co\/tmkgw3nn2rdr.jpg"
+    },
+    "next_movie_data": {
+        "id": "1087",
+        "title": "Montse - 21-11-20",
+        "poster": "https:\/\/img.lulustream.co\/t0dbohw7y214.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:45+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "939",
+    "title": "Julieta Fraga - 08-03-20",
+    "year": 2026,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/xj52vih049bj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/xj52vih049bj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/4mxmpdw0dmha5a9y.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/4mxmpdw0dmha5a9y.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "183",
+            "name": "Julieta Fraga",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/xj52vih049bj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/zcjhdn9unbbv"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "938",
+        "title": "Pamela Rios - 07-03-20",
+        "poster": "https:\/\/img.lulustream.co\/9xugl1ytgn25.jpg"
+    },
+    "next_movie_data": {
+        "id": "940",
+        "title": "Valery Corona - 16-03-20",
+        "poster": "https:\/\/img.lulustream.co\/z28yj7nr1c1g.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-18T15:43:46+03:00"
+}
