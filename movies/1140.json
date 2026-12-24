@@ -1,0 +1,48 @@
+{
+    "id": "1140",
+    "title": "Martha - 22-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/77nkycqhm1w3.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/77nkycqhm1w3_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/n5d09e549u7eyewe.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/n5d09e549u7eyewe.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 67
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/77nkycqhm1w3"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/agffdwml4j53"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1139",
+        "title": "Diosa Victoria - 22-01-21",
+        "poster": "https:\/\/img.lulustream.co\/ld0xhmh4s7b0.jpg"
+    },
+    "next_movie_data": {
+        "id": "1141",
+        "title": "Sol Raven - 25-01-21",
+        "poster": "https:\/\/img.lulustream.co\/57bguv0e425g.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

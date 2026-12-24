@@ -1,0 +1,48 @@
+{
+    "id": "1250",
+    "title": "Pecosa - 20-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/q0cy8x5zoy15.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/q0cy8x5zoy15_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3jfol9v0apfdus3c.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3jfol9v0apfdus3c.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 18
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/q0cy8x5zoy15"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/pnpy5tn9qi22"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1249",
+        "title": "Vika Borja - 19-05-21",
+        "poster": "https:\/\/img.lulustream.co\/g1e2jt9bpbvx.jpg"
+    },
+    "next_movie_data": {
+        "id": "1251",
+        "title": "Emily Thorne - 21-05-21",
+        "poster": "https:\/\/img.lulustream.co\/8ocpld5j4c1w.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

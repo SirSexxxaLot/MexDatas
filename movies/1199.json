@@ -1,0 +1,48 @@
+{
+    "id": "1199",
+    "title": "Katrina Moreno - 02-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/hsd6hxc3i7fu.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/hsd6hxc3i7fu_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/i1sqktrsrcndm0gz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/i1sqktrsrcndm0gz.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "194",
+            "name": "Katrina Moreno",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/hsd6hxc3i7fu"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/z12397slsdeq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1198",
+        "title": "Angie Miller - 01-04-21",
+        "poster": "https:\/\/img.lulustream.co\/jxtoby99676v.jpg"
+    },
+    "next_movie_data": {
+        "id": "1200",
+        "title": "Pecosa - 03-04-21",
+        "poster": "https:\/\/img.lulustream.co\/p9zfddsm9tyk.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

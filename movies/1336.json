@@ -1,0 +1,48 @@
+{
+    "id": "1336",
+    "title": "Camila Mush - 17-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/23zex193ucn3.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/23zex193ucn3_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rh408sxvtau9ut51.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rh408sxvtau9ut51.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "223",
+            "name": "Camila Mush",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/23zex193ucn3"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mjxpb1afrenn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1335",
+        "title": "Angie Miller - Teresa Ferrer - 16-08-21",
+        "poster": "https:\/\/img.lulustream.co\/0ahklo0fgztk.jpg"
+    },
+    "next_movie_data": {
+        "id": "1337",
+        "title": "Dasha - 18-08-21",
+        "poster": "https:\/\/img.lulustream.co\/qu6znv0ang9d.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

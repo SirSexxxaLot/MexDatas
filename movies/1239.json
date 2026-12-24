@@ -1,0 +1,49 @@
+{
+    "id": "1239",
+    "title": "Susy Gala - 09-05-21",
+    "year": 2021,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/8945kw4del0f.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8945kw4del0f_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1i745o5yzz3wwb5m.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1i745o5yzz3wwb5m.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "219",
+            "name": "Susy Gala",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8945kw4del0f"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ta4kn4mtg8w4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1238",
+        "title": "Pamela Rios - 01-01-21",
+        "poster": "https:\/\/img.lulustream.co\/wu5wlhb2ixqz.jpg"
+    },
+    "next_movie_data": {
+        "id": "1240",
+        "title": "Teresa Ferrer - 10-05-21",
+        "poster": "https:\/\/img.lulustream.co\/91lnrvfza397.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

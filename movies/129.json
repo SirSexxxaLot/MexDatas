@@ -19,13 +19,13 @@
             "id": "27",
             "name": "Kari Cachonda",
             "actor_image": "",
-            "movie_count": 32
+            "movie_count": 41
         },
         {
             "id": "55",
             "name": "Gali Diva",
             "actor_image": "",
-            "movie_count": 54
+            "movie_count": 60
         }
     ],
     "sources": [
@@ -61,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/a2wvvpj1xd3j.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

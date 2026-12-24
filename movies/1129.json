@@ -1,0 +1,49 @@
+{
+    "id": "1129",
+    "title": "Emily Thorne - 11-01-21",
+    "year": 2021,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/imgds.net\/snaps\/eu5au1gcgxq6btf2.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/eu5au1gcgxq6btf2.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/985elctav3e2.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/985elctav3e2_x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/985elctav3e2"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9kse3vswl4tg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1128",
+        "title": "Lilyana - 09-01-21",
+        "poster": "https:\/\/img.lulustream.co\/uwl1cxicukv8.jpg"
+    },
+    "next_movie_data": {
+        "id": "1130",
+        "title": "Alexandra Paris - 12-01-21",
+        "poster": "https:\/\/img.lulustream.co\/sz59rptgh28h.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

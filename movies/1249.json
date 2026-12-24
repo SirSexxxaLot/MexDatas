@@ -1,0 +1,48 @@
+{
+    "id": "1249",
+    "title": "Vika Borja - 19-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/g1e2jt9bpbvx.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/g1e2jt9bpbvx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fog1tespcqq3uvij.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fog1tespcqq3uvij.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/g1e2jt9bpbvx"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/1m2qkcvtlnsf"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1248",
+        "title": "Coco Duarte - 18-05-21",
+        "poster": "https:\/\/img.lulustream.co\/woklmq7qi7k2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1250",
+        "title": "Pecosa - 20-05-21",
+        "poster": "https:\/\/img.lulustream.co\/q0cy8x5zoy15.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

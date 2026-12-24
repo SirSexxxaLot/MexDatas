@@ -1,11 +1,14 @@
 {
     "id": "969",
     "title": "Angie Miller - 27-05-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
+    "description": "",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/r91oumegk9r8.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/r91oumegk9r8_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rgj790eo5keam4w8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rgj790eo5keam4w8.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -16,7 +19,7 @@
             "id": "92",
             "name": "Angie Miller",
             "actor_image": "",
-            "movie_count": 27
+            "movie_count": 41
         }
     ],
     "sources": [
@@ -24,6 +27,11 @@
             "name": "LuluStream",
             "type": "embed",
             "url": "https:\/\/lulustream.com\/e\/r91oumegk9r8"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/erjqutvxjfx0"
         }
     ],
     "previous_movie_data": {
@@ -37,5 +45,5 @@
         "poster": "https:\/\/img.lulustream.co\/ukmw08wgrcsi.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

@@ -1,0 +1,48 @@
+{
+    "id": "1274",
+    "title": "Emily Thorne - 13-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/f7ec60oikm4r.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/f7ec60oikm4r_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/srwonje45zbpmtm7.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/srwonje45zbpmtm7.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/f7ec60oikm4r"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/5favrvfl4u1j"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1273",
+        "title": "Pamela Rios - 12-06-21",
+        "poster": "https:\/\/img.lulustream.co\/itq75cgkbnm2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1275",
+        "title": "Vika Borja - 14-06-21",
+        "poster": "https:\/\/img.lulustream.co\/kr2bcd12z9j0.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

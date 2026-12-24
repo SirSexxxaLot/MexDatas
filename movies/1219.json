@@ -1,0 +1,48 @@
+{
+    "id": "1219",
+    "title": "Barbara Mont - 22-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/2ctdpm0gqzt1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/2ctdpm0gqzt1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/hp16bgx9bbpzkbx1.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/hp16bgx9bbpzkbx1.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "216",
+            "name": "Barbara Mont",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/2ctdpm0gqzt1"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mvg45yus5hev"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1218",
+        "title": "Mia Sanz - 21-04-21",
+        "poster": "https:\/\/img.lulustream.co\/9afmir1nkv10.jpg"
+    },
+    "next_movie_data": {
+        "id": "1220",
+        "title": "Teresa Ferrer - 23-04-21",
+        "poster": "https:\/\/img.lulustream.co\/n0r9dn6r6ya1.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1265",
+    "title": "Coco Duarte - 04-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/aip2kgw66p4h.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/aip2kgw66p4h_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/c6xtfm5ddw70trpk.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/c6xtfm5ddw70trpk.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "214",
+            "name": "Coco Duarte",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/aip2kgw66p4h"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/narhwdft6hqn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1264",
+        "title": "Mia Sanz - 03-06-21",
+        "poster": "https:\/\/img.lulustream.co\/f79aw9i8uid8.jpg"
+    },
+    "next_movie_data": {
+        "id": "1266",
+        "title": "Pecosa - 05-06-21",
+        "poster": "https:\/\/img.lulustream.co\/qymm38hane7s.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -3,12 +3,12 @@
     "title": "Gaby Veracruz - 08-08-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/qy9nyla4qeks.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/qy9nyla4qeks_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/lyjuv1kr3uuitmkr.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/lyjuv1kr3uuitmkr.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/lyjuv1kr3uuitmkr.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/lyjuv1kr3uuitmkr.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/qy9nyla4qeks.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/qy9nyla4qeks_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/mv1ryfr7jen8.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:52+03:00"
 }

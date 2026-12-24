@@ -1,0 +1,48 @@
+{
+    "id": "1130",
+    "title": "Alexandra Paris - 12-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/sz59rptgh28h.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/sz59rptgh28h_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ndgke75763r9cw22.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ndgke75763r9cw22.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "49",
+            "name": "Alexandra Paris",
+            "actor_image": "",
+            "movie_count": 10
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/sz59rptgh28h"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/n5wkoevejojo"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1129",
+        "title": "Emily Thorne - 11-01-21",
+        "poster": "https:\/\/imgds.net\/snaps\/eu5au1gcgxq6btf2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1131",
+        "title": "Angie Miller - 13-01-21",
+        "poster": "https:\/\/img.lulustream.co\/x4cswptypd1i.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

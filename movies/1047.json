@@ -1,13 +1,14 @@
 {
     "id": "1047",
     "title": "Emily Pink - 01-10-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
+    "description": "",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/7ua9j7lf6cgh.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/7ua9j7lf6cgh_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/mo6p1sl0u84pes98.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/mo6p1sl0u84pes98.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/mo6p1sl0u84pes98.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/mo6p1sl0u84pes98.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/7ua9j7lf6cgh.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/7ua9j7lf6cgh_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -18,7 +19,7 @@
             "id": "204",
             "name": "Emily Pink",
             "actor_image": "",
-            "movie_count": 2
+            "movie_count": 3
         }
     ],
     "sources": [
@@ -44,5 +45,5 @@
         "poster": "https:\/\/img.lulustream.co\/xpgit6a1srnz.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

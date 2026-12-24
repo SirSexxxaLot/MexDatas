@@ -16,10 +16,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "15",
-            "name": "Madison Morgan",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/pbovq4yqf4oj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:52+03:00"
 }

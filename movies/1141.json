@@ -1,0 +1,48 @@
+{
+    "id": "1141",
+    "title": "Sol Raven - 25-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/57bguv0e425g.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/57bguv0e425g_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/au7ohs6q2wmrnzdj.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/au7ohs6q2wmrnzdj.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 28
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/57bguv0e425g"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/lrw2efdyibeg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1140",
+        "title": "Martha - 22-01-21",
+        "poster": "https:\/\/img.lulustream.co\/77nkycqhm1w3.jpg"
+    },
+    "next_movie_data": {
+        "id": "1142",
+        "title": "Claudia Velanzuela - 26-01-21",
+        "poster": "https:\/\/img.lulustream.co\/ocws85v52uee.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

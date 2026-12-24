@@ -1,7 +1,7 @@
 {
     "id": "888",
     "title": "Angie Miller - Paula Hernandez - 17-07-19",
-    "year": 2026,
+    "year": 2019,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/1vysxv53thce.jpg",
@@ -18,13 +18,7 @@
             "id": "92",
             "name": "Angie Miller",
             "actor_image": "",
-            "movie_count": 27
-        },
-        {
-            "id": "173",
-            "name": "Paula Hernandez",
-            "actor_image": "",
-            "movie_count": 1
+            "movie_count": 41
         }
     ],
     "sources": [
@@ -50,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/9ojjkb2knazy.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

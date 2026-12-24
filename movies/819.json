@@ -1,7 +1,7 @@
 {
     "id": "819",
     "title": "Emily Thorne - 15-11-23",
-    "year": 2026,
+    "year": 2023,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -19,7 +19,7 @@
             "id": "32",
             "name": "Emily Thorne",
             "actor_image": "",
-            "movie_count": 33
+            "movie_count": 43
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/g1bvna5iniv9.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

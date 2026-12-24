@@ -1,0 +1,48 @@
+{
+    "id": "1177",
+    "title": "Teresa Ferrer - 08-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/u5j1k81ley21.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/u5j1k81ley21_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pqqny9vu2ozhxnsf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pqqny9vu2ozhxnsf.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/u5j1k81ley21"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/in1h69jeqm4c"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1176",
+        "title": "Montse - 05-03-21",
+        "poster": "https:\/\/img.lulustream.co\/vxe3pt0hzoyc.jpg"
+    },
+    "next_movie_data": {
+        "id": "1178",
+        "title": "Analia Lipha - 09-03-21",
+        "poster": "https:\/\/img.lulustream.co\/29s50x65zq4r.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

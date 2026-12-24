@@ -1,7 +1,7 @@
 {
     "id": "509",
     "title": "Kari Cachonda - Analia Lipha - Gali Diva - 14-10-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -19,19 +19,19 @@
             "id": "27",
             "name": "Kari Cachonda",
             "actor_image": "",
-            "movie_count": 32
+            "movie_count": 41
         },
         {
             "id": "55",
             "name": "Gali Diva",
             "actor_image": "",
-            "movie_count": 54
+            "movie_count": 60
         },
         {
             "id": "74",
             "name": "Analia Lipha",
             "actor_image": "",
-            "movie_count": 17
+            "movie_count": 25
         }
     ],
     "sources": [
@@ -67,5 +67,5 @@
         "poster": "https:\/\/img.lulustream.co\/vro99rygjt8f.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

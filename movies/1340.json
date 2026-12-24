@@ -1,0 +1,54 @@
+{
+    "id": "1340",
+    "title": "Citah - Pecosa - 21-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/vv7kfph9dsw0.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/vv7kfph9dsw0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3qxue8vl0ffve9ib.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3qxue8vl0ffve9ib.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 18
+        },
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/vv7kfph9dsw0"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/gn4on8evxbeu"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1339",
+        "title": "Pamela Rios - 20-08-21",
+        "poster": "https:\/\/img.lulustream.co\/k272jbi7hu5l.jpg"
+    },
+    "next_movie_data": {
+        "id": "1341",
+        "title": "Esmeralda Duarte - 22-08-21",
+        "poster": "https:\/\/img.lulustream.co\/a08y0d9fs39h.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,7 +1,7 @@
 {
     "id": "176",
     "title": "Anai Loves - 02-11-25",
-    "year": 2026,
+    "year": 2025,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "175",
         "title": "Elizabeth Marqueze - 03-11-25",
-        "poster": "https:\/\/img.lulustream.co\/b1o8d05snk4z.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/00f428q9btg9zznd.jpg"
     },
     "next_movie_data": {
         "id": "177",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/4p1sb98b4orh.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:52+03:00"
 }

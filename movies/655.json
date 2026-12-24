@@ -1,7 +1,7 @@
 {
     "id": "655",
     "title": "Patricia Acevedo - 15-05-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "654",
         "title": "Malena Doll - 16-05-24",
-        "poster": "https:\/\/img.lulustream.co\/ee1jnhhta3i7.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/8igfjshmbimd29cy.jpg"
     },
     "next_movie_data": {
         "id": "656",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/50ij9wljl75j.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

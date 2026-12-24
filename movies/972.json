@@ -1,13 +1,14 @@
 {
     "id": "972",
     "title": "Teresa Ferrer - 31-05-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
+    "description": "",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/xmlmwfy2moma.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/xmlmwfy2moma_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/pnwngvavdzyot55g.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/pnwngvavdzyot55g.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/pnwngvavdzyot55g.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/pnwngvavdzyot55g.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/xmlmwfy2moma.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/xmlmwfy2moma_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -18,7 +19,7 @@
             "id": "169",
             "name": "Teresa Ferrer",
             "actor_image": "",
-            "movie_count": 30
+            "movie_count": 50
         }
     ],
     "sources": [
@@ -44,5 +45,5 @@
         "poster": "https:\/\/img.lulustream.co\/wtkdedeqvxk1.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

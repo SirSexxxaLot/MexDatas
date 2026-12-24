@@ -1,0 +1,48 @@
+{
+    "id": "1212",
+    "title": "Silvia Santez - 15-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/jc5q732486l5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/jc5q732486l5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9ge1mxsu54uivuay.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9ge1mxsu54uivuay.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "28",
+            "name": "Silvia Santez",
+            "actor_image": "",
+            "movie_count": 33
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/jc5q732486l5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/sud7u45c6h5z"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1211",
+        "title": "Coco Duarte - 14-04-21",
+        "poster": "https:\/\/img.lulustream.co\/ckc0nryryk3t.jpg"
+    },
+    "next_movie_data": {
+        "id": "1213",
+        "title": "Shela Ortega - 16-04-21",
+        "poster": "https:\/\/img.lulustream.co\/s6r4a5zt2pi5.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

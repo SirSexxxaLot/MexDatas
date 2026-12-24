@@ -16,10 +16,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "43",
-            "name": "Dollclarke",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "75",
         "title": "Sofia Miller - 31-05-26",
-        "poster": "https:\/\/img.lulustream.co\/bgu7euxklthh.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/nw5usa455vfj28lq.jpg"
     },
     "next_movie_data": {
         "id": "77",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/4xuc3on8b6tz.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:52+03:00"
 }

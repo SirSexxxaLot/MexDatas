@@ -1,7 +1,7 @@
 {
     "id": "433",
     "title": "Analia Lipha - 29-12-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -19,7 +19,7 @@
             "id": "74",
             "name": "Analia Lipha",
             "actor_image": "",
-            "movie_count": 17
+            "movie_count": 25
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ev6isbx4bl3j_x.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

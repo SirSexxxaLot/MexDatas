@@ -1,0 +1,48 @@
+{
+    "id": "1260",
+    "title": "Citah - 30-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/dzrnkydfljmg.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/dzrnkydfljmg_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2rvezowuse3lnqf3.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2rvezowuse3lnqf3.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/dzrnkydfljmg"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/nappr1imbzhn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1259",
+        "title": "Pamela Rios - 29-05-21",
+        "poster": "https:\/\/img.lulustream.co\/5uw2evhwswy2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1261",
+        "title": "Kourtney Love - 31-05-21",
+        "poster": "https:\/\/img.lulustream.co\/3urkolrvs18e.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,7 +1,7 @@
 {
     "id": "1040",
     "title": "Pamela Rios - Teresa Ferrer - 21-09-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/0uckynbj2ouh.jpg",
@@ -18,13 +18,13 @@
             "id": "139",
             "name": "Pamela Rios",
             "actor_image": "",
-            "movie_count": 22
+            "movie_count": 41
         },
         {
             "id": "169",
             "name": "Teresa Ferrer",
             "actor_image": "",
-            "movie_count": 30
+            "movie_count": 50
         }
     ],
     "sources": [
@@ -50,5 +50,5 @@
         "poster": "https:\/\/img.lulustream.co\/d3l9s32b9a0m.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

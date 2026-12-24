@@ -1,7 +1,7 @@
 {
     "id": "611",
     "title": "Emily Thorne - 12-07-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -19,7 +19,7 @@
             "id": "32",
             "name": "Emily Thorne",
             "actor_image": "",
-            "movie_count": 33
+            "movie_count": 43
         }
     ],
     "sources": [
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "610",
         "title": "Daniela Andrea - 13-07-24",
-        "poster": "https:\/\/img.lulustream.co\/5b32adlvcjp4.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/hg19w5lhfojcsy8x.jpg"
     },
     "next_movie_data": {
         "id": "612",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/qcigdzbrqpp5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

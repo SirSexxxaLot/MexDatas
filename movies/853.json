@@ -1,7 +1,7 @@
 {
     "id": "853",
     "title": "Daisy Marie - 27-02-18",
-    "year": 2026,
+    "year": 2018,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/scsqtp5d6k32.jpg",
@@ -15,10 +15,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "149",
-            "name": "Daisy Marie",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/az19ha9c8dlh.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

@@ -1,0 +1,48 @@
+{
+    "id": "1183",
+    "title": "Angie Miller - 15-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/13p0d11dgl9p.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/13p0d11dgl9p_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/yp56tid62kzk7znz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/yp56tid62kzk7znz.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/13p0d11dgl9p"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ib7z3k1enmvp"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1182",
+        "title": "Daniela Gomez - 13-03-21",
+        "poster": "https:\/\/img.lulustream.co\/m05wvhqziniq.jpg"
+    },
+    "next_movie_data": {
+        "id": "1184",
+        "title": "Mia Sanz - 16-03-21",
+        "poster": "https:\/\/img.lulustream.co\/3hznvhwc9xmg.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

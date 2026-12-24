@@ -1,0 +1,48 @@
+{
+    "id": "1184",
+    "title": "Mia Sanz - 16-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/3hznvhwc9xmg.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/3hznvhwc9xmg_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ecdj86k0hs4awqcr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ecdj86k0hs4awqcr.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "116",
+            "name": "Mia Sanz",
+            "actor_image": "",
+            "movie_count": 17
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/3hznvhwc9xmg"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/no4e0l206xpa"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1183",
+        "title": "Angie Miller - 15-03-21",
+        "poster": "https:\/\/img.lulustream.co\/13p0d11dgl9p.jpg"
+    },
+    "next_movie_data": {
+        "id": "1185",
+        "title": "Barbara Mont - 17-03-21",
+        "poster": "https:\/\/img.lulustream.co\/o6lnnjdm383e.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

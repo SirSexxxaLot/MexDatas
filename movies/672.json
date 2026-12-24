@@ -1,7 +1,7 @@
 {
     "id": "672",
     "title": "Gaby Veracruz - 25-04-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "671",
         "title": "Romina Budoir - 28-04-24",
-        "poster": "https:\/\/img.lulustream.co\/0uh76cufj5zt.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/5emv8zm4vvhwppvo.jpg"
     },
     "next_movie_data": {
         "id": "673",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/kh84pesi81wx.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

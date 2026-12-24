@@ -1,7 +1,7 @@
 {
     "id": "301",
     "title": "Sol Raven - 17-05-25",
-    "year": 2026,
+    "year": 2025,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -19,7 +19,7 @@
             "id": "58",
             "name": "Sol Raven",
             "actor_image": "",
-            "movie_count": 20
+            "movie_count": 28
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/imgds.net\/snaps\/vsws1829apczngns.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

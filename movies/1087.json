@@ -1,7 +1,7 @@
 {
     "id": "1087",
     "title": "Montse - 21-11-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/t0dbohw7y214.jpg",
@@ -18,7 +18,7 @@
             "id": "130",
             "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 7
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/xwn3db7tjz9g.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:00+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

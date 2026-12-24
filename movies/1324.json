@@ -1,0 +1,48 @@
+{
+    "id": "1324",
+    "title": "Katrina Moreno - 04-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/li0flzheksnh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/li0flzheksnh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/l28tw00c76qlqcvk.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/l28tw00c76qlqcvk.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "194",
+            "name": "Katrina Moreno",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/li0flzheksnh"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3jgfwxlc340l"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1323",
+        "title": "Dasha - 03-08-21",
+        "poster": "https:\/\/img.lulustream.co\/p3nqhxqb92g4.jpg"
+    },
+    "next_movie_data": {
+        "id": "1325",
+        "title": "Vika Borja - 05-08-21",
+        "poster": "https:\/\/img.lulustream.co\/aisig4432vk7.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

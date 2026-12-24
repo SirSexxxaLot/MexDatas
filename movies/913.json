@@ -1,7 +1,7 @@
 {
     "id": "913",
     "title": "Gali Diva - 07-12-19",
-    "year": 2026,
+    "year": 2019,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/gz9f4fzzbxd4.jpg",
@@ -18,7 +18,7 @@
             "id": "55",
             "name": "Gali Diva",
             "actor_image": "",
-            "movie_count": 54
+            "movie_count": 60
         }
     ],
     "sources": [
@@ -35,7 +35,7 @@
     ],
     "previous_movie_data": {
         "id": "912",
-        "title": "Alessa Shine Proof Of Love - 05-12-19",
+        "title": "Alessa Shine - 05-12-19",
         "poster": "https:\/\/imgds.net\/snaps\/m13mgdvcxrshpl98.jpg"
     },
     "next_movie_data": {
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/8epqxwhnwuf5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

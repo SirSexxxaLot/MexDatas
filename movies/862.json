@@ -1,13 +1,14 @@
 {
     "id": "862",
     "title": "Roxy Panther - 02-11-18",
-    "year": 2026,
+    "year": 2018,
     "language": "tr",
+    "description": "",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/efjjqaglb93r.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/efjjqaglb93r_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/x8f8qyctycbxgbva.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/x8f8qyctycbxgbva.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/x8f8qyctycbxgbva.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/x8f8qyctycbxgbva.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/efjjqaglb93r.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/efjjqaglb93r_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -44,5 +45,5 @@
         "poster": "https:\/\/img.lulustream.co\/9h2x51yzx23k.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

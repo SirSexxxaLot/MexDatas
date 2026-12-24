@@ -1,0 +1,48 @@
+{
+    "id": "1143",
+    "title": "Teresa Ferrer - 27-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/y3gczwwdica2.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/y3gczwwdica2_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/eo7o93r8him86jkj.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/eo7o93r8him86jkj.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/y3gczwwdica2"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/khmgztg7hgh6"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1142",
+        "title": "Claudia Velanzuela - 26-01-21",
+        "poster": "https:\/\/img.lulustream.co\/ocws85v52uee.jpg"
+    },
+    "next_movie_data": {
+        "id": "1144",
+        "title": "Emily Thorne - 28-01-21",
+        "poster": "https:\/\/img.lulustream.co\/p48tg6zr9syx.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

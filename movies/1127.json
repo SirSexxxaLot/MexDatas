@@ -1,0 +1,48 @@
+{
+    "id": "1127",
+    "title": "Sol Raven - 08-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/1vv9ua5xxtnx.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/1vv9ua5xxtnx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/enie3t83j5e6sepk.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/enie3t83j5e6sepk.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 28
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/1vv9ua5xxtnx"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/vb5hgyilugh9"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1126",
+        "title": "Claudia Venzeela - 07-01-21",
+        "poster": "https:\/\/img.lulustream.co\/w0grrp4hs4hm.jpg"
+    },
+    "next_movie_data": {
+        "id": "1128",
+        "title": "Lilyana - 09-01-21",
+        "poster": "https:\/\/img.lulustream.co\/uwl1cxicukv8.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

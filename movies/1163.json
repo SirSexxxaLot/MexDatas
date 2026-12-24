@@ -1,0 +1,48 @@
+{
+    "id": "1163",
+    "title": "Coco Duarte - 19-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/6xm28erfyvwo.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/6xm28erfyvwo_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3u8dy2ayuv8ks4b7.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3u8dy2ayuv8ks4b7.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "214",
+            "name": "Coco Duarte",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/6xm28erfyvwo"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8iscx9v4zty7"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1162",
+        "title": "Angie Miller - 18-02-21",
+        "poster": "https:\/\/img.lulustream.co\/u48gj2mvj1tz.jpg"
+    },
+    "next_movie_data": {
+        "id": "1164",
+        "title": "Mila Fox - 20-02-21",
+        "poster": "https:\/\/img.lulustream.co\/7gtp7eqgz4b9.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

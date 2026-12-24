@@ -1,0 +1,48 @@
+{
+    "id": "1213",
+    "title": "Shela Ortega - 16-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/s6r4a5zt2pi5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/s6r4a5zt2pi5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/h19kqt51xxcozatj.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/h19kqt51xxcozatj.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "199",
+            "name": "Sheila Ortega",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/s6r4a5zt2pi5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/91v1j7n7dp9f"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1212",
+        "title": "Silvia Santez - 15-04-21",
+        "poster": "https:\/\/img.lulustream.co\/jc5q732486l5.jpg"
+    },
+    "next_movie_data": {
+        "id": "1214",
+        "title": "Angie Miller - 17-04-21",
+        "poster": "https:\/\/img.lulustream.co\/ihf2v5o7goj8.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

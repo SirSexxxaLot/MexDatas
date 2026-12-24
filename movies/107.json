@@ -16,10 +16,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "85",
-            "name": "Carolinne Cossey",
+            "id": "6",
+            "name": "Caroline Cossey",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 3
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/pybrolupjs9s.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:52+03:00"
 }

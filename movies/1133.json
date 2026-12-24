@@ -1,0 +1,48 @@
+{
+    "id": "1133",
+    "title": "Citah - 15-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/uglkbv6uncom.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/uglkbv6uncom_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/7ak3fdawbcfr909t.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/7ak3fdawbcfr909t.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/uglkbv6uncom"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dq4ngvf5qci7"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1132",
+        "title": "Salome Gil - 14-01-21",
+        "poster": "https:\/\/img.lulustream.co\/9dgqrsm8ulfs.jpg"
+    },
+    "next_movie_data": {
+        "id": "1134",
+        "title": "Daniela Gomez - 16-01-21",
+        "poster": "https:\/\/img.lulustream.co\/whdrytwwdagk.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

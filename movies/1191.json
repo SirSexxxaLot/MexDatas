@@ -1,0 +1,48 @@
+{
+    "id": "1191",
+    "title": "Sol Raven - 24-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/prm2085h6usz.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/prm2085h6usz_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/79dogl7y0nxjv858.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/79dogl7y0nxjv858.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 28
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/prm2085h6usz"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/k76er5f7sqyr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1190",
+        "title": "Kari Cachonda - 23-03-21",
+        "poster": "https:\/\/img.lulustream.co\/qqgefq94m527.jpg"
+    },
+    "next_movie_data": {
+        "id": "1192",
+        "title": "Coco Duarte - 25-03-21",
+        "poster": "https:\/\/img.lulustream.co\/hmb4okm6wg78.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

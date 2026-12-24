@@ -1,7 +1,7 @@
 {
     "id": "786",
     "title": "Kari Cachonda - 05-09-23",
-    "year": 2026,
+    "year": 2023,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -19,7 +19,7 @@
             "id": "27",
             "name": "Kari Cachonda",
             "actor_image": "",
-            "movie_count": 32
+            "movie_count": 41
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/7akp248m56mg.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

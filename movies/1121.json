@@ -1,7 +1,7 @@
 {
     "id": "1121",
     "title": "Angie Miller - Diosa Victoria - 31-12-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/sshnwp09ye9m.jpg",
@@ -18,13 +18,13 @@
             "id": "92",
             "name": "Angie Miller",
             "actor_image": "",
-            "movie_count": 27
+            "movie_count": 41
         },
         {
             "id": "208",
             "name": "Diosa Victoria",
             "actor_image": "",
-            "movie_count": 5
+            "movie_count": 7
         }
     ],
     "sources": [
@@ -44,6 +44,11 @@
         "title": "Vika Borja - 30-12-20",
         "poster": "https:\/\/img.lulustream.co\/dxcijlambk6e.jpg"
     },
+    "next_movie_data": {
+        "id": "1122",
+        "title": "Kari Cachoda - 02-01-21",
+        "poster": "https:\/\/img.lulustream.co\/jysbvbyfoui8.jpg"
+    },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:00+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

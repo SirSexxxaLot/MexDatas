@@ -1,0 +1,48 @@
+{
+    "id": "1321",
+    "title": "Esmeralda Duarte - 01-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/6cmzey2ma44o.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/6cmzey2ma44o_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/s9fuhy7keu0x8w4k.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/s9fuhy7keu0x8w4k.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "109",
+            "name": "Esmeralda Duarte",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/6cmzey2ma44o"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/t9b8d9cs5rcb"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1320",
+        "title": "Pamela Rios - 31-07-21",
+        "poster": "https:\/\/img.lulustream.co\/xxo7p35c7dwy.jpg"
+    },
+    "next_movie_data": {
+        "id": "1322",
+        "title": "Teresa Ferrer - Angie Miller - 02-08-21",
+        "poster": "https:\/\/img.lulustream.co\/9l8zx2j7r72o.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

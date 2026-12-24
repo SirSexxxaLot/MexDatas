@@ -1,0 +1,48 @@
+{
+    "id": "1134",
+    "title": "Daniela Gomez - 16-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/whdrytwwdagk.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/whdrytwwdagk_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rc8d743maboemvjl.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rc8d743maboemvjl.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "120",
+            "name": "Daniela Gomez",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/whdrytwwdagk"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/em3x8d695gjf"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1133",
+        "title": "Citah - 15-01-21",
+        "poster": "https:\/\/img.lulustream.co\/uglkbv6uncom.jpg"
+    },
+    "next_movie_data": {
+        "id": "1135",
+        "title": "Pamela Rios - 18-01-21",
+        "poster": "https:\/\/img.lulustream.co\/tngpjy6d5tj8.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

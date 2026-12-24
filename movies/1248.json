@@ -1,0 +1,48 @@
+{
+    "id": "1248",
+    "title": "Coco Duarte - 18-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/woklmq7qi7k2.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/woklmq7qi7k2_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pkqzk7r4kbjcwkx5.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pkqzk7r4kbjcwkx5.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "214",
+            "name": "Coco Duarte",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/woklmq7qi7k2"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9vi1eve1dk37"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1247",
+        "title": "Pamela Rios - 17-05-21",
+        "poster": "https:\/\/img.lulustream.co\/97moxy7us209.jpg"
+    },
+    "next_movie_data": {
+        "id": "1249",
+        "title": "Vika Borja - 19-05-21",
+        "poster": "https:\/\/img.lulustream.co\/g1e2jt9bpbvx.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,0 +1,54 @@
+{
+    "id": "1335",
+    "title": "Angie Miller - Teresa Ferrer - 16-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/0ahklo0fgztk.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/0ahklo0fgztk_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/bnzitcx57g74zjiz.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/bnzitcx57g74zjiz.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/0ahklo0fgztk"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/jy6xftay4qa3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1334",
+        "title": "Jessica Sodi - 15-08-21",
+        "poster": "https:\/\/img.lulustream.co\/h1kwdx3zb6z2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1336",
+        "title": "Camila Mush - 17-08-21",
+        "poster": "https:\/\/img.lulustream.co\/23zex193ucn3.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

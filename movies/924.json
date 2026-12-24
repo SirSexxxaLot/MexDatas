@@ -1,7 +1,7 @@
 {
     "id": "924",
     "title": "Teresa Ferrer - Marian Franco - 21-01-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/ooeuf4bnsl1q.jpg",
@@ -18,13 +18,7 @@
             "id": "169",
             "name": "Teresa Ferrer",
             "actor_image": "",
-            "movie_count": 30
-        },
-        {
-            "id": "180",
-            "name": "Marian Franco",
-            "actor_image": "",
-            "movie_count": 1
+            "movie_count": 50
         }
     ],
     "sources": [
@@ -50,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/af3urhaxh9bg.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

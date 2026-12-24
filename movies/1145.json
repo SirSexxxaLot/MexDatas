@@ -1,0 +1,48 @@
+{
+    "id": "1145",
+    "title": "Angie Miller - 29-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/1ewfnzr4botb.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/1ewfnzr4botb_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/33gz71tpg400c5t9.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/33gz71tpg400c5t9.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/1ewfnzr4botb"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/pydairy1d2ov"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1144",
+        "title": "Emily Thorne - 28-01-21",
+        "poster": "https:\/\/img.lulustream.co\/p48tg6zr9syx.jpg"
+    },
+    "next_movie_data": {
+        "id": "1146",
+        "title": "Tatiana - 30-01-21",
+        "poster": "https:\/\/img.lulustream.co\/3debpnm8o6xy.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

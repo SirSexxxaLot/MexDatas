@@ -1,0 +1,48 @@
+{
+    "id": "1252",
+    "title": "Mia Sanz - 22-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/tonds1mfqeac.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/tonds1mfqeac_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fvjijr36xak3xlry.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fvjijr36xak3xlry.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "116",
+            "name": "Mia Sanz",
+            "actor_image": "",
+            "movie_count": 17
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/tonds1mfqeac"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yaomibtx7eoe"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1251",
+        "title": "Emily Thorne - 21-05-21",
+        "poster": "https:\/\/img.lulustream.co\/8ocpld5j4c1w.jpg"
+    },
+    "next_movie_data": {
+        "id": "1253",
+        "title": "Kesha Ortega - 23-05-21",
+        "poster": "https:\/\/img.lulustream.co\/idjp6gv1i0sp.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

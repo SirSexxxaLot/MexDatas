@@ -1,0 +1,48 @@
+{
+    "id": "1132",
+    "title": "Salome Gil - 14-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/9dgqrsm8ulfs.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9dgqrsm8ulfs_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/g5294j0cxplufhev.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/g5294j0cxplufhev.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "82",
+            "name": "Salome Gil",
+            "actor_image": "",
+            "movie_count": 23
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9dgqrsm8ulfs"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dqkpy69vw0is"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1131",
+        "title": "Angie Miller - 13-01-21",
+        "poster": "https:\/\/img.lulustream.co\/x4cswptypd1i.jpg"
+    },
+    "next_movie_data": {
+        "id": "1133",
+        "title": "Citah - 15-01-21",
+        "poster": "https:\/\/img.lulustream.co\/uglkbv6uncom.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

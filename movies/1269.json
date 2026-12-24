@@ -1,0 +1,48 @@
+{
+    "id": "1269",
+    "title": "Sol Raven - 08-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/3udqcpg42hhs.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/3udqcpg42hhs_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/pdk64i85wxr88z33.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/pdk64i85wxr88z33.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 28
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/3udqcpg42hhs"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bz95i6z8mlxo"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1268",
+        "title": "Teresa Ferrer - 07-06-21",
+        "poster": "https:\/\/img.lulustream.co\/qcu6aw71fr0o.jpg"
+    },
+    "next_movie_data": {
+        "id": "1270",
+        "title": "Silvia Santez - 09-06-21",
+        "poster": "https:\/\/img.lulustream.co\/eln5qdve31g4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

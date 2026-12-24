@@ -1,0 +1,48 @@
+{
+    "id": "1204",
+    "title": "Emily Thorne - 07-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/vh4fp440xazv.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/vh4fp440xazv_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/s46586os39blqqq7.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/s46586os39blqqq7.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/vh4fp440xazv"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qn5bw8jx7tua"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1203",
+        "title": "Kourtney Love - 06-04-21",
+        "poster": "https:\/\/img.lulustream.co\/lwng2eg8cvwa.jpg"
+    },
+    "next_movie_data": {
+        "id": "1205",
+        "title": "Teresa Ferrer - 08-04-21",
+        "poster": "https:\/\/img.lulustream.co\/bgnb824xp0ji.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

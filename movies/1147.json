@@ -1,0 +1,48 @@
+{
+    "id": "1147",
+    "title": "Vika Borja - 01-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/qrawvafn4wuh.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/qrawvafn4wuh_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/oddhj42h1ue38r18.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/oddhj42h1ue38r18.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/qrawvafn4wuh"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/eqt3gnpwb0pu"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1146",
+        "title": "Tatiana - 30-01-21",
+        "poster": "https:\/\/img.lulustream.co\/3debpnm8o6xy.jpg"
+    },
+    "next_movie_data": {
+        "id": "1148",
+        "title": "Mia Sanz - 02-02-21",
+        "poster": "https:\/\/img.lulustream.co\/ci5ud2jos3nz.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

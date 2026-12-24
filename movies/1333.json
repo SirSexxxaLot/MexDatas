@@ -1,0 +1,48 @@
+{
+    "id": "1333",
+    "title": "Mia Sanz - 14-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/k1744icy1ars.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/k1744icy1ars_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/8u6le7kthv7vjewt.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/8u6le7kthv7vjewt.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "116",
+            "name": "Mia Sanz",
+            "actor_image": "",
+            "movie_count": 17
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/k1744icy1ars"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/te23qigfzu0t"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1332",
+        "title": "Salome Gil - 13-08-21",
+        "poster": "https:\/\/img.lulustream.co\/ouarmo6wbu1n.jpg"
+    },
+    "next_movie_data": {
+        "id": "1334",
+        "title": "Jessica Sodi - 15-08-21",
+        "poster": "https:\/\/img.lulustream.co\/h1kwdx3zb6z2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

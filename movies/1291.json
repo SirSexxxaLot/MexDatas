@@ -1,0 +1,54 @@
+{
+    "id": "1291",
+    "title": "Analia Lipha - Vika Borja - 30-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/r1lq4xstx3g4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/r1lq4xstx3g4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6maskwik2cndxukf.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6maskwik2cndxukf.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "74",
+            "name": "Analia Lipha",
+            "actor_image": "",
+            "movie_count": 25
+        },
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/r1lq4xstx3g4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/es8zw2yptql3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1290",
+        "title": "Dasha - 29-06-21",
+        "poster": "https:\/\/img.lulustream.co\/r3lhfgp8jxhf.jpg"
+    },
+    "next_movie_data": {
+        "id": "1292",
+        "title": "Esmeralda Duarte - Pamela Rios - 01-07-21",
+        "poster": "https:\/\/img.lulustream.co\/ii6ihvlmi25v.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

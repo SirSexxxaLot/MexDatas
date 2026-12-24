@@ -1,0 +1,48 @@
+{
+    "id": "1236",
+    "title": "Silvia Santez - 07-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/d3zib7652yoj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/d3zib7652yoj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9v2n80pp11ibcmeg.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9v2n80pp11ibcmeg.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "28",
+            "name": "Silvia Santez",
+            "actor_image": "",
+            "movie_count": 33
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/d3zib7652yoj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/velwu7tkot5s"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1235",
+        "title": "Pecosa - 06-05-21",
+        "poster": "https:\/\/img.lulustream.co\/a4qh82wtcyeb.jpg"
+    },
+    "next_movie_data": {
+        "id": "1237",
+        "title": "Dasha - 08-05-21",
+        "poster": "https:\/\/img.lulustream.co\/ga4atz7tb2oe.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

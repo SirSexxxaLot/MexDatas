@@ -1,0 +1,48 @@
+{
+    "id": "1264",
+    "title": "Mia Sanz - 03-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/f79aw9i8uid8.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/f79aw9i8uid8_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/46iundhol5xojcu0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/46iundhol5xojcu0.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "116",
+            "name": "Mia Sanz",
+            "actor_image": "",
+            "movie_count": 17
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/f79aw9i8uid8"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/er9ilfwona2v"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1263",
+        "title": "Analia Lipha - 02-06-21",
+        "poster": "https:\/\/img.lulustream.co\/d4j4fgcozp41.jpg"
+    },
+    "next_movie_data": {
+        "id": "1265",
+        "title": "Coco Duarte - 04-06-21",
+        "poster": "https:\/\/img.lulustream.co\/aip2kgw66p4h.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

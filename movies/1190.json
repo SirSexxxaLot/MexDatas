@@ -1,0 +1,48 @@
+{
+    "id": "1190",
+    "title": "Kari Cachonda - 23-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/qqgefq94m527.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/qqgefq94m527_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9v71jrwqruimgy3v.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9v71jrwqruimgy3v.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "27",
+            "name": "Kari Cachonda",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/qqgefq94m527"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8h0dsow6b4qc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1189",
+        "title": "Teresa Ferrer - 22-03-21",
+        "poster": "https:\/\/img.lulustream.co\/oh2ocyrhi9p7.jpg"
+    },
+    "next_movie_data": {
+        "id": "1191",
+        "title": "Sol Raven - 24-03-21",
+        "poster": "https:\/\/img.lulustream.co\/prm2085h6usz.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

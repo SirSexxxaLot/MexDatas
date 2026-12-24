@@ -1,0 +1,49 @@
+{
+    "id": "1240",
+    "title": "Teresa Ferrer - 10-05-21",
+    "year": 2021,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/91lnrvfza397.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/91lnrvfza397_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/v4tn1fsqrz6lfwqx.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/v4tn1fsqrz6lfwqx.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/91lnrvfza397"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/8r5j3azjoocu"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1239",
+        "title": "Susy Gala - 09-05-21",
+        "poster": "https:\/\/img.lulustream.co\/8945kw4del0f.jpg"
+    },
+    "next_movie_data": {
+        "id": "1241",
+        "title": "Angie Miller - 11-05-21",
+        "poster": "https:\/\/img.lulustream.co\/ehlzkm8olfj4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,0 +1,54 @@
+{
+    "id": "1164",
+    "title": "Mila Fox - 20-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/7gtp7eqgz4b9.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/7gtp7eqgz4b9_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/a3nzau75pbg3xyj9.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/a3nzau75pbg3xyj9.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 67
+        },
+        {
+            "id": "215",
+            "name": "Mila Fox",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/7gtp7eqgz4b9"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/slf2j7bozwex"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1163",
+        "title": "Coco Duarte - 19-02-21",
+        "poster": "https:\/\/img.lulustream.co\/6xm28erfyvwo.jpg"
+    },
+    "next_movie_data": {
+        "id": "1165",
+        "title": "Citah - 22-02-21",
+        "poster": "https:\/\/img.lulustream.co\/lb63ahoa9eyq.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

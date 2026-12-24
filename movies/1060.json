@@ -1,7 +1,7 @@
 {
     "id": "1060",
     "title": "Silvana Martell - 19-10-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/1yaafoopklwp.jpg",
@@ -15,10 +15,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "209",
-            "name": "Silvana Martell",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/rs1zc1udj4os.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

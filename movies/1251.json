@@ -1,0 +1,48 @@
+{
+    "id": "1251",
+    "title": "Emily Thorne - 21-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/8ocpld5j4c1w.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/8ocpld5j4c1w_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/w8ui2baiovlupbzc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/w8ui2baiovlupbzc.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/8ocpld5j4c1w"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/0cgcoc2i0uv7"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1250",
+        "title": "Pecosa - 20-05-21",
+        "poster": "https:\/\/img.lulustream.co\/q0cy8x5zoy15.jpg"
+    },
+    "next_movie_data": {
+        "id": "1252",
+        "title": "Mia Sanz - 22-05-21",
+        "poster": "https:\/\/img.lulustream.co\/tonds1mfqeac.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

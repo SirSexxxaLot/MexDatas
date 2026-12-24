@@ -1,0 +1,48 @@
+{
+    "id": "1167",
+    "title": "Analia Lipha - 24-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/jxmx04770bib.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/jxmx04770bib_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zeli243ikyrpe5ql.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zeli243ikyrpe5ql.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "74",
+            "name": "Analia Lipha",
+            "actor_image": "",
+            "movie_count": 25
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/jxmx04770bib"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dc2hlpkohri4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1166",
+        "title": "Mia Sanz - 23-02-21",
+        "poster": "https:\/\/img.lulustream.co\/zte7yvek9269.jpg"
+    },
+    "next_movie_data": {
+        "id": "1168",
+        "title": "Pecosa - 25-02-21",
+        "poster": "https:\/\/img.lulustream.co\/q8is99qiku9n.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

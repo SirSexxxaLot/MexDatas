@@ -1,0 +1,48 @@
+{
+    "id": "1226",
+    "title": "Amy Amor - 29-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/zsdpkv8xwuh4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/zsdpkv8xwuh4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/szq6hh9kb232ydsl.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/szq6hh9kb232ydsl.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 67
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/zsdpkv8xwuh4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xfklbpszp6ea"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1225",
+        "title": "Citah - Pecosa - 28-04-21",
+        "poster": "https:\/\/img.lulustream.co\/v1gt45b9mggy.jpg"
+    },
+    "next_movie_data": {
+        "id": "1227",
+        "title": "Coco Duarte - 30-04-21",
+        "poster": "https:\/\/img.lulustream.co\/ste69s0xcgxq.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

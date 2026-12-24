@@ -1,0 +1,49 @@
+{
+    "id": "1237",
+    "title": "Dasha - 08-05-21",
+    "year": 2021,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ga4atz7tb2oe.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ga4atz7tb2oe_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kjh1bymyypib6mqd.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kjh1bymyypib6mqd.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "112",
+            "name": "Dasha",
+            "actor_image": "",
+            "movie_count": 11
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ga4atz7tb2oe"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/njfq2b7qc0kv"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1236",
+        "title": "Silvia Santez - 07-05-21",
+        "poster": "https:\/\/img.lulustream.co\/d3zib7652yoj.jpg"
+    },
+    "next_movie_data": {
+        "id": "1238",
+        "title": "Pamela Rios - 01-01-21",
+        "poster": "https:\/\/img.lulustream.co\/wu5wlhb2ixqz.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

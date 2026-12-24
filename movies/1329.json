@@ -1,0 +1,48 @@
+{
+    "id": "1329",
+    "title": "Gali Diva - 10-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/m0vbrxhx66e5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/m0vbrxhx66e5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/d0u7nym4mscv4p2c.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/d0u7nym4mscv4p2c.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "55",
+            "name": "Gali Diva",
+            "actor_image": "",
+            "movie_count": 60
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/m0vbrxhx66e5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xce1ow1lmkvr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1328",
+        "title": "Angie Miller - 09-08-21",
+        "poster": "https:\/\/img.lulustream.co\/gl6d5e8hbbr5.jpg"
+    },
+    "next_movie_data": {
+        "id": "1330",
+        "title": "Dana Sofia - 11-08-21",
+        "poster": "https:\/\/img.lulustream.co\/doh0maqsmgw4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

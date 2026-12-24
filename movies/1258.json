@@ -1,0 +1,48 @@
+{
+    "id": "1258",
+    "title": "Susy Gala - 28-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/jddybwyndew1.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/jddybwyndew1_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/cml9spx5rciokqqp.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/cml9spx5rciokqqp.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "219",
+            "name": "Susy Gala",
+            "actor_image": "",
+            "movie_count": 2
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/jddybwyndew1"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/dpjsa68wdh94"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1257",
+        "title": "Gali Diva - 27-05-21",
+        "poster": "https:\/\/img.lulustream.co\/fm5hy2jqa1p2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1259",
+        "title": "Pamela Rios - 29-05-21",
+        "poster": "https:\/\/img.lulustream.co\/5uw2evhwswy2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

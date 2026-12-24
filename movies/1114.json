@@ -1,7 +1,7 @@
 {
     "id": "1114",
     "title": "Citah - 23-12-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/4v1pphgpfj0k.jpg",
@@ -18,7 +18,7 @@
             "id": "188",
             "name": "Citah",
             "actor_image": "",
-            "movie_count": 7
+            "movie_count": 20
         }
     ],
     "sources": [
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/krl4rqm7v004.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:00+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

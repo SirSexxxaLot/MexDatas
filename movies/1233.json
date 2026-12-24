@@ -1,0 +1,48 @@
+{
+    "id": "1233",
+    "title": "Katrina Moreno - 04-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/fg68afl32rby.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/fg68afl32rby_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/5wcymak7zz5v4f35.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/5wcymak7zz5v4f35.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "194",
+            "name": "Katrina Moreno",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/fg68afl32rby"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bfwo5pm0yx5q"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1232",
+        "title": "Pamela Rios - 02-05-21",
+        "poster": "https:\/\/img.lulustream.co\/20ojc0p0liws.jpg"
+    },
+    "next_movie_data": {
+        "id": "1234",
+        "title": "Emily Thorne - 05-05-21",
+        "poster": "https:\/\/img.lulustream.co\/u9i8uo90dq0k.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

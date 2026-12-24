@@ -1,0 +1,48 @@
+{
+    "id": "1306",
+    "title": "Dasha - 16-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/qz9xe8e6ogrm.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/qz9xe8e6ogrm_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/9fxfueda5xxa7ycn.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/9fxfueda5xxa7ycn.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "112",
+            "name": "Dasha",
+            "actor_image": "",
+            "movie_count": 11
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/qz9xe8e6ogrm"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/jo9duto4vteq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1305",
+        "title": "Vika Borja - 15-07-21",
+        "poster": "https:\/\/img.lulustream.co\/fvenzkogvlr6.jpg"
+    },
+    "next_movie_data": {
+        "id": "1307",
+        "title": "Esmeralda Duarte - 17-07-21",
+        "poster": "https:\/\/img.lulustream.co\/j3ckzpgidwsl.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

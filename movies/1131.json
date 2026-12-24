@@ -1,0 +1,48 @@
+{
+    "id": "1131",
+    "title": "Angie Miller - 13-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/x4cswptypd1i.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/x4cswptypd1i_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/4hci4ay5ieflue68.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/4hci4ay5ieflue68.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/x4cswptypd1i"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qko0ypidihd2"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1130",
+        "title": "Alexandra Paris - 12-01-21",
+        "poster": "https:\/\/img.lulustream.co\/sz59rptgh28h.jpg"
+    },
+    "next_movie_data": {
+        "id": "1132",
+        "title": "Salome Gil - 14-01-21",
+        "poster": "https:\/\/img.lulustream.co\/9dgqrsm8ulfs.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

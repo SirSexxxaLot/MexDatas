@@ -1,14 +1,14 @@
 {
     "id": "194",
     "title": "Mica Spengler - 13-10-25",
-    "year": 2026,
+    "year": 2025,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/m7r4kud8hp0p.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/m7r4kud8hp0p_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/k0ujk2c41xmpwjge.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/k0ujk2c41xmpwjge.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/k0ujk2c41xmpwjge.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/k0ujk2c41xmpwjge.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/m7r4kud8hp0p.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/m7r4kud8hp0p_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -55,5 +55,5 @@
         "poster": "https:\/\/imgds.net\/snaps\/yuo21m3pr7y4qxxp.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:52+03:00"
 }

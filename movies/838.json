@@ -1,7 +1,7 @@
 {
     "id": "838",
     "title": "Giselle Montes - Yamileth Ramirez - 01-08-23",
-    "year": 2026,
+    "year": 2023,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -20,12 +20,6 @@
             "name": "Giselle Montes",
             "actor_image": "",
             "movie_count": 8
-        },
-        {
-            "id": "129",
-            "name": "Yamileth Ramirez",
-            "actor_image": "",
-            "movie_count": 1
         }
     ],
     "sources": [
@@ -61,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/obdnaqfgrwqv.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

@@ -1,0 +1,48 @@
+{
+    "id": "1210",
+    "title": "Pamela Rios - 13-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/qmjf7amssrpj.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/qmjf7amssrpj_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/n714l7ylzqgrzgbc.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/n714l7ylzqgrzgbc.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/qmjf7amssrpj"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/97q90ahzd8is"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1209",
+        "title": "Citah - 12-04-21",
+        "poster": "https:\/\/img.lulustream.co\/6d94ku7pp60d.jpg"
+    },
+    "next_movie_data": {
+        "id": "1211",
+        "title": "Coco Duarte - 14-04-21",
+        "poster": "https:\/\/img.lulustream.co\/ckc0nryryk3t.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

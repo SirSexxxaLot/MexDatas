@@ -1,0 +1,48 @@
+{
+    "id": "1331",
+    "title": "Citah Hot - 12-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/7q2sg69saisl.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/7q2sg69saisl_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/dh7c99y4so99m14x.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/dh7c99y4so99m14x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/7q2sg69saisl"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/rs9z9bhbu98o"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1330",
+        "title": "Dana Sofia - 11-08-21",
+        "poster": "https:\/\/img.lulustream.co\/doh0maqsmgw4.jpg"
+    },
+    "next_movie_data": {
+        "id": "1332",
+        "title": "Salome Gil - 13-08-21",
+        "poster": "https:\/\/img.lulustream.co\/ouarmo6wbu1n.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

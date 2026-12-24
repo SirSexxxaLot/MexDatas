@@ -1,0 +1,48 @@
+{
+    "id": "1196",
+    "title": "Citah - 30-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/0rh83trzxx5u.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/0rh83trzxx5u_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/q3048veagm4hs0yt.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/q3048veagm4hs0yt.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/0rh83trzxx5u"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/5cjrlj47z31e"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1195",
+        "title": "Pamela Rios - 29-03-21",
+        "poster": "https:\/\/img.lulustream.co\/j3vmudn488h3.jpg"
+    },
+    "next_movie_data": {
+        "id": "1197",
+        "title": "Silvia Santez - 31-03-21",
+        "poster": "https:\/\/img.lulustream.co\/w3wcd0yzl7ht.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1296",
+    "title": "Emily Thorne - 06-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/odvcwf9b7kdq.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/odvcwf9b7kdq_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/m1xmp3uz7zo60x2j.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/m1xmp3uz7zo60x2j.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/odvcwf9b7kdq"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ns6h1w9wyyhn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1295",
+        "title": "Citah - 05-07-21",
+        "poster": "https:\/\/img.lulustream.co\/xs5wvyl1ij2v.jpg"
+    },
+    "next_movie_data": {
+        "id": "1297",
+        "title": "Pecosa - 07-07-21",
+        "poster": "https:\/\/img.lulustream.co\/7fpb46up4fth.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

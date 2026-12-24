@@ -1,0 +1,48 @@
+{
+    "id": "1169",
+    "title": "Emily Thorne - 26-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/u7cx9fye5gls.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/u7cx9fye5gls_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ukwgq8uqxdsrzvy9.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ukwgq8uqxdsrzvy9.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/u7cx9fye5gls"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/d8mqqooxsm7x"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1168",
+        "title": "Pecosa - 25-02-21",
+        "poster": "https:\/\/img.lulustream.co\/q8is99qiku9n.jpg"
+    },
+    "next_movie_data": {
+        "id": "1170",
+        "title": "Celeste Meneses - 27-02-21",
+        "poster": "https:\/\/img.lulustream.co\/t28bpozupjoo.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

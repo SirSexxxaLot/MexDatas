@@ -1,0 +1,48 @@
+{
+    "id": "1214",
+    "title": "Angie Miller - 17-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ihf2v5o7goj8.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ihf2v5o7goj8_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/s5lrjy74428l03cr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/s5lrjy74428l03cr.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ihf2v5o7goj8"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/l0lat2km2wfc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1213",
+        "title": "Shela Ortega - 16-04-21",
+        "poster": "https:\/\/img.lulustream.co\/s6r4a5zt2pi5.jpg"
+    },
+    "next_movie_data": {
+        "id": "1215",
+        "title": "Dasha - 18-04-21",
+        "poster": "https:\/\/img.lulustream.co\/moairdzgahg7.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

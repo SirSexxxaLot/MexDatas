@@ -1,0 +1,48 @@
+{
+    "id": "1221",
+    "title": "Analia Lipha - 24-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/prt4o3w9jnhs.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/prt4o3w9jnhs_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6zbgxbufu181z7wk.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6zbgxbufu181z7wk.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "74",
+            "name": "Analia Lipha",
+            "actor_image": "",
+            "movie_count": 25
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/prt4o3w9jnhs"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/l8xvublapn1x"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1220",
+        "title": "Teresa Ferrer - 23-04-21",
+        "poster": "https:\/\/img.lulustream.co\/n0r9dn6r6ya1.jpg"
+    },
+    "next_movie_data": {
+        "id": "1222",
+        "title": "Ann Rides - 25-04-21",
+        "poster": "https:\/\/img.lulustream.co\/vyoeibfwdr93.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,7 +1,7 @@
 {
     "id": "869",
     "title": "Amia Miley - 09-12-18",
-    "year": 2026,
+    "year": 2018,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/vx2sycua7l1w.jpg",
@@ -15,10 +15,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "159",
-            "name": "Amia Miley",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/kqr8lsr5njlv.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

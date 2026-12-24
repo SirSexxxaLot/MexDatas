@@ -1,14 +1,14 @@
 {
     "id": "344",
     "title": "Alejandra Palacios - 29-03-25",
-    "year": 2026,
+    "year": 2025,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/3b2pvvtccwc1.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/3b2pvvtccwc1_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/aca0h4zt56l8u4pt.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/aca0h4zt56l8u4pt.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/aca0h4zt56l8u4pt.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/aca0h4zt56l8u4pt.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/3b2pvvtccwc1.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/3b2pvvtccwc1_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/7jgakf8tv2cx.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

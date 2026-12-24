@@ -1,0 +1,48 @@
+{
+    "id": "1290",
+    "title": "Dasha - 29-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/r3lhfgp8jxhf.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/r3lhfgp8jxhf_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1f6uqk2obgfde5s6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1f6uqk2obgfde5s6.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "112",
+            "name": "Dasha",
+            "actor_image": "",
+            "movie_count": 11
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/r3lhfgp8jxhf"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/6c5frlbruzgo"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1289",
+        "title": "Angie Miller - 28-06-21",
+        "poster": "https:\/\/img.lulustream.co\/6safyiqs7ezc.jpg"
+    },
+    "next_movie_data": {
+        "id": "1291",
+        "title": "Analia Lipha - Vika Borja - 30-06-21",
+        "poster": "https:\/\/img.lulustream.co\/r1lq4xstx3g4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

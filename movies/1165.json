@@ -1,0 +1,48 @@
+{
+    "id": "1165",
+    "title": "Citah - 22-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/lb63ahoa9eyq.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/lb63ahoa9eyq_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/8lse3bhsou62cvdw.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/8lse3bhsou62cvdw.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/lb63ahoa9eyq"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mwhgq6x2asco"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1164",
+        "title": "Mila Fox - 20-02-21",
+        "poster": "https:\/\/img.lulustream.co\/7gtp7eqgz4b9.jpg"
+    },
+    "next_movie_data": {
+        "id": "1166",
+        "title": "Mia Sanz - 23-02-21",
+        "poster": "https:\/\/img.lulustream.co\/zte7yvek9269.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

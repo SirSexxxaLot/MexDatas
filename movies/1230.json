@@ -1,0 +1,48 @@
+{
+    "id": "1230",
+    "title": "Vika Borja - 01-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/esja9o8yo34v.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/esja9o8yo34v_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/zkfefwpqmtvw9mwp.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/zkfefwpqmtvw9mwp.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/esja9o8yo34v"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/k4xwf5o1zqw2"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1229",
+        "title": "Vika Borja - 01-05-21",
+        "poster": "https:\/\/img.lulustream.co\/g3cprljz2hq2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1231",
+        "title": "Vika Borja - 01-05-21",
+        "poster": "https:\/\/img.lulustream.co\/rg6s2z2ivxte.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

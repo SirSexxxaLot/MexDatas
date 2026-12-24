@@ -1,0 +1,48 @@
+{
+    "id": "1151",
+    "title": "Analia Lipha - 05-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/acuzm6ly90su.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/acuzm6ly90su_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/p5ph0u6qp4hvjxol.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/p5ph0u6qp4hvjxol.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "74",
+            "name": "Analia Lipha",
+            "actor_image": "",
+            "movie_count": 25
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/acuzm6ly90su"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/44oyymnpekzl"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1150",
+        "title": "Salome Gil - 04-02-21",
+        "poster": "https:\/\/img.lulustream.co\/f3aam57ictrh.jpg"
+    },
+    "next_movie_data": {
+        "id": "1152",
+        "title": "Pamela Rios - 08-02-21",
+        "poster": "https:\/\/img.lulustream.co\/2qewe0cxz9y5.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

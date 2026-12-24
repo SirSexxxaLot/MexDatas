@@ -1,0 +1,48 @@
+{
+    "id": "1228",
+    "title": "Vika Borja - 01-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/bm318x57u0zo.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/bm318x57u0zo_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/bfoxf88rvbmazbc5.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/bfoxf88rvbmazbc5.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/bm318x57u0zo"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/b2ogwesiz9g8"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1227",
+        "title": "Coco Duarte - 30-04-21",
+        "poster": "https:\/\/img.lulustream.co\/ste69s0xcgxq.jpg"
+    },
+    "next_movie_data": {
+        "id": "1229",
+        "title": "Vika Borja - 01-05-21",
+        "poster": "https:\/\/img.lulustream.co\/g3cprljz2hq2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,7 +1,7 @@
 {
     "id": "964",
     "title": "Pecosa - 15-05-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/55yh70a1noh3.jpg",
@@ -18,7 +18,7 @@
             "id": "145",
             "name": "Pecosa",
             "actor_image": "",
-            "movie_count": 6
+            "movie_count": 18
         }
     ],
     "sources": [
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/fu9j8cp3jzu0.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

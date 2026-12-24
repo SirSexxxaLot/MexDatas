@@ -1,0 +1,48 @@
+{
+    "id": "1211",
+    "title": "Coco Duarte - 14-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ckc0nryryk3t.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ckc0nryryk3t_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/wj1q4kr7d1w9k0su.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/wj1q4kr7d1w9k0su.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "214",
+            "name": "Coco Duarte",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ckc0nryryk3t"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3jl5gg8rd5nh"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1210",
+        "title": "Pamela Rios - 13-04-21",
+        "poster": "https:\/\/img.lulustream.co\/qmjf7amssrpj.jpg"
+    },
+    "next_movie_data": {
+        "id": "1212",
+        "title": "Silvia Santez - 15-04-21",
+        "poster": "https:\/\/img.lulustream.co\/jc5q732486l5.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

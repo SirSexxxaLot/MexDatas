@@ -1,0 +1,48 @@
+{
+    "id": "1182",
+    "title": "Daniela Gomez - 13-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/m05wvhqziniq.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/m05wvhqziniq_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1ijv728fj4k1ivua.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1ijv728fj4k1ivua.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "120",
+            "name": "Daniela Gomez",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/m05wvhqziniq"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/oyo4apj0epxg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1181",
+        "title": "Pecosa - 12-03-21",
+        "poster": "https:\/\/img.lulustream.co\/o6a550ewfsv4.jpg"
+    },
+    "next_movie_data": {
+        "id": "1183",
+        "title": "Angie Miller - 15-03-21",
+        "poster": "https:\/\/img.lulustream.co\/13p0d11dgl9p.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

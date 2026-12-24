@@ -1,0 +1,48 @@
+{
+    "id": "1318",
+    "title": "Citah Hot - 29-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/d13tl91vyj79.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/d13tl91vyj79_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/u5z9nz2a9ptbuohn.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/u5z9nz2a9ptbuohn.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/d13tl91vyj79"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/e08ayo94kcij"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1317",
+        "title": "Pecosa - 28-07-21",
+        "poster": "https:\/\/img.lulustream.co\/72v9efawionu.jpg"
+    },
+    "next_movie_data": {
+        "id": "1319",
+        "title": "Silvia Santez - 30-07-21",
+        "poster": "https:\/\/img.lulustream.co\/otprpk0zve8s.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

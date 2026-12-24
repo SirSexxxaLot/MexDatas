@@ -3,12 +3,12 @@
     "title": "Sofia Miller - 31-05-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/bgu7euxklthh.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/bgu7euxklthh_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/nw5usa455vfj28lq.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/nw5usa455vfj28lq.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/nw5usa455vfj28lq.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/nw5usa455vfj28lq.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/bgu7euxklthh.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/bgu7euxklthh_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -16,10 +16,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "42",
-            "name": "Sofia Miller",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/6l14xnwyr65s.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:52+03:00"
 }

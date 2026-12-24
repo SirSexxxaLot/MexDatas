@@ -1,0 +1,48 @@
+{
+    "id": "1235",
+    "title": "Pecosa - 06-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/a4qh82wtcyeb.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/a4qh82wtcyeb_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/dwoy3gxyybjsg9wu.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/dwoy3gxyybjsg9wu.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 18
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/a4qh82wtcyeb"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qvwe58tucc7o"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1234",
+        "title": "Emily Thorne - 05-05-21",
+        "poster": "https:\/\/img.lulustream.co\/u9i8uo90dq0k.jpg"
+    },
+    "next_movie_data": {
+        "id": "1236",
+        "title": "Silvia Santez - 07-05-21",
+        "poster": "https:\/\/img.lulustream.co\/d3zib7652yoj.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

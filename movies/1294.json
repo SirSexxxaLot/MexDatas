@@ -1,0 +1,48 @@
+{
+    "id": "1294",
+    "title": "Melany Lopez - 04-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/sgp4ci3k2zr9.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/sgp4ci3k2zr9_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/5ns25124y82e6n7u.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/5ns25124y82e6n7u.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 67
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/sgp4ci3k2zr9"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/0niv89or4rch"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1293",
+        "title": "Teresa Ferrer - 02-07-21",
+        "poster": "https:\/\/img.lulustream.co\/d05xp9nn38ec.jpg"
+    },
+    "next_movie_data": {
+        "id": "1295",
+        "title": "Citah - 05-07-21",
+        "poster": "https:\/\/img.lulustream.co\/xs5wvyl1ij2v.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

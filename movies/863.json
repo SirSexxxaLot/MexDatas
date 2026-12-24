@@ -1,7 +1,7 @@
 {
     "id": "863",
     "title": "Bruna Vieira - 07-11-18",
-    "year": 2026,
+    "year": 2018,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/9h2x51yzx23k.jpg",
@@ -15,10 +15,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "155",
-            "name": "Bruna Vieira",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -36,7 +36,7 @@
     "previous_movie_data": {
         "id": "862",
         "title": "Roxy Panther - 02-11-18",
-        "poster": "https:\/\/img.lulustream.co\/efjjqaglb93r.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/x8f8qyctycbxgbva.jpg"
     },
     "next_movie_data": {
         "id": "864",
@@ -44,5 +44,5 @@
         "poster": "https:\/\/img.lulustream.co\/5abivdiwtb9p.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

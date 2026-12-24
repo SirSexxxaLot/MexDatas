@@ -1,0 +1,48 @@
+{
+    "id": "1330",
+    "title": "Dana Sofia - 11-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/doh0maqsmgw4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/doh0maqsmgw4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fphjg2ipvn85r7w2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fphjg2ipvn85r7w2.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "221",
+            "name": "Dana Sofia",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/doh0maqsmgw4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/adp7juk5w5tn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1329",
+        "title": "Gali Diva - 10-08-21",
+        "poster": "https:\/\/img.lulustream.co\/m0vbrxhx66e5.jpg"
+    },
+    "next_movie_data": {
+        "id": "1331",
+        "title": "Citah Hot - 12-08-21",
+        "poster": "https:\/\/img.lulustream.co\/7q2sg69saisl.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

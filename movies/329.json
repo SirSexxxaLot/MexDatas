@@ -1,9 +1,9 @@
 {
     "id": "329",
     "title": "Aisha Ferrari - 13-04-25",
-    "year": 2026,
+    "year": 2025,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/o5pkgu3py7jv.jpg",
     "backdrop": "https:\/\/img.lulustream.co\/o5pkgu3py7jv_x.jpg",
@@ -16,10 +16,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "124",
-            "name": "Aisha Ferrari",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/38uuw9k1dvfk.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

@@ -1,7 +1,7 @@
 {
     "id": "462",
     "title": "Dasha - 01-12-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -19,7 +19,7 @@
             "id": "112",
             "name": "Dasha",
             "actor_image": "",
-            "movie_count": 3
+            "movie_count": 11
         }
     ],
     "sources": [
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "461",
         "title": "Dasha - 01-12-24 4k",
-        "poster": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/zhjfdp95cz39pq9x.jpg"
     },
     "next_movie_data": {
         "id": "463",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/13nu2s4axong.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

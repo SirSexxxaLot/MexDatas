@@ -1,0 +1,54 @@
+{
+    "id": "1322",
+    "title": "Teresa Ferrer - Angie Miller - 02-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/9l8zx2j7r72o.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/9l8zx2j7r72o_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/iaqpzczb1ttrkvq6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/iaqpzczb1ttrkvq6.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/9l8zx2j7r72o"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/olfcmed61fcd"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1321",
+        "title": "Esmeralda Duarte - 01-08-21",
+        "poster": "https:\/\/img.lulustream.co\/6cmzey2ma44o.jpg"
+    },
+    "next_movie_data": {
+        "id": "1323",
+        "title": "Dasha - 03-08-21",
+        "poster": "https:\/\/img.lulustream.co\/p3nqhxqb92g4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

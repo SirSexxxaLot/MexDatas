@@ -1,0 +1,48 @@
+{
+    "id": "1266",
+    "title": "Pecosa - 05-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/qymm38hane7s.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/qymm38hane7s_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1xqgi0y720jx1t8s.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1xqgi0y720jx1t8s.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 18
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/qymm38hane7s"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/b250sseibbc9"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1265",
+        "title": "Coco Duarte - 04-06-21",
+        "poster": "https:\/\/img.lulustream.co\/aip2kgw66p4h.jpg"
+    },
+    "next_movie_data": {
+        "id": "1267",
+        "title": "Camila Mush - 06-06-21",
+        "poster": "https:\/\/img.lulustream.co\/beguihswj8xd.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

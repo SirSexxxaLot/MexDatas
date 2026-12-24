@@ -1,7 +1,7 @@
 {
     "id": "974",
     "title": "Citah - Pecosa - 05-06-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/nrw4rv1e8usq.jpg",
@@ -18,13 +18,13 @@
             "id": "145",
             "name": "Pecosa",
             "actor_image": "",
-            "movie_count": 6
+            "movie_count": 18
         },
         {
             "id": "188",
             "name": "Citah",
             "actor_image": "",
-            "movie_count": 7
+            "movie_count": 20
         }
     ],
     "sources": [
@@ -50,5 +50,5 @@
         "poster": "https:\/\/img.lulustream.co\/rq5es6ils85p.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

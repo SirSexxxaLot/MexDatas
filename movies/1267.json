@@ -1,0 +1,48 @@
+{
+    "id": "1267",
+    "title": "Camila Mush - 06-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/beguihswj8xd.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/beguihswj8xd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1tdcnvoxu6k6l3po.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1tdcnvoxu6k6l3po.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "223",
+            "name": "Camila Mush",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/beguihswj8xd"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/f4lf754c6z6f"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1266",
+        "title": "Pecosa - 05-06-21",
+        "poster": "https:\/\/img.lulustream.co\/qymm38hane7s.jpg"
+    },
+    "next_movie_data": {
+        "id": "1268",
+        "title": "Teresa Ferrer - 07-06-21",
+        "poster": "https:\/\/img.lulustream.co\/qcu6aw71fr0o.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

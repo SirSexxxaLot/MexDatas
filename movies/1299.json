@@ -1,0 +1,48 @@
+{
+    "id": "1299",
+    "title": "Sol Raven - 09-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/c2upkm98pkoc.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/c2upkm98pkoc_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/vgk2q7oow0c65dy6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/vgk2q7oow0c65dy6.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "58",
+            "name": "Sol Raven",
+            "actor_image": "",
+            "movie_count": 28
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/c2upkm98pkoc"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/vebf73sv2vxz"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1298",
+        "title": "Dana Sofia - 08-07-21",
+        "poster": "https:\/\/img.lulustream.co\/c26x1ytoadhf.jpg"
+    },
+    "next_movie_data": {
+        "id": "1300",
+        "title": "Pamela Rios - 10-07-21",
+        "poster": "https:\/\/img.lulustream.co\/st2a3je5iftq.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

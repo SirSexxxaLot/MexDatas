@@ -1,7 +1,7 @@
 {
     "id": "1011",
     "title": "Teresa Ferrer - Vika Borja - 11-08-20",
-    "year": 2026,
+    "year": 2020,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/8hzwxdcilnc8.jpg",
@@ -18,13 +18,13 @@
             "id": "115",
             "name": "Vika Borja",
             "actor_image": "",
-            "movie_count": 14
+            "movie_count": 27
         },
         {
             "id": "169",
             "name": "Teresa Ferrer",
             "actor_image": "",
-            "movie_count": 30
+            "movie_count": 50
         }
     ],
     "sources": [
@@ -50,5 +50,5 @@
         "poster": "https:\/\/img.lulustream.co\/mlp6qsfefamg.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

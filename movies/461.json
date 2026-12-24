@@ -1,14 +1,14 @@
 {
     "id": "461",
     "title": "Dasha - 01-12-24 4k",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/zhjfdp95cz39pq9x.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/zhjfdp95cz39pq9x.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/zhjfdp95cz39pq9x.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/zhjfdp95cz39pq9x.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/w3mg8zu0g5hu_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -19,7 +19,7 @@
             "id": "112",
             "name": "Dasha",
             "actor_image": "",
-            "movie_count": 3
+            "movie_count": 11
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/ivz7eabwg2sj.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

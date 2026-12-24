@@ -1,7 +1,7 @@
 {
     "id": "351",
     "title": "Lorena Doll - 21-03-25",
-    "year": 2026,
+    "year": 2025,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -16,10 +16,10 @@
     "categories": [],
     "actors": [
         {
-            "id": "121",
-            "name": "Lorena Doll",
+            "id": "130",
+            "name": "Unnamed",
             "actor_image": "",
-            "movie_count": 1
+            "movie_count": 67
         }
     ],
     "sources": [
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/c13j04kqob8j.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

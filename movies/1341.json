@@ -1,0 +1,48 @@
+{
+    "id": "1341",
+    "title": "Esmeralda Duarte - 22-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/a08y0d9fs39h.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/a08y0d9fs39h_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/hyzaoubs3ogs28iq.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/hyzaoubs3ogs28iq.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "109",
+            "name": "Esmeralda Duarte",
+            "actor_image": "",
+            "movie_count": 6
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/a08y0d9fs39h"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/82dlsbkesr6p"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1340",
+        "title": "Citah - Pecosa - 21-08-21",
+        "poster": "https:\/\/img.lulustream.co\/vv7kfph9dsw0.jpg"
+    },
+    "next_movie_data": {
+        "id": "1342",
+        "title": "Angie Miller - Teresa Ferrer - 23-08-21",
+        "poster": "https:\/\/img.lulustream.co\/5inj4rmaeaf1.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1144",
+    "title": "Emily Thorne - 28-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/p48tg6zr9syx.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/p48tg6zr9syx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/h5y17x56mz58k875.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/h5y17x56mz58k875.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/p48tg6zr9syx"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/wni9gr5ldtfk"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1143",
+        "title": "Teresa Ferrer - 27-01-21",
+        "poster": "https:\/\/img.lulustream.co\/y3gczwwdica2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1145",
+        "title": "Angie Miller - 29-01-21",
+        "poster": "https:\/\/img.lulustream.co\/1ewfnzr4botb.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1217",
+    "title": "Katrina Moreno - 20-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/lh7fs0igvaxa.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/lh7fs0igvaxa_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/f3vgxnydhgcsm74o.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/f3vgxnydhgcsm74o.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "194",
+            "name": "Katrina Moreno",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/lh7fs0igvaxa"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/rburg091y8ls"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1216",
+        "title": "Vika Borja - 19-04-21",
+        "poster": "https:\/\/img.lulustream.co\/64c2r40vc1rv.jpg"
+    },
+    "next_movie_data": {
+        "id": "1218",
+        "title": "Mia Sanz - 21-04-21",
+        "poster": "https:\/\/img.lulustream.co\/9afmir1nkv10.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

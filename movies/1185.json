@@ -1,0 +1,48 @@
+{
+    "id": "1185",
+    "title": "Barbara Mont - 17-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/o6lnnjdm383e.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/o6lnnjdm383e_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/urhhjf30sqow1r9u.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/urhhjf30sqow1r9u.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 67
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/o6lnnjdm383e"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bk2ebuuurzk1"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1184",
+        "title": "Mia Sanz - 16-03-21",
+        "poster": "https:\/\/img.lulustream.co\/3hznvhwc9xmg.jpg"
+    },
+    "next_movie_data": {
+        "id": "1186",
+        "title": "Kourtney Love - 18-03-21",
+        "poster": "https:\/\/img.lulustream.co\/x8b9w89quomn.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

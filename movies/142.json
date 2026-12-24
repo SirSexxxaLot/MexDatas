@@ -3,12 +3,12 @@
     "title": "Estella Osorio - 20-02-26",
     "year": 2026,
     "language": "tr",
-    "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
+    "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/cqak90ztvkbm.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/cqak90ztvkbm_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/3h5mqhq0braoys7b.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/3h5mqhq0braoys7b.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/3h5mqhq0braoys7b.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/3h5mqhq0braoys7b.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/cqak90ztvkbm.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/cqak90ztvkbm_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/t1w0h22s5gr6.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

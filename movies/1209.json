@@ -1,0 +1,48 @@
+{
+    "id": "1209",
+    "title": "Citah - 12-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/6d94ku7pp60d.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/6d94ku7pp60d_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/d9e1kegt709dw5zo.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/d9e1kegt709dw5zo.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/6d94ku7pp60d"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/03bqwqnw3zyg"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1208",
+        "title": "Kesha Ortega - 11-04-21",
+        "poster": "https:\/\/img.lulustream.co\/4fjhhij3t0tg.jpg"
+    },
+    "next_movie_data": {
+        "id": "1210",
+        "title": "Pamela Rios - 13-04-21",
+        "poster": "https:\/\/img.lulustream.co\/qmjf7amssrpj.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1326",
+    "title": "Teresa Ferrer - 06-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/5n5p69gtys2l.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/5n5p69gtys2l_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/rzo6d35na3xgz3s0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/rzo6d35na3xgz3s0.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/5n5p69gtys2l"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/o08v37yk0mud"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1325",
+        "title": "Vika Borja - 05-08-21",
+        "poster": "https:\/\/img.lulustream.co\/aisig4432vk7.jpg"
+    },
+    "next_movie_data": {
+        "id": "1327",
+        "title": "Jessica Jans - 07-08-21",
+        "poster": "https:\/\/img.lulustream.co\/67nmmf3nkq2j.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

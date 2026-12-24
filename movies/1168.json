@@ -1,0 +1,48 @@
+{
+    "id": "1168",
+    "title": "Pecosa - 25-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/q8is99qiku9n.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/q8is99qiku9n_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/j0ke1q3nkn0ym77x.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/j0ke1q3nkn0ym77x.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 18
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/q8is99qiku9n"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/owcwew34zo9j"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1167",
+        "title": "Analia Lipha - 24-02-21",
+        "poster": "https:\/\/img.lulustream.co\/jxmx04770bib.jpg"
+    },
+    "next_movie_data": {
+        "id": "1169",
+        "title": "Emily Thorne - 26-02-21",
+        "poster": "https:\/\/img.lulustream.co\/u7cx9fye5gls.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

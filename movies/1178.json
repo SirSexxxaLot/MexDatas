@@ -1,0 +1,48 @@
+{
+    "id": "1178",
+    "title": "Analia Lipha - 09-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/29s50x65zq4r.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/29s50x65zq4r_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/syz93v4i19x83usm.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/syz93v4i19x83usm.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "74",
+            "name": "Analia Lipha",
+            "actor_image": "",
+            "movie_count": 25
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/29s50x65zq4r"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9brgzs75j0ag"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1177",
+        "title": "Teresa Ferrer - 08-03-21",
+        "poster": "https:\/\/img.lulustream.co\/u5j1k81ley21.jpg"
+    },
+    "next_movie_data": {
+        "id": "1179",
+        "title": "Citah - 10-03-21",
+        "poster": "https:\/\/img.lulustream.co\/55mlwj5f35bx.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

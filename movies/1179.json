@@ -1,0 +1,48 @@
+{
+    "id": "1179",
+    "title": "Citah - 10-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/55mlwj5f35bx.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/55mlwj5f35bx_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2n05b57rpjrnhyb8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2n05b57rpjrnhyb8.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/55mlwj5f35bx"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/5cg40gmshxnq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1178",
+        "title": "Analia Lipha - 09-03-21",
+        "poster": "https:\/\/img.lulustream.co\/29s50x65zq4r.jpg"
+    },
+    "next_movie_data": {
+        "id": "1180",
+        "title": "Emily Thorne - 11-03-21",
+        "poster": "https:\/\/img.lulustream.co\/bbp81lyhyo0g.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

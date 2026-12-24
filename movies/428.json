@@ -1,7 +1,7 @@
 {
     "id": "428",
     "title": "Angie Miller - Gatita Veve - 03-01-25",
-    "year": 2026,
+    "year": 2025,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -25,7 +25,7 @@
             "id": "92",
             "name": "Angie Miller",
             "actor_image": "",
-            "movie_count": 27
+            "movie_count": 41
         }
     ],
     "sources": [
@@ -61,5 +61,5 @@
         "poster": "https:\/\/img.lulustream.co\/x5r0uldr8uji.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

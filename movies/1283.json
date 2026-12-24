@@ -1,0 +1,48 @@
+{
+    "id": "1283",
+    "title": "Dana Sofia - 22-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/i908niii76b4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/i908niii76b4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/tbpds82s495eutow.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/tbpds82s495eutow.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "221",
+            "name": "Dana Sofia",
+            "actor_image": "",
+            "movie_count": 5
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/i908niii76b4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/hid9f30f0rd3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1282",
+        "title": "Pecosa - 21-06-21",
+        "poster": "https:\/\/img.lulustream.co\/ihc5nwxjs5w2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1284",
+        "title": "Sol Raven - 23-06-21",
+        "poster": "https:\/\/img.lulustream.co\/a6cqo7ztso6n.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

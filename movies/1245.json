@@ -1,0 +1,49 @@
+{
+    "id": "1245",
+    "title": "Kourtney Love - 15-05-21",
+    "year": 2021,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/e641w8pkeiro.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/e641w8pkeiro_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/erplhnlh271euw57.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/erplhnlh271euw57.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "137",
+            "name": "Kourtney Love",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/e641w8pkeiro"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/c7nyxwt6xpjt"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1244",
+        "title": "Citah - 14-05-21",
+        "poster": "https:\/\/img.lulustream.co\/tnhrob2lfihp.jpg"
+    },
+    "next_movie_data": {
+        "id": "1246",
+        "title": "Sheila Ortega - 16-05-21",
+        "poster": "https:\/\/img.lulustream.co\/vcj87fxq22o3.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

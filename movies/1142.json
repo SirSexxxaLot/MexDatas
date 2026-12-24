@@ -1,0 +1,48 @@
+{
+    "id": "1142",
+    "title": "Claudia Velanzuela - 26-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ocws85v52uee.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ocws85v52uee_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/1vcshpj43txxg3r0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/1vcshpj43txxg3r0.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "191",
+            "name": "Claudia Valenzuela",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ocws85v52uee"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/tuy5jzliprc4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1141",
+        "title": "Sol Raven - 25-01-21",
+        "poster": "https:\/\/img.lulustream.co\/57bguv0e425g.jpg"
+    },
+    "next_movie_data": {
+        "id": "1143",
+        "title": "Teresa Ferrer - 27-01-21",
+        "poster": "https:\/\/img.lulustream.co\/y3gczwwdica2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

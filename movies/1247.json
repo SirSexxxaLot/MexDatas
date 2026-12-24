@@ -1,0 +1,48 @@
+{
+    "id": "1247",
+    "title": "Pamela Rios - 17-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/97moxy7us209.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/97moxy7us209_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/dv2gwfaa69j1jopv.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/dv2gwfaa69j1jopv.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/97moxy7us209"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/yu0pa8sfllk8"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1246",
+        "title": "Sheila Ortega - 16-05-21",
+        "poster": "https:\/\/img.lulustream.co\/vcj87fxq22o3.jpg"
+    },
+    "next_movie_data": {
+        "id": "1248",
+        "title": "Coco Duarte - 18-05-21",
+        "poster": "https:\/\/img.lulustream.co\/woklmq7qi7k2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

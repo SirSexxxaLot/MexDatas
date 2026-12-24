@@ -1,0 +1,49 @@
+{
+    "id": "1350",
+    "title": "Angie Miller - Teresa Ferrer - 01-09-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/99kvtg9xvjls.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/99kvtg9xvjls_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/p2rf8vvyxgptq86r.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/p2rf8vvyxgptq86r.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/99kvtg9xvjls"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/3ccabu80qgqi"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1349",
+        "title": "Emily Pink - 31-08-21",
+        "poster": "https:\/\/img.lulustream.co\/z1vl08v8p9vu.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,7 +1,7 @@
 {
     "id": "917",
     "title": "Teresa Ferrer - Silvia Santez - 30-12-19",
-    "year": 2026,
+    "year": 2019,
     "language": "tr",
     "hide_description": false,
     "poster": "https:\/\/img.lulustream.co\/uzgvvhq6byhh.jpg",
@@ -18,13 +18,13 @@
             "id": "28",
             "name": "Silvia Santez",
             "actor_image": "",
-            "movie_count": 25
+            "movie_count": 33
         },
         {
             "id": "169",
             "name": "Teresa Ferrer",
             "actor_image": "",
-            "movie_count": 30
+            "movie_count": 50
         }
     ],
     "sources": [
@@ -50,5 +50,5 @@
         "poster": "https:\/\/img.lulustream.co\/8paj5d9tquki.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

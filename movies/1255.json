@@ -1,0 +1,48 @@
+{
+    "id": "1255",
+    "title": "Dasha - 25-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/wuyb43abifyd.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/wuyb43abifyd_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ajeuujje8qec6cpk.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ajeuujje8qec6cpk.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "112",
+            "name": "Dasha",
+            "actor_image": "",
+            "movie_count": 11
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/wuyb43abifyd"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qn5slw92fhc8"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1254",
+        "title": "Kari Cachonda - 24-05-21",
+        "poster": "https:\/\/img.lulustream.co\/ysq15f4ld7r3.jpg"
+    },
+    "next_movie_data": {
+        "id": "1256",
+        "title": "Katrina Moreno - 26-05-21",
+        "poster": "https:\/\/img.lulustream.co\/akv10tgpgjz9.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

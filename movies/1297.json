@@ -1,0 +1,48 @@
+{
+    "id": "1297",
+    "title": "Pecosa - 07-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/7fpb46up4fth.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/7fpb46up4fth_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/5bhxnyo5gt0wbwht.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/5bhxnyo5gt0wbwht.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 18
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/7fpb46up4fth"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/77fxwi2s3bqq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1296",
+        "title": "Emily Thorne - 06-07-21",
+        "poster": "https:\/\/img.lulustream.co\/odvcwf9b7kdq.jpg"
+    },
+    "next_movie_data": {
+        "id": "1298",
+        "title": "Dana Sofia - 08-07-21",
+        "poster": "https:\/\/img.lulustream.co\/c26x1ytoadhf.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

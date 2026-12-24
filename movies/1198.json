@@ -1,0 +1,48 @@
+{
+    "id": "1198",
+    "title": "Angie Miller - 01-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/jxtoby99676v.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/jxtoby99676v_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ms61ijqfv900re9q.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ms61ijqfv900re9q.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/jxtoby99676v"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/52uzn6hwk0xc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1197",
+        "title": "Silvia Santez - 31-03-21",
+        "poster": "https:\/\/img.lulustream.co\/w3wcd0yzl7ht.jpg"
+    },
+    "next_movie_data": {
+        "id": "1199",
+        "title": "Katrina Moreno - 02-04-21",
+        "poster": "https:\/\/img.lulustream.co\/hsd6hxc3i7fu.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

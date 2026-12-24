@@ -1,0 +1,48 @@
+{
+    "id": "1271",
+    "title": "Dasha - 10-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/u1pqpns3zjce.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/u1pqpns3zjce_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ni62icp0j7c58la8.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ni62icp0j7c58la8.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "112",
+            "name": "Dasha",
+            "actor_image": "",
+            "movie_count": 11
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/u1pqpns3zjce"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/z0md9lb2sdib"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1270",
+        "title": "Silvia Santez - 09-06-21",
+        "poster": "https:\/\/img.lulustream.co\/eln5qdve31g4.jpg"
+    },
+    "next_movie_data": {
+        "id": "1272",
+        "title": "Gali Diva - 11-06-21",
+        "poster": "https:\/\/img.lulustream.co\/5534hy8jb59c.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

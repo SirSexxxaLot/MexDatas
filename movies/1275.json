@@ -1,0 +1,48 @@
+{
+    "id": "1275",
+    "title": "Vika Borja - 14-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/kr2bcd12z9j0.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/kr2bcd12z9j0_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/78n7n0cr2ql9n825.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/78n7n0cr2ql9n825.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "115",
+            "name": "Vika Borja",
+            "actor_image": "",
+            "movie_count": 27
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/kr2bcd12z9j0"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qwgzoma7h1q3"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1274",
+        "title": "Emily Thorne - 13-06-21",
+        "poster": "https:\/\/img.lulustream.co\/f7ec60oikm4r.jpg"
+    },
+    "next_movie_data": {
+        "id": "1276",
+        "title": "Esmeralda Duarte - 15-06-21",
+        "poster": "https:\/\/img.lulustream.co\/idm4ku67gdse.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

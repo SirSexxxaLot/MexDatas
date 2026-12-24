@@ -1,0 +1,48 @@
+{
+    "id": "1238",
+    "title": "Pamela Rios - 01-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/wu5wlhb2ixqz.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/wu5wlhb2ixqz_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/gcaipotgfrjsqxn0.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/gcaipotgfrjsqxn0.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/wu5wlhb2ixqz"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/1hq3on6adrqo"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1237",
+        "title": "Dasha - 08-05-21",
+        "poster": "https:\/\/img.lulustream.co\/ga4atz7tb2oe.jpg"
+    },
+    "next_movie_data": {
+        "id": "1239",
+        "title": "Susy Gala - 09-05-21",
+        "poster": "https:\/\/img.lulustream.co\/8945kw4del0f.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

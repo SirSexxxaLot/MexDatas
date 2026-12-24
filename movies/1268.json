@@ -1,0 +1,48 @@
+{
+    "id": "1268",
+    "title": "Teresa Ferrer - 07-06-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/qcu6aw71fr0o.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/qcu6aw71fr0o_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ri9qnnega1lesof6.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ri9qnnega1lesof6.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/qcu6aw71fr0o"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xlnp2vwbw9sd"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1267",
+        "title": "Camila Mush - 06-06-21",
+        "poster": "https:\/\/img.lulustream.co\/beguihswj8xd.jpg"
+    },
+    "next_movie_data": {
+        "id": "1269",
+        "title": "Sol Raven - 08-06-21",
+        "poster": "https:\/\/img.lulustream.co\/3udqcpg42hhs.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

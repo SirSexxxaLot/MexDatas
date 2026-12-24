@@ -1,0 +1,48 @@
+{
+    "id": "1302",
+    "title": "Teresa Ferrer - 12-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/vfe4n45ciyyv.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/vfe4n45ciyyv_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ngkmsl49v825ucu5.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ngkmsl49v825ucu5.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/vfe4n45ciyyv"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/pc6ehs8bwgqq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1301",
+        "title": "Katrina Moreno - 11-07-21",
+        "poster": "https:\/\/img.lulustream.co\/ct3ervygi22n.jpg"
+    },
+    "next_movie_data": {
+        "id": "1303",
+        "title": "Gali Diva - 13-07-21",
+        "poster": "https:\/\/img.lulustream.co\/zz0e2gr4t9ie.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

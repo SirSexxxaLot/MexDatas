@@ -1,0 +1,48 @@
+{
+    "id": "1328",
+    "title": "Angie Miller - 09-08-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/gl6d5e8hbbr5.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/gl6d5e8hbbr5_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/qx4y84i3k3ganf33.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/qx4y84i3k3ganf33.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/gl6d5e8hbbr5"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/poxen6gb8bkr"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1327",
+        "title": "Jessica Jans - 07-08-21",
+        "poster": "https:\/\/img.lulustream.co\/67nmmf3nkq2j.jpg"
+    },
+    "next_movie_data": {
+        "id": "1329",
+        "title": "Gali Diva - 10-08-21",
+        "poster": "https:\/\/img.lulustream.co\/m0vbrxhx66e5.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

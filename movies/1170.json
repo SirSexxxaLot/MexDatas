@@ -1,0 +1,48 @@
+{
+    "id": "1170",
+    "title": "Celeste Meneses - 27-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/t28bpozupjoo.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/t28bpozupjoo_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/yifgxhd23d8lpaau.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/yifgxhd23d8lpaau.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "130",
+            "name": "Unnamed",
+            "actor_image": "",
+            "movie_count": 67
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/t28bpozupjoo"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/f0mqsoqqi342"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1169",
+        "title": "Emily Thorne - 26-02-21",
+        "poster": "https:\/\/img.lulustream.co\/u7cx9fye5gls.jpg"
+    },
+    "next_movie_data": {
+        "id": "1171",
+        "title": "Diosa Victoria - 01-03-21",
+        "poster": "https:\/\/img.lulustream.co\/7f0fr4cyw3n2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

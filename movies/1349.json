@@ -1,0 +1,49 @@
+{
+    "id": "1349",
+    "title": "Emily Pink - 31-08-21",
+    "year": 2021,
+    "language": "tr",
+    "description": "",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/z1vl08v8p9vu.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/z1vl08v8p9vu_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/2xwmpt8ns356u4k1.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/2xwmpt8ns356u4k1.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "204",
+            "name": "Emily Pink",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/z1vl08v8p9vu"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/qogc1iublosi"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1348",
+        "title": "Pecosa - 30-08-21",
+        "poster": "https:\/\/img.lulustream.co\/igr3uez7f6jj.jpg"
+    },
+    "next_movie_data": {
+        "id": "1350",
+        "title": "Angie Miller - Teresa Ferrer - 01-09-21",
+        "poster": "https:\/\/img.lulustream.co\/99kvtg9xvjls.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

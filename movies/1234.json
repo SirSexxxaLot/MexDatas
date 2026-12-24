@@ -1,0 +1,48 @@
+{
+    "id": "1234",
+    "title": "Emily Thorne - 05-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/u9i8uo90dq0k.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/u9i8uo90dq0k_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/fsa61gd3xptpw47c.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/fsa61gd3xptpw47c.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "32",
+            "name": "Emily Thorne",
+            "actor_image": "",
+            "movie_count": 43
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/u9i8uo90dq0k"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/fdz1blg8gjy6"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1233",
+        "title": "Katrina Moreno - 04-05-21",
+        "poster": "https:\/\/img.lulustream.co\/fg68afl32rby.jpg"
+    },
+    "next_movie_data": {
+        "id": "1235",
+        "title": "Pecosa - 06-05-21",
+        "poster": "https:\/\/img.lulustream.co\/a4qh82wtcyeb.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

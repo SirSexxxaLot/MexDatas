@@ -5,10 +5,10 @@
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\r\nDoodStream Linki Eklendi\r\nLuluStream Linki Eklendi",
     "hide_description": false,
-    "poster": "https:\/\/img.lulustream.co\/repj6kxz6bra_x.jpg",
-    "backdrop": "https:\/\/img.lulustream.co\/repj6kxz6bra_x.jpg",
-    "poster_2": "https:\/\/imgds.net\/snaps\/cicm8uh5uzl548xb.jpg",
-    "backdrop_2": "https:\/\/imgds.net\/splash\/cicm8uh5uzl548xb.jpg",
+    "poster": "https:\/\/imgds.net\/snaps\/cicm8uh5uzl548xb.jpg",
+    "backdrop": "https:\/\/imgds.net\/splash\/cicm8uh5uzl548xb.jpg",
+    "poster_2": "https:\/\/img.lulustream.co\/repj6kxz6bra.jpg",
+    "backdrop_2": "https:\/\/img.lulustream.co\/repj6kxz6bra_x.jpg",
     "badges": {
         "featured": false,
         "recommended": false
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/gcvw20ht6xl5.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:02+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

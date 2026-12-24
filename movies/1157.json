@@ -1,0 +1,48 @@
+{
+    "id": "1157",
+    "title": "Lilyana - 13-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/lsawsssfrmxw.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/lsawsssfrmxw_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/nrrafuser1wi18ol.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/nrrafuser1wi18ol.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "211",
+            "name": "Lilyana",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/lsawsssfrmxw"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/ry1bakdqv7u5"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1156",
+        "title": "Sol Raven - 12-02-21",
+        "poster": "https:\/\/img.lulustream.co\/ssw1vj8rcp6z.jpg"
+    },
+    "next_movie_data": {
+        "id": "1158",
+        "title": "Pamela Rios - Teresa Ferrer - 15-02-21",
+        "poster": "https:\/\/img.lulustream.co\/39w5mhkx8cw1.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

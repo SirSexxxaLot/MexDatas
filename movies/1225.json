@@ -1,0 +1,54 @@
+{
+    "id": "1225",
+    "title": "Citah - Pecosa - 28-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/v1gt45b9mggy.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/v1gt45b9mggy_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/6e3eucdakop5eair.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/6e3eucdakop5eair.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "145",
+            "name": "Pecosa",
+            "actor_image": "",
+            "movie_count": 18
+        },
+        {
+            "id": "188",
+            "name": "Citah",
+            "actor_image": "",
+            "movie_count": 20
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/v1gt45b9mggy"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/iat88ibk70oq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1224",
+        "title": "Kourtney Love - 27-04-21",
+        "poster": "https:\/\/img.lulustream.co\/e6c9nbrm00a2.jpg"
+    },
+    "next_movie_data": {
+        "id": "1226",
+        "title": "Amy Amor - 29-04-21",
+        "poster": "https:\/\/img.lulustream.co\/zsdpkv8xwuh4.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

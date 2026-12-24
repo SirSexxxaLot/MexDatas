@@ -1,0 +1,48 @@
+{
+    "id": "1293",
+    "title": "Teresa Ferrer - 02-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/d05xp9nn38ec.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/d05xp9nn38ec_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/z60xjfuguwnspsby.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/z60xjfuguwnspsby.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/d05xp9nn38ec"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/l8soem8hfeh4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1292",
+        "title": "Esmeralda Duarte - Pamela Rios - 01-07-21",
+        "poster": "https:\/\/img.lulustream.co\/ii6ihvlmi25v.jpg"
+    },
+    "next_movie_data": {
+        "id": "1294",
+        "title": "Melany Lopez - 04-07-21",
+        "poster": "https:\/\/img.lulustream.co\/sgp4ci3k2zr9.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

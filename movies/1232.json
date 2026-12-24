@@ -1,0 +1,48 @@
+{
+    "id": "1232",
+    "title": "Pamela Rios - 02-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/20ojc0p0liws.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/20ojc0p0liws_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/ktcji0gm53127nh3.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/ktcji0gm53127nh3.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/20ojc0p0liws"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/xwg7qnjt45ls"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1231",
+        "title": "Vika Borja - 01-05-21",
+        "poster": "https:\/\/img.lulustream.co\/rg6s2z2ivxte.jpg"
+    },
+    "next_movie_data": {
+        "id": "1233",
+        "title": "Katrina Moreno - 04-05-21",
+        "poster": "https:\/\/img.lulustream.co\/fg68afl32rby.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

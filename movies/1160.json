@@ -1,0 +1,54 @@
+{
+    "id": "1160",
+    "title": "Pamela Rios - Teresa Ferrer - 15-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/e2jnuxg6afoa.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/e2jnuxg6afoa_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/p7khtruvz82u02n2.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/p7khtruvz82u02n2.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "139",
+            "name": "Pamela Rios",
+            "actor_image": "",
+            "movie_count": 41
+        },
+        {
+            "id": "169",
+            "name": "Teresa Ferrer",
+            "actor_image": "",
+            "movie_count": 50
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/e2jnuxg6afoa"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/9lt46gqs8hdc"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1159",
+        "title": "Pamela Rios - Teresa Ferrer - 15-02-21",
+        "poster": "https:\/\/img.lulustream.co\/t1ysu7u8ree7.jpg"
+    },
+    "next_movie_data": {
+        "id": "1161",
+        "title": "Kari Cachonda - 17-02-21",
+        "poster": "https:\/\/img.lulustream.co\/jbwoxtzdh1lu.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

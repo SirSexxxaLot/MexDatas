@@ -1,7 +1,7 @@
 {
     "id": "668",
     "title": "Jocessita - 30-04-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "667",
         "title": "Letzy Lizz - 01-05-24",
-        "poster": "https:\/\/img.lulustream.co\/akttd9shy6in.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/cq09nhr3hysoa9cp.jpg"
     },
     "next_movie_data": {
         "id": "669",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/wcpor61qw6r2.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

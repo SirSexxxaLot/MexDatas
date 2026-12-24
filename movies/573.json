@@ -1,7 +1,7 @@
 {
     "id": "573",
     "title": "Jocessita - 12-08-24",
-    "year": 2026,
+    "year": 2024,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "572",
         "title": "Nekita Vanessa - 13-08-24",
-        "poster": "https:\/\/img.lulustream.co\/gqcim453w34o.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/toni4roy1i9cfbkh.jpg"
     },
     "next_movie_data": {
         "id": "574",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/48gvk432hlo4.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:51+03:00"
 }

@@ -1,0 +1,48 @@
+{
+    "id": "1215",
+    "title": "Dasha - 18-04-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/moairdzgahg7.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/moairdzgahg7_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/iww5n9vhlz88b13b.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/iww5n9vhlz88b13b.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "112",
+            "name": "Dasha",
+            "actor_image": "",
+            "movie_count": 11
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/moairdzgahg7"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/mtrjjz032esn"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1214",
+        "title": "Angie Miller - 17-04-21",
+        "poster": "https:\/\/img.lulustream.co\/ihf2v5o7goj8.jpg"
+    },
+    "next_movie_data": {
+        "id": "1216",
+        "title": "Vika Borja - 19-04-21",
+        "poster": "https:\/\/img.lulustream.co\/64c2r40vc1rv.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

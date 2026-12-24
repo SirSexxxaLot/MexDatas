@@ -1,0 +1,48 @@
+{
+    "id": "1311",
+    "title": "Jessica Sodi - 22-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ykxczr0h2onf.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ykxczr0h2onf_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0szjoe02bwk0idka.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0szjoe02bwk0idka.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "220",
+            "name": "Jessica Sodi",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ykxczr0h2onf"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/msu33wfmy2f4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1310",
+        "title": "Jessica Jans - 20-07-21",
+        "poster": "https:\/\/img.lulustream.co\/511e7esmzosd.jpg"
+    },
+    "next_movie_data": {
+        "id": "1312",
+        "title": "Dana Sofia - 23-07-21",
+        "poster": "https:\/\/img.lulustream.co\/6uqfkg3rr721.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

@@ -1,0 +1,48 @@
+{
+    "id": "1153",
+    "title": "Claudia Valenzuela - 09-02-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/6x7nljo5yv78.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/6x7nljo5yv78_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/7olagkonpc03vlvy.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/7olagkonpc03vlvy.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "191",
+            "name": "Claudia Valenzuela",
+            "actor_image": "",
+            "movie_count": 8
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/6x7nljo5yv78"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/o8uo6cbfalg4"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1152",
+        "title": "Pamela Rios - 08-02-21",
+        "poster": "https:\/\/img.lulustream.co\/2qewe0cxz9y5.jpg"
+    },
+    "next_movie_data": {
+        "id": "1154",
+        "title": "Emily Thorne - 10-02-21",
+        "poster": "https:\/\/img.lulustream.co\/gplwg4k7u72g.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

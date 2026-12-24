@@ -1,0 +1,48 @@
+{
+    "id": "1253",
+    "title": "Kesha Ortega - 23-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/idjp6gv1i0sp.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/idjp6gv1i0sp_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/34lhm5lq3ub1vqut.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/34lhm5lq3ub1vqut.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "198",
+            "name": "Kesha Ortega",
+            "actor_image": "",
+            "movie_count": 4
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/idjp6gv1i0sp"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/i6iohx24d21i"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1252",
+        "title": "Mia Sanz - 22-05-21",
+        "poster": "https:\/\/img.lulustream.co\/tonds1mfqeac.jpg"
+    },
+    "next_movie_data": {
+        "id": "1254",
+        "title": "Kari Cachonda - 24-05-21",
+        "poster": "https:\/\/img.lulustream.co\/ysq15f4ld7r3.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

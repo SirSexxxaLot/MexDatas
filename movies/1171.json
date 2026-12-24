@@ -1,0 +1,48 @@
+{
+    "id": "1171",
+    "title": "Diosa Victoria - 01-03-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/7f0fr4cyw3n2.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/7f0fr4cyw3n2_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/3dp9o5j3njnbwzrr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/3dp9o5j3njnbwzrr.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "208",
+            "name": "Diosa Victoria",
+            "actor_image": "",
+            "movie_count": 7
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/7f0fr4cyw3n2"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/r9p0q660sykk"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1170",
+        "title": "Celeste Meneses - 27-02-21",
+        "poster": "https:\/\/img.lulustream.co\/t28bpozupjoo.jpg"
+    },
+    "next_movie_data": {
+        "id": "1172",
+        "title": "Pamela Rios - 02-03-21",
+        "poster": "https:\/\/img.lulustream.co\/aj5tgdibpu8i.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

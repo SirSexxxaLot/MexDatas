@@ -1,0 +1,48 @@
+{
+    "id": "1128",
+    "title": "Lilyana - 09-01-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/uwl1cxicukv8.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/uwl1cxicukv8_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/sxr19lrwet7b4k0t.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/sxr19lrwet7b4k0t.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "211",
+            "name": "Lilyana",
+            "actor_image": "",
+            "movie_count": 3
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/uwl1cxicukv8"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/041vuek0wjne"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1127",
+        "title": "Sol Raven - 08-01-21",
+        "poster": "https:\/\/img.lulustream.co\/1vv9ua5xxtnx.jpg"
+    },
+    "next_movie_data": {
+        "id": "1129",
+        "title": "Emily Thorne - 11-01-21",
+        "poster": "https:\/\/imgds.net\/snaps\/eu5au1gcgxq6btf2.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:50+03:00"
+}

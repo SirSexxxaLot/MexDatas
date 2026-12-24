@@ -1,0 +1,48 @@
+{
+    "id": "1241",
+    "title": "Angie Miller - 11-05-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/ehlzkm8olfj4.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/ehlzkm8olfj4_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/kwbrshe2nuf7vq8o.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/kwbrshe2nuf7vq8o.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "92",
+            "name": "Angie Miller",
+            "actor_image": "",
+            "movie_count": 41
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/ehlzkm8olfj4"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/m5oyjq7lpr5g"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1240",
+        "title": "Teresa Ferrer - 10-05-21",
+        "poster": "https:\/\/img.lulustream.co\/91lnrvfza397.jpg"
+    },
+    "next_movie_data": {
+        "id": "1242",
+        "title": "Analia Lipha - 12-05-21",
+        "poster": "https:\/\/img.lulustream.co\/jlthehntt9h7.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}

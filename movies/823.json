@@ -1,7 +1,7 @@
 {
     "id": "823",
     "title": "Malena Doll - 09-11-23",
-    "year": 2026,
+    "year": 2023,
     "language": "tr",
     "description": "Bunkr Otomatik Bot İçeriği\nDoodStream Linki Eklendi\nLuluStream Linki Eklendi",
     "hide_description": false,
@@ -47,7 +47,7 @@
     "previous_movie_data": {
         "id": "822",
         "title": "Carla Morelli - 11-11-23",
-        "poster": "https:\/\/img.lulustream.co\/g2vi5liz5lkb.jpg"
+        "poster": "https:\/\/imgds.net\/snaps\/80rz8hwwee6aps5g.jpg"
     },
     "next_movie_data": {
         "id": "824",
@@ -55,5 +55,5 @@
         "poster": "https:\/\/img.lulustream.co\/aspcpzxykk54.jpg"
     },
     "subtitles": [],
-    "last_updated": "2026-12-18T15:46:01+03:00"
+    "last_updated": "2026-12-24T22:20:50+03:00"
 }

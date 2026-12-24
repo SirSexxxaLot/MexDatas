@@ -1,0 +1,48 @@
+{
+    "id": "1316",
+    "title": "Salome Gil - 27-07-21",
+    "year": 2021,
+    "language": "tr",
+    "hide_description": false,
+    "poster": "https:\/\/img.lulustream.co\/bcrkoepjmu73.jpg",
+    "backdrop": "https:\/\/img.lulustream.co\/bcrkoepjmu73_x.jpg",
+    "poster_2": "https:\/\/imgds.net\/snaps\/0fhxwy56jfyghotr.jpg",
+    "backdrop_2": "https:\/\/imgds.net\/splash\/0fhxwy56jfyghotr.jpg",
+    "badges": {
+        "featured": false,
+        "recommended": false
+    },
+    "categories": [],
+    "actors": [
+        {
+            "id": "82",
+            "name": "Salome Gil",
+            "actor_image": "",
+            "movie_count": 23
+        }
+    ],
+    "sources": [
+        {
+            "name": "LuluStream",
+            "type": "embed",
+            "url": "https:\/\/lulustream.com\/e\/bcrkoepjmu73"
+        },
+        {
+            "name": "DoodStream",
+            "type": "embed",
+            "url": "https:\/\/dood.li\/e\/bgnauwom2pyq"
+        }
+    ],
+    "previous_movie_data": {
+        "id": "1315",
+        "title": "Teresa Ferrer - 26-07-21",
+        "poster": "https:\/\/img.lulustream.co\/u7ir4sszqex0.jpg"
+    },
+    "next_movie_data": {
+        "id": "1317",
+        "title": "Pecosa - 28-07-21",
+        "poster": "https:\/\/img.lulustream.co\/72v9efawionu.jpg"
+    },
+    "subtitles": [],
+    "last_updated": "2026-12-24T22:20:49+03:00"
+}
